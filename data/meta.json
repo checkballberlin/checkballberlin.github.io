@@ -1,13 +1,12 @@
 {
  "by": "Claude",
- "lastRun": "2026-11-28T06:05:00+01:00",
+ "lastRun": "2026-11-28T17:58:00+01:00",
  "log": [
-  "06:05  Morgenlauf · Stadt: Berlin",
-  "FIBA 3x3 Websuche (Berlin/Brandenburg, Dez. 2026 / Jan. 2027): keine neuen Events; BBV Winterturnier (20.12.) erfasst.",
-  "Streetball-Team: Streetball Nights 11.12., 15.01.–19.03. unverändert; Open Gym Montag laut Kalender bis 28.12.",
-  "BBV Brandenburg: nur Mini-Tour U8–U11 neu gelistet, bewusst nicht übernommen.",
-  "visitBerlin, DBB 3x3 News, binb.info: nichts Neues (nur Lehrgänge).",
-  "Websuche FLINTA*, Weihnachtsturniere, Hochschulsport, Pickup-Runs, Potsdam: nichts Neues.",
+  "17:58  Abendlauf · Stadt: Berlin",
+  "FIBA 3x3 Websuche (Berlin/Brandenburg, Dez. 2026 / Jan. 2027): keine neuen Events.",
+  "BBV Winterturnier (20.12.): Ort weiter nicht öffentlich auffindbar, district bleibt leer.",
+  "visitBerlin: Berlin Dreams Heimspiele (5.12., 18.12., 9.1. …) bereits erfasst; We Own The Game und Hermann-Ehlers-Platz vergangen.",
+  "Websuche Weihnachtsturniere, Open Gyms, FLINTA*, Potsdam/Brandenburg, Streetball-Team: nichts Neues.",
   "Keine Änderungen an items; keine Community-Meldungen.",
   "3 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01.)."
  ],
@@ -147,5 +146,5 @@
   "soon": 3,
   "sources": 22
  },
- "exportedAt": "2026-11-28T05:25:34+00:00"
+ "exportedAt": "2026-11-28T17:25:42+00:00"
 }
