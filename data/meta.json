@@ -1,12 +1,13 @@
 {
  "by": "Claude",
- "lastRun": "2026-11-28T17:58:00+01:00",
+ "lastRun": "2026-11-29T05:58:00+01:00",
  "log": [
-  "17:58  Abendlauf · Stadt: Berlin",
-  "FIBA 3x3 Websuche (Berlin/Brandenburg, Dez. 2026 / Jan. 2027): keine neuen Events.",
-  "BBV Winterturnier (20.12.): Ort weiter nicht öffentlich auffindbar, district bleibt leer.",
-  "visitBerlin: Berlin Dreams Heimspiele (5.12., 18.12., 9.1. …) bereits erfasst; We Own The Game und Hermann-Ehlers-Platz vergangen.",
-  "Websuche Weihnachtsturniere, Open Gyms, FLINTA*, Potsdam/Brandenburg, Streetball-Team: nichts Neues.",
+  "05:58  Morgenlauf · Stadt: Berlin",
+  "FIBA 3x3 / 3x3 Quest Websuche (Dez. 2026 / Jan. 2027): keine neuen Berliner oder Brandenburger Events.",
+  "Streetball-Team: Streetball Nights unverändert; keine Weihnachtsferien-Open-Gym und keine neue Open Gym Night angekündigt.",
+  "BBV (binb.info): kein öffentlicher Hinweis auf Ort des Winterturniers (20.12.); keine neuen 3x3-Termine.",
+  "Brandenburg (bbv-inside): nur Mini-Tours, Lehrgänge – nichts übernommen.",
+  "visitBerlin, Hochschulsport, FLINTA*, Pickup-Runs: nichts Neues.",
   "Keine Änderungen an items; keine Community-Meldungen.",
   "3 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01.)."
  ],
@@ -14,7 +15,7 @@
  "sources": [
   {
    "name": "FIBA 3x3 (play.fiba3x3.com)",
-   "note": "Direktabruf blockiert; Websuche am 28.11. (morgens) ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
+   "note": "Direktabruf blockiert; Websuche am 29.11. ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
    "status": "blockiert",
    "url": "https://play.fiba3x3.com/events/df43cac9-12ae-449e-b24c-af2a09b25fae"
   },
@@ -32,13 +33,13 @@
   },
   {
    "name": "Berliner Basketball Verband (binb.info)",
-   "note": "28.11. geprüft: nur Lehrgänge (Betreuer*innenlehrgang 03.12.), keine neuen öffentlichen 3x3-Termine; Seite sehr lang, nicht vollständig gelesen.",
+   "note": "29.11. geprüft (oberer Teil): keine Dezember-Meldungen, kein öffentlicher Ort für das Winterturnier 20.12.; Seite sehr lang, nicht vollständig gelesen.",
    "status": "ok",
    "url": "https://www.binb.info/puls/news"
   },
   {
    "name": "Streetball-Team Berlin",
-   "note": "28.11. geprüft: Streetball Nights 11.12., 15.01., 29.01., 19.02., 05.03., 19.03. unverändert; Weekly Gym Montag im Kalender bis 28.12. gelistet.",
+   "note": "29.11. geprüft: Streetball Nights 11.12., 15.01., 29.01., 19.02., 05.03., 19.03. unverändert; Open Gym Night nur 06.11. gelistet; keine Weihnachtsferien-Open-Gym; Dezember-Kalender nicht abrufbar.",
    "status": "ok",
    "url": "https://www.streetball-team.de/streetball-nights/"
   },
@@ -56,7 +57,7 @@
   },
   {
    "name": "Brandenburgischer Basketball-Verband",
-   "note": "28.11. geprüft: GamePoint Wittstock (28.11.) und Prenzlau (13.12.) erfasst; Mini-Tour U8–U11, 1. Mustangs-Mini-Cup (10.01., ohne Ort) und Lehrgänge bewusst nicht übernommen. Jugend Appreciation Day (29.11.) weiter ohne Ort.",
+   "note": "29.11. geprüft: Prenzlau (13.12.) erfasst; Mini-Tours U8–U11 (Dez.–März), 1. Mustangs-Mini-Cup (10.01., ohne Ort) und Lehrgänge bewusst nicht übernommen.",
    "status": "ok",
    "url": "https://bbv-inside.de/veranstaltungen/"
   },
@@ -68,7 +69,7 @@
   },
   {
    "name": "Berliner Sportkalender / visitBerlin",
-   "note": "28.11. geprüft: Berlin Dreams Heimspiele erfasst; übrige Basketball-Seiten (We Own The Game, Hermann-Ehlers-Platz, Kranzler Eck) vergangen.",
+   "note": "29.11. geprüft: Berlin Dreams Heimspiele (5.12., 18.12., 9.1. …) erfasst; übrige Basketball-Seiten (We Own The Game, Hermann-Ehlers-Platz, TuS Neukölln, Kranzler Eck) vergangen.",
    "status": "ok",
    "url": "https://www.visitberlin.de/de/sport-berlin"
   },
@@ -86,7 +87,7 @@
   },
   {
    "name": "Hochschulsport Berlin",
-   "note": "Websuche am 28.11.: keine offenen 3x3-Turniere im Wintersemester in Berlin.",
+   "note": "Websuche am 29.11.: keine offenen 3x3-Turniere im Wintersemester in Berlin.",
    "status": "blockiert",
    "url": "https://www.hochschulsport.hu-berlin.de/en/competitive-sport"
   },
@@ -121,7 +122,7 @@
   },
   {
    "name": "FLINTA*-Angebote (Websuche)",
-   "note": "28.11.: keine neuen Berliner Angebote; Meetup-Gruppe „womens-basketball-berlin“ existiert nicht mehr.",
+   "note": "29.11.: keine neuen Berliner Angebote.",
    "status": "ok"
   },
   {
@@ -132,7 +133,7 @@
   },
   {
    "name": "Internationale Pickup-Runs (Websuche)",
-   "note": "Keine öffentlich ausgeschriebenen Runs gefunden.",
+   "note": "29.11.: keine öffentlich ausgeschriebenen Runs gefunden.",
    "status": "ok"
   },
   {
@@ -146,5 +147,5 @@
   "soon": 3,
   "sources": 22
  },
- "exportedAt": "2026-11-28T17:25:42+00:00"
+ "exportedAt": "2026-11-29T05:26:07+00:00"
 }
