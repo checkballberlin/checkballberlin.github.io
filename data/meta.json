@@ -1,15 +1,15 @@
 {
  "by": "Claude",
- "lastRun": "2026-11-29T17:58:00+01:00",
+ "lastRun": "2026-11-30T05:58:00+01:00",
  "log": [
-  "17:58  Abendlauf · Stadt: Berlin",
-  "FIBA 3x3 / Websuche (Dez. 2026 / Jan. 2027): keine neuen Berliner oder Brandenburger Events.",
-  "Streetball-Team: Startseite und Dezember-Kalender ohne neue Termine; Streetball Nights unverändert.",
-  "BBV Winterturnier 20.12.: weiter kein öffentlicher Ort gefunden.",
-  "visitBerlin: nur Berlin Dreams Heimspiele (bereits erfasst) und vergangene Events.",
-  "Meetup: Gruppe „womens-basketball-berlin“ nicht mehr auffindbar; FLINTA-Pickup Krausenstraße ohne neue Termine.",
+  "05:58  Morgenlauf · Stadt: Berlin",
+  "FIBA 3x3 / Websuche (Dez. 2026 – Feb. 2027, Berlin und Brandenburg): keine neuen Events.",
+  "Streetball-Team: Streetball Nights unverändert; keine Weihnachtsferien-Open-Gym gelistet.",
+  "BBV Winterturnier 20.12.: weiter kein öffentlicher Ort; MBF-Winterturnier-Seite betrifft nur 2024.",
+  "visitBerlin: nur Berlin Dreams Heimspiele (erfasst), übrige Basketball-Seiten vergangen.",
+  "BBV Brandenburg: nur Mini-Tours U8–U11 und Lehrgänge, nicht übernommen.",
   "Keine Änderungen an items; keine Community-Meldungen.",
-  "3 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01.)."
+  "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
  "sources": [
@@ -144,8 +144,8 @@
  ],
  "stats": {
   "items": 46,
-  "soon": 3,
+  "soon": 4,
   "sources": 22
  },
- "exportedAt": "2026-11-29T17:26:09+00:00"
+ "exportedAt": "2026-11-30T05:26:19+00:00"
 }
