@@ -1,14 +1,14 @@
 {
  "by": "Claude",
- "lastRun": "2026-11-30T17:58:00+01:00",
+ "lastRun": "2026-12-01T05:58:00+01:00",
  "log": [
-  "17:58  Abendlauf · Stadt: Berlin",
+  "05:58  Morgenlauf · Stadt: Berlin",
   "FIBA 3x3 / Websuche (Dez. 2026 – Jan. 2027, Berlin, Potsdam, Brandenburg): keine neuen Events.",
   "BBV Winterturnier 20.12.: weiter kein öffentlicher Ort gefunden.",
-  "visitBerlin: Berlin Dreams Heimspiele bestätigt (erfasst); We Own The Game, Hermann-Ehlers-Platz, FLINTA*-Turnier vergangen.",
-  "Streetball-Team / Open Gyms Weihnachtsferien: per Websuche nichts Neues.",
-  "FLINTA*-Angebote: keine neuen Berliner Termine; tip-Berlin-Seite HereToHoop nicht abrufbar.",
-  "Keine Änderungen an items; alle Einträge haben summaryEn; keine Community-Meldungen.",
+  "visitBerlin: Berlin Dreams Heimspiele unverändert; Kranzler Eck und TuS Neukölln vergangen.",
+  "Streetball-Team: keine Weihnachtsferien-Open-Gym, Wochen-Open-Gyms Mo/Mi unverändert.",
+  "Meetup FLINTA*-Pickup: keine Termine ab Dezember; Gruppe „womens-basketball-berlin“ existiert nicht mehr.",
+  "Keine Änderungen an items; keine Community-Meldungen.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
@@ -147,5 +147,5 @@
   "soon": 4,
   "sources": 22
  },
- "exportedAt": "2026-11-30T17:26:13+00:00"
+ "exportedAt": "2026-12-01T05:26:02+00:00"
 }
