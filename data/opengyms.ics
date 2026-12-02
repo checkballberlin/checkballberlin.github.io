@@ -27,8 +27,23 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:freibeuter-freizeit-montag@checkballberlin.github.io
+DTSTAMP:20261202T052610Z
+DTSTART;TZID=Europe/Berlin:20261207T190000
+DTEND;TZID=Europe/Berlin:20261207T210000
+RRULE:FREQ=WEEKLY;BYDAY=MO
+SUMMARY:🏀 Freibeuter Freizeit-Basketball Montag
+LOCATION:Alt-Stralau 34\, 10245 Berlin
+DESCRIPTION:Die Berliner Freibeuter haben jeden Montag eine offene Freizeit
+ gruppe für Jugendliche von Ü12 bis U18\, Jungs und Mädchen gemischt. Ei
+ nfach vorbeikommen.\nFür: Ü12 bis U18\, gemischt\nVeranstalter: Berliner
+  Freibeuter\nQuelle: https://www.instagram.com/freibeuter2010/\nAlle Termi
+ ne: https://checkballberlin.github.io · Angaben ohne Gewähr
+URL:https://www.instagram.com/freibeuter2010/
+END:VEVENT
+BEGIN:VEVENT
 UID:streetballteam-ferien-opengym-herbst-2026@checkballberlin.github.io
-DTSTAMP:20261201T172601Z
+DTSTAMP:20261202T052610Z
 DTSTART;TZID=Europe/Berlin:20261019T110000
 DTEND;TZID=Europe/Berlin:20261023T160000
 SUMMARY:🏀 Ferien Open Gym in der Seelenbinderhalle
@@ -42,7 +57,7 @@ URL:https://www.streetball-team.de/ferien-open-gym/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-open-gym-night-2026-11@checkballberlin.github.io
-DTSTAMP:20261201T172601Z
+DTSTAMP:20261202T052610Z
 DTSTART;TZID=Europe/Berlin:20261106T210000
 DTEND;TZID=Europe/Berlin:20261106T230000
 SUMMARY:🏀 Open Gym Night in Wedding
@@ -56,7 +71,7 @@ URL:https://www.streetball-team.de/open-gym-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-opengym-mittwoch@checkballberlin.github.io
-DTSTAMP:20261201T172601Z
+DTSTAMP:20261202T052610Z
 DTSTART;TZID=Europe/Berlin:20261202T170000
 DTEND;TZID=Europe/Berlin:20261202T180000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -71,7 +86,7 @@ URL:https://www.streetball-team.de/turniere-open-gym/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-opengym-montag@checkballberlin.github.io
-DTSTAMP:20261201T172601Z
+DTSTAMP:20261202T052610Z
 DTSTART;TZID=Europe/Berlin:20261207T190000
 DTEND;TZID=Europe/Berlin:20261207T203000
 RRULE:FREQ=WEEKLY;BYDAY=MO

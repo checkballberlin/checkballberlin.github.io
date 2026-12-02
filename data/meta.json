@@ -1,13 +1,13 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-01T17:58:00+01:00",
+ "lastRun": "2026-12-02T05:58:00+01:00",
  "log": [
-  "17:58  Abendlauf · Stadt: Berlin",
+  "05:58  Morgenlauf · Stadt: Berlin",
   "FIBA 3x3 / Websuche (Dez. 2026 – Jan. 2027, Berlin, Potsdam, Brandenburg): keine neuen Events.",
   "BBV Winterturnier 20.12.: weiter kein öffentlicher Ort gefunden.",
-  "visitBerlin: 4 Basketball-Seiten geprüft, nur Berlin Dreams kommend (bereits erfasst).",
-  "Streetball-Team, Open Gyms Weihnachtsferien, FLINTA*: nichts Neues.",
-  "Alle items haben summaryEn; keine district-Korrekturen nötig.",
+  "Streetball-Team: Open Gyms Mo/Mi laufen im Dezember weiter (bereits erfasst).",
+  "visitBerlin (3 Nodes), Bezirksamt Mitte, Meetup, BBV-Lehrgang geprüft: nichts übernehmbar.",
+  "Bestand jetzt 47 items (Freibeuter Freizeit Montag seit gestern); alle mit summaryEn und district.",
   "Keine Änderungen an items; keine Community-Meldungen.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
@@ -15,13 +15,13 @@
  "sources": [
   {
    "name": "FIBA 3x3 (play.fiba3x3.com)",
-   "note": "Direktabruf blockiert; Websuche am 01.12. (abends) ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
+   "note": "Direktabruf blockiert; Websuche am 02.12. (morgens) ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
    "status": "blockiert",
    "url": "https://play.fiba3x3.com/events/df43cac9-12ae-449e-b24c-af2a09b25fae"
   },
   {
    "name": "DBB 3x3: News",
-   "note": "28.11. geprüft: keine datierten Meldungen (nur Platzhaltertext).",
+   "note": "02.12. Websuche: keine neuen 3x3-Meldungen mit Berlin-Bezug.",
    "status": "ok",
    "url": "https://3x3.basketball-bund.de/news/"
   },
@@ -33,15 +33,15 @@
   },
   {
    "name": "Berliner Basketball Verband (binb.info)",
-   "note": "01.12.: Websuche nach Winterturnier 20.12. weiter ohne öffentlichen Ort.",
+   "note": "02.12.: News-Seite geprüft; einziger Termin ist der Betreuer*innenlehrgang 03.12. (online, Anmeldung abgelaufen, kein Spieler-Event, nicht übernommen). Winterturnier 20.12. weiter ohne öffentlichen Ort.",
    "status": "ok",
    "url": "https://www.binb.info/puls/news"
   },
   {
    "name": "Streetball-Team Berlin",
-   "note": "01.12. Websuche: keine neuen Termine; Streetball Nights 11.12., 15.01., 29.01., 19.02., 05.03., 19.03. unverändert; keine Weihnachtsferien-Open-Gym.",
+   "note": "02.12. Startseite/Kalender geprüft: Open Gym Mittwoch (Herder-Gymnasium) und Weekly Gym Montag (Max-Schmeling-Halle) laufen im Dezember weiter, auch 23.12. und 28.12.; beide erfasst. Streetball Nights unverändert.",
    "status": "ok",
-   "url": "https://www.streetball-team.de/streetball-nights/"
+   "url": "https://www.streetball-team.de/"
   },
   {
    "name": "Friedenauer TSC Basketball",
@@ -57,7 +57,7 @@
   },
   {
    "name": "Brandenburgischer Basketball-Verband",
-   "note": "29.11. geprüft: Prenzlau (13.12.) erfasst; Mini-Tours U8–U11, Mustangs-Mini-Cup (10.01., ohne Ort) und Lehrgänge bewusst nicht übernommen. 01.12. Websuche Potsdam/Brandenburg: nichts Neues.",
+   "note": "29.11. geprüft: Prenzlau (13.12.) erfasst. 02.12. Websuche Potsdam/Brandenburg: nichts Neues.",
    "status": "ok",
    "url": "https://bbv-inside.de/veranstaltungen/"
   },
@@ -69,7 +69,7 @@
   },
   {
    "name": "Berliner Sportkalender / visitBerlin",
-   "note": "01.12. geprüft (Nodes 2287735, 2290855, 2294715, 2287530): nur Berlin Dreams Heimspiele kommend (erfasst); übrige vergangen.",
+   "note": "02.12.: Nodes 2286182 (FLINTA*-Quali Mai), 2287392 (3x3 Series Juni), 2283837 (Kranzler Eck April) geprüft – alle vergangen und bereits erfasst bzw. ohne neuen Termin.",
    "status": "ok",
    "url": "https://www.visitberlin.de/de/sport-berlin"
   },
@@ -98,6 +98,12 @@
    "url": "https://sbne.de/aktuelles/jetzt-anmelden-3x3-basketballcup-der-berliner-verwaltung/"
   },
   {
+   "name": "Bezirksamt Mitte (Sportamt)",
+   "note": "02.12.: Einladung FLINTA*-Sport-Runde (Juni/Aug. 2026) ist eine Fachsitzung, kein öffentliches Spieler-Event – nicht übernommen.",
+   "status": "ok",
+   "url": "https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/schul-und-sportamt/sport/4ws_einladung.pdf"
+  },
+  {
    "name": "Schulportal Berlin",
    "note": "Indoor-Flyer auf berlin.de betrifft den Termin Februar 2026 (vergangen).",
    "status": "ok",
@@ -117,23 +123,23 @@
   },
   {
    "name": "3x3-Partnervereine",
-   "note": "BC Lions Moabit, DBV Charlottenburg, TuS Lichterfelde, Berliner Freibeuter: per Websuche keine neuen 3x3-Termine.",
+   "note": "BC Lions Moabit, DBV Charlottenburg, TuS Lichterfelde, Berliner Freibeuter: keine neuen 3x3-Termine.",
    "status": "ok"
   },
   {
    "name": "FLINTA*-Angebote (Websuche)",
-   "note": "01.12.: keine neuen Berliner Angebote; tip-Berlin-Seite HereToHoop nicht abrufbar.",
+   "note": "02.12.: keine neuen Berliner Angebote; Meetup-Gruppe „womens-basketball-berlin“ existiert nicht (mehr).",
    "status": "ok"
   },
   {
    "name": "Meetup: Women's and FLINTA Outdoor Pick up Basketball",
-   "note": "28.11.: keine kommenden Termine gelistet. Winterbetrieb unklar – beobachten.",
+   "note": "02.12.: weiter keine kommenden Termine gelistet (zuletzt April 2026). Winterbetrieb unklar – beobachten.",
    "status": "ok",
    "url": "https://www.meetup.com/womens-and-flinta-outdoor-pick-up-basketball/"
   },
   {
    "name": "Internationale Pickup-Runs (Websuche)",
-   "note": "29.11.: keine öffentlich ausgeschriebenen Runs gefunden.",
+   "note": "02.12.: keine öffentlich ausgeschriebenen Runs gefunden.",
    "status": "ok"
   },
   {
@@ -143,9 +149,9 @@
   }
  ],
  "stats": {
-  "items": 46,
+  "items": 47,
   "soon": 4,
-  "sources": 22
+  "sources": 23
  },
- "exportedAt": "2026-12-01T17:26:01+00:00"
+ "exportedAt": "2026-12-02T05:26:10+00:00"
 }

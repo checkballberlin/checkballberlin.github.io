@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T17:26:01+00:00",
+ "generatedAt": "2026-12-02T05:26:10+00:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -343,6 +343,37 @@
    "title": "BBV 3x3 Sommertour: Königs Wusterhausen",
    "type": "turnier",
    "venue": "Königs Wusterhausen"
+  },
+  {
+   "id": "freibeuter-freizeit-montag",
+   "audience": "Ü12 bis U18, gemischt",
+   "categories": [
+    "U14",
+    "U16",
+    "U18",
+    "Mixed"
+   ],
+   "district": "Friedrichshain-Kreuzberg",
+   "foundAt": "2026-12-01",
+   "level": "",
+   "organizer": "Berliner Freibeuter",
+   "recurring": {
+    "freq": "weekly",
+    "from": "19:00",
+    "label": "jeden Montag",
+    "to": "21:00",
+    "weekday": 1,
+    "weekdays": [
+     1
+    ]
+   },
+   "sourceName": "Berliner Freibeuter (Instagram)",
+   "sourceUrl": "https://www.instagram.com/freibeuter2010/",
+   "summary": "Die Berliner Freibeuter haben jeden Montag eine offene Freizeitgruppe für Jugendliche von Ü12 bis U18, Jungs und Mädchen gemischt. Einfach vorbeikommen.",
+   "summaryEn": "Every Monday the Berliner Freibeuter run an open recreational session for teens from 12 to under 18, mixed. Just drop by.",
+   "title": "Freibeuter Freizeit-Basketball Montag",
+   "type": "gym",
+   "venue": "Alt-Stralau 34, 10245 Berlin"
   },
   {
    "id": "friedenau-herbstcamps-2026",
