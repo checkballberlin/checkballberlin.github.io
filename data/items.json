@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T17:26:42+00:00",
+ "generatedAt": "2026-12-02T18:50:55+01:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -45,8 +45,41 @@
    "venue": "Center am Potsdamer Platz"
   },
   {
+   "id": "bbv-flinta-night",
+   "audience": "FLINTA*-Personen, alle Level",
+   "categories": [
+    "FLINTA*"
+   ],
+   "district": "Charlottenburg-Wilmersdorf",
+   "foundAt": "2026-12-02",
+   "level": "BBV 3x3 Open Gym",
+   "organizer": "Berliner Basketball Verband",
+   "public": true,
+   "recurring": {
+    "extra": [
+     "2027-01-08"
+    ],
+    "freq": "monthly-first",
+    "from": "19:15",
+    "label": "jeden 1. Freitag im Monat, Start 08.01.2027",
+    "since": "2027-02-01",
+    "to": "21:30",
+    "weekday": 5,
+    "weekdays": [
+     5
+    ]
+   },
+   "setting": "halle",
+   "sourceName": "BBV 3x3",
+   "summary": "Jeden ersten Freitag im Monat gehört die Halle bei Friday Night Hoops FLINTA*-Personen: ein Schutzraum zum Spielen und Ausprobieren, egal ob du schon lange spielst oder ganz neu bist. Start ist am 08.01.2027. Anmeldung über die Umfrage im WhatsApp-Kanal „BBV 3X3-Community“.",
+   "summaryEn": "On the first Friday of each month, Friday Night Hoops belongs to FLINTA* people: a safe space to play and try things out, whether you have played for years or are completely new. It starts on 8 January 2027. Sign up via the poll in the WhatsApp channel “BBV 3X3-Community”.",
+   "title": "FLINTA* Night (Friday Night Hoops)",
+   "type": "gym",
+   "venue": "Typen Sporthalle, Olympiapark"
+  },
+  {
    "id": "bbv-friday-night-hoops",
-   "audience": "ab U16: U16, U18 und alle Älteren",
+   "audience": "U16, U18, Herren und Damen",
    "categories": [
     "U16",
     "U18",
@@ -54,27 +87,34 @@
     "Herren"
    ],
    "district": "Charlottenburg-Wilmersdorf",
-   "foundAt": "2026-10-18",
+   "foundAt": "2026-12-02",
    "level": "BBV 3x3 Open Gym",
-   "note": "Fällt bis auf Weiteres aus. Stand jetzt geht es nach den Ferien wieder los.",
-   "noteEn": "Cancelled until further notice. As things stand, sessions resume after the school holidays.",
    "organizer": "Berliner Basketball Verband",
    "public": true,
    "recurring": {
+    "except": [
+     "2026-12-25",
+     "2027-01-01",
+     "2027-01-08"
+    ],
     "freq": "weekly",
     "from": "19:15",
-    "label": "jeden Freitag",
+    "label": "jeden Freitag ab 04.12.",
+    "since": "2026-12-04",
+    "skipFirstSince": "2027-02-01",
     "to": "21:30",
-    "weekday": 5
+    "weekday": 5,
+    "weekdays": [
+     5
+    ]
    },
    "setting": "halle",
    "sourceName": "BBV 3x3",
-   "status": "abgesagt",
-   "summary": "Das Freitagsformat des BBV: Bei vielen Teams gibt es ein Mini-Turnier, bei einer mittleren Runde freies Spiel, bei einer kleinen Gruppe eine Skill-Session.",
-   "summaryEn": "The BBV's Friday format: with many teams there's a mini tournament, with a medium group free play, and with a small group a skills session.",
-   "title": "Friday Night Hoops",
+   "summary": "Das 3x3 Open Gym des BBV, jeden Freitag in der Typen Sporthalle im Olympiapark. Gespielt wird 3x3 an drei Körben, die Bälle sind vor Ort. Anmeldung über die Umfrage im WhatsApp-Kanal „BBV 3X3-Community“: Sie startet jeden Donnerstag, abstimmen bis Freitagmittag. Ab Januar ist der erste Freitag im Monat FLINTA* Night, am 25.12. und 01.01. ist frei.",
+   "summaryEn": "The BBV's 3x3 open gym, every Friday at the Typen Sporthalle in the Olympiapark. You play 3x3 on three hoops, balls are provided. Sign up via the poll in the WhatsApp channel “BBV 3X3-Community”: it opens every Thursday, vote by Friday noon. From January the first Friday of each month is FLINTA* Night; no session on 25 Dec and 1 Jan.",
+   "title": "Friday Night Hoops: 3x3 Open Gym",
    "type": "gym",
-   "venue": "Sporthalle im Olympiapark"
+   "venue": "Typen Sporthalle, Olympiapark"
   },
   {
    "id": "bbv-gamepoint-wittstock-2026",

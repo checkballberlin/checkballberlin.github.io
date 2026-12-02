@@ -27,8 +27,60 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:bbv-flinta-night@checkballberlin.github.io
+DTSTAMP:20261202T175055Z
+DTSTART;TZID=Europe/Berlin:20270205T191500
+DTEND;TZID=Europe/Berlin:20270205T213000
+RRULE:FREQ=MONTHLY;BYDAY=1FR
+SUMMARY:🏀 FLINTA* Night (Friday Night Hoops)
+LOCATION:Typen Sporthalle\, Olympiapark
+DESCRIPTION:Jeden ersten Freitag im Monat gehört die Halle bei Friday Nigh
+ t Hoops FLINTA*-Personen: ein Schutzraum zum Spielen und Ausprobieren\, eg
+ al ob du schon lange spielst oder ganz neu bist. Start ist am 08.01.2027. 
+ Anmeldung über die Umfrage im WhatsApp-Kanal „BBV 3X3-Community“.\nF
+ ür: FLINTA*-Personen\, alle Level\nVeranstalter: Berliner Basketball Verb
+ and\nAlle Termine: https://checkballberlin.github.io · Angaben ohne Gewä
+ hr
+END:VEVENT
+BEGIN:VEVENT
+UID:bbv-flinta-night-20270108@checkballberlin.github.io
+DTSTAMP:20261202T175055Z
+DTSTART;TZID=Europe/Berlin:20270108T191500
+DTEND;TZID=Europe/Berlin:20270108T213000
+SUMMARY:🏀 FLINTA* Night (Friday Night Hoops)
+LOCATION:Typen Sporthalle\, Olympiapark
+DESCRIPTION:Jeden ersten Freitag im Monat gehört die Halle bei Friday Nigh
+ t Hoops FLINTA*-Personen: ein Schutzraum zum Spielen und Ausprobieren\, eg
+ al ob du schon lange spielst oder ganz neu bist. Start ist am 08.01.2027. 
+ Anmeldung über die Umfrage im WhatsApp-Kanal „BBV 3X3-Community“.\nF
+ ür: FLINTA*-Personen\, alle Level\nVeranstalter: Berliner Basketball Verb
+ and\nAlle Termine: https://checkballberlin.github.io · Angaben ohne Gewä
+ hr
+END:VEVENT
+BEGIN:VEVENT
+UID:bbv-friday-night-hoops@checkballberlin.github.io
+DTSTAMP:20261202T175055Z
+DTSTART;TZID=Europe/Berlin:20261204T191500
+DTEND;TZID=Europe/Berlin:20261204T213000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+EXDATE;TZID=Europe/Berlin:20261225T191500,20270101T191500,20270108T191500,2
+ 0270205T191500,20270305T191500,20270402T191500,20270507T191500,20270604T19
+ 1500,20270702T191500,20270806T191500,20270903T191500,20271001T191500,20271
+ 105T191500,20271203T191500,20280107T191500
+SUMMARY:🏀 Friday Night Hoops: 3x3 Open Gym
+LOCATION:Typen Sporthalle\, Olympiapark
+DESCRIPTION:Das 3x3 Open Gym des BBV\, jeden Freitag in der Typen Sporthall
+ e im Olympiapark. Gespielt wird 3x3 an drei Körben\, die Bälle sind vor 
+ Ort. Anmeldung über die Umfrage im WhatsApp-Kanal „BBV 3X3-Community“
+ : Sie startet jeden Donnerstag\, abstimmen bis Freitagmittag. Ab Januar is
+ t der erste Freitag im Monat FLINTA* Night\, am 25.12. und 01.01. ist frei
+ .\nFür: U16\, U18\, Herren und Damen\nVeranstalter: Berliner Basketball V
+ erband\nAlle Termine: https://checkballberlin.github.io · Angaben ohne Ge
+ währ
+END:VEVENT
+BEGIN:VEVENT
 UID:freibeuter-freizeit-montag@checkballberlin.github.io
-DTSTAMP:20261202T172642Z
+DTSTAMP:20261202T175055Z
 DTSTART;TZID=Europe/Berlin:20261207T190000
 DTEND;TZID=Europe/Berlin:20261207T210000
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -43,7 +95,7 @@ URL:https://www.instagram.com/freibeuter2010/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-ferien-opengym-herbst-2026@checkballberlin.github.io
-DTSTAMP:20261202T172642Z
+DTSTAMP:20261202T175055Z
 DTSTART;TZID=Europe/Berlin:20261019T110000
 DTEND;TZID=Europe/Berlin:20261023T160000
 SUMMARY:🏀 Ferien Open Gym in der Seelenbinderhalle
@@ -57,7 +109,7 @@ URL:https://www.streetball-team.de/ferien-open-gym/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-open-gym-night-2026-11@checkballberlin.github.io
-DTSTAMP:20261202T172642Z
+DTSTAMP:20261202T175055Z
 DTSTART;TZID=Europe/Berlin:20261106T210000
 DTEND;TZID=Europe/Berlin:20261106T230000
 SUMMARY:🏀 Open Gym Night in Wedding
@@ -71,7 +123,7 @@ URL:https://www.streetball-team.de/open-gym-night/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-opengym-mittwoch@checkballberlin.github.io
-DTSTAMP:20261202T172642Z
+DTSTAMP:20261202T175055Z
 DTSTART;TZID=Europe/Berlin:20261202T170000
 DTEND;TZID=Europe/Berlin:20261202T180000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -86,7 +138,7 @@ URL:https://www.streetball-team.de/turniere-open-gym/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-opengym-montag@checkballberlin.github.io
-DTSTAMP:20261202T172642Z
+DTSTAMP:20261202T175055Z
 DTSTART;TZID=Europe/Berlin:20261207T190000
 DTEND;TZID=Europe/Berlin:20261207T203000
 RRULE:FREQ=WEEKLY;BYDAY=MO

@@ -78,15 +78,41 @@ def vevent(item, stamp, today):
     if rec and (rec.get("freq") == "irregular" or not hm(rec.get("from"))) and parse(item.get("start"))[0] is not None:
         rec = None  # einmaliges Open Gym mit Datum
     lines = ["BEGIN:VEVENT", f"UID:{item['id']}@checkballberlin.github.io", f"DTSTAMP:{stamp}"]
+    extra_events = []  # (start, end) of additional single sessions outside the weekly/monthly rule
     if rec:
         days = rec.get("weekdays") if isinstance(rec.get("weekdays"), list) else ([rec["weekday"]] if isinstance(rec.get("weekday"), int) else [])
         days = [d for d in days if isinstance(d, int) and 0 <= d <= 6]
         t0, t1 = hm(rec.get("from")), hm(rec.get("to"))
         if not days or rec.get("freq") == "irregular" or not t0:
             return None
-        first = today
-        while (first.isoweekday() % 7) not in days:
-            first += datetime.timedelta(days=1)
+        since = str(rec.get("since") or "")
+        except_ = set(x for x in (rec.get("except") or []) if isinstance(x, str))
+        extra = sorted(x for x in (rec.get("extra") or []) if isinstance(x, str))
+        skip_first = str(rec.get("skipFirstSince") or "")
+        monthly = rec.get("freq") == "monthly-first"
+
+        def by_rule(d):  # would the RRULE alone produce a session on d?
+            return (d.isoweekday() % 7) in days and (not monthly or d.day <= 7)
+
+        def allowed(d):  # does the rule produce a session on d that really takes place?
+            k = d.isoformat()
+            if not by_rule(d) or (since and k < since) or k in except_:
+                return False
+            return not (skip_first and k >= skip_first and d.day <= 7)
+
+        def span(d):
+            a = datetime.datetime.combine(d, datetime.time(*t0))
+            return a, (datetime.datetime.combine(d, datetime.time(*t1)) if t1 else a + datetime.timedelta(hours=2))
+
+        extra_days = [datetime.date.fromisoformat(x) for x in extra if x >= today.isoformat()]
+        extra_days = [d for d in extra_days if not allowed(d)]
+        first = next((today + datetime.timedelta(days=i) for i in range(400) if allowed(today + datetime.timedelta(days=i))), None)
+        single = False
+        if first is None:
+            if not extra_days:
+                return None
+            first, extra_days, single = extra_days[0], extra_days[1:], True
+        extra_events = [span(d) for d in extra_days]
         start = datetime.datetime.combine(first, datetime.time(*t0))
         end = datetime.datetime.combine(first, datetime.time(*t1)) if t1 else start + datetime.timedelta(hours=2)
         if rec.get("freq") == "monthly-first":
@@ -96,7 +122,14 @@ def vevent(item, stamp, today):
         until, _ = parse(rec.get("until") or "")
         if isinstance(until, datetime.date):
             rule += ";UNTIL=" + until.strftime("%Y%m%d") + "T235959Z"
-        lines += [f"DTSTART;TZID={TZ}:{fmt_dt(start)}", f"DTEND;TZID={TZ}:{fmt_dt(end)}", rule]
+        lines += [f"DTSTART;TZID={TZ}:{fmt_dt(start)}", f"DTEND;TZID={TZ}:{fmt_dt(end)}"]
+        if not single:
+            lines.append(rule)
+            # sessions the rule produces that do not take place (holidays, skipped first weekdays)
+            horizon = [first + datetime.timedelta(days=i) for i in range(400)]
+            ex = [d for d in horizon if by_rule(d) and not allowed(d)]
+            if ex:
+                lines.append(f"EXDATE;TZID={TZ}:" + ",".join(fmt_dt(datetime.datetime.combine(d, datetime.time(*t0))) for d in ex))
     else:
         s, s_time = parse(item.get("start"))
         if s is None:
@@ -126,6 +159,22 @@ def vevent(item, stamp, today):
     if item.get("type") == "turnier":
         lines += ["BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc("Morgen: " + item.get("title", "")), "TRIGGER:-P1D", "END:VALARM"]
     lines.append("END:VEVENT")
+    main = lines
+    for a, b in extra_events:  # extra sessions become their own single events
+        ev = []
+        for l in main:
+            key = l.split(":")[0].split(";")[0]
+            if key == "UID":
+                ev.append(f"UID:{item['id']}-{a.strftime('%Y%m%d')}@checkballberlin.github.io")
+            elif key == "DTSTART":
+                ev.append(f"DTSTART;TZID={TZ}:{fmt_dt(a)}")
+            elif key == "DTEND":
+                ev.append(f"DTEND;TZID={TZ}:{fmt_dt(b)}")
+            elif key in ("RRULE", "EXDATE"):
+                continue
+            else:
+                ev.append(l)
+        lines = lines + ev
     return lines
 
 

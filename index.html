@@ -654,25 +654,32 @@ textarea.input{min-height:84px;resize:vertical}
     return src.filter(function (d, i, a) { return typeof d === 'number' && d >= 0 && d <= 6 && a.indexOf(d) === i; })
       .sort(function (a, b) { return ((a + 6) % 7) - ((b + 6) % 7); });
   }
+  /* Optional limits on a recurring entry (all dates as YYYY-MM-DD):
+     since = first session, except = dates without a session, extra = additional dates,
+     skipFirstSince = from this date on, the first such weekday of each month is left out. */
+  function recAllows(rec, d) {
+    var k = ymd(d);
+    if (str(rec.since) && k < rec.since) return false;
+    if (Array.isArray(rec.except) && rec.except.indexOf(k) > -1) return false;
+    if (str(rec.skipFirstSince) && k >= rec.skipFirstSince && d.getDate() <= 7) return false;
+    return true;
+  }
+  function recExtra(rec, d) { return Array.isArray(rec.extra) && rec.extra.indexOf(ymd(d)) > -1; }
+  function recOnDay(rec, d) {
+    if (recExtra(rec, d)) return true;
+    var days = recDays(rec);
+    if (rec.freq === 'irregular' || days.indexOf(d.getDay()) < 0 || !recAllows(rec, d)) return false;
+    return rec.freq !== 'monthly-first' || d.getDate() <= 7;
+  }
   function nextOccurrence(rec, from) {
     var days = recDays(rec);
     if (!days.length || rec.freq === 'irregular') return null;
     var t = hm(rec.from) || [0, 0];
     var tt = hm(rec.to);
     var now = from || new Date();
-    if (rec.freq === 'monthly-first') {
-      for (var k = 0; k < 3; k++) {
-        var first = new Date(now.getFullYear(), now.getMonth() + k, 1);
-        while (first.getDay() !== days[0]) first.setDate(first.getDate() + 1);
-        var cand = new Date(first.getFullYear(), first.getMonth(), first.getDate(), t[0], t[1]);
-        var end = tt ? new Date(first.getFullYear(), first.getMonth(), first.getDate(), tt[0], tt[1]) : cand;
-        if (end >= now) return cand;
-      }
-      return null;
-    }
-    for (var i = 0; i < 8; i++) {
+    for (var i = 0; i < 120; i++) {
       var d = addDays(sod(now), i);
-      if (days.indexOf(d.getDay()) < 0) continue;
+      if (!recOnDay(rec, d)) continue;
       var c = new Date(d.getFullYear(), d.getMonth(), d.getDate(), t[0], t[1]);
       var e2 = tt ? new Date(d.getFullYear(), d.getMonth(), d.getDate(), tt[0], tt[1]) : c;
       if (e2 >= now) return c;
@@ -682,12 +689,7 @@ textarea.input{min-height:84px;resize:vertical}
   function occursOn(item, day) {
     if (isCancelled(item)) return false;
     var rec = item.recurring;
-    if (rec) {
-      var rdays = recDays(rec);
-      if (rec.freq === 'irregular' || rdays.indexOf(day.getDay()) < 0) return false;
-      if (rec.freq === 'monthly-first') return day.getDate() <= 7;
-      return true;
-    }
+    if (rec) return recOnDay(rec, day);
     var s = parseDate(item.start); if (!s) return false;
     var e = parseDate(item.end) || s;
     return sod(day) >= sod(s) && sod(day) <= sod(e);
@@ -786,7 +788,9 @@ textarea.input{min-height:84px;resize:vertical}
       var e = t2 ? new Date(s.getFullYear(), s.getMonth(), s.getDate(), t2[0], t2[1]) : new Date(s.getTime() + 7200000);
       dates = stamp(s) + '/' + stamp(e);
       var codes = ['SU', 'MO', 'TU', 'WE', 'TH', 'FR', 'SA'], rdays = recDays(item.recurring);
-      var rr = item.recurring.freq === 'monthly-first' ? 'RRULE:FREQ=MONTHLY;BYDAY=1' + codes[rdays[0]] : 'RRULE:FREQ=WEEKLY;BYDAY=' + rdays.map(function (d) { return codes[d]; }).join(',');
+      var rr = item.recurring.freq === 'monthly-first' ? 'RRULE:FREQ=MONTHLY;BYDAY=1' + codes[rdays[0]]
+        : (str(item.recurring.skipFirstSince) && ymd(s) >= item.recurring.skipFirstSince && rdays.length === 1) ? 'RRULE:FREQ=MONTHLY;BYDAY=2' + codes[rdays[0]] + ',3' + codes[rdays[0]] + ',4' + codes[rdays[0]] + ',5' + codes[rdays[0]]
+        : 'RRULE:FREQ=WEEKLY;BYDAY=' + rdays.map(function (d) { return codes[d]; }).join(',');
       return base + '&text=' + encodeURIComponent(title) + '&dates=' + dates + '&ctz=Europe%2FBerlin&recur=' + encodeURIComponent(rr) + '&location=' + encodeURIComponent(loc) + '&details=' + encodeURIComponent(details);
     }
     if (!parseDate(item.start)) return '';
@@ -1044,7 +1048,7 @@ textarea.input{min-height:84px;resize:vertical}
     if (!el) return;
     if (state.status !== 'live') { el.innerHTML = ''; return; }
     var limit = addDays(sod(new Date()), 7);
-    var gyms = byType('gym').filter(function (g) { var s = startOf(g); return s && s < limit && (!hasPrefs() || areaMatch(g)); })
+    var gyms = byType('gym').filter(function (g) { var s = startOf(g); return s && s < limit && !isPast(g) && (g.recurring || sod(parseDate(g.end) || s) >= sod(new Date())) && (!hasPrefs() || areaMatch(g)); })
       .sort(function (a, b) { return startOf(a) - startOf(b); }).slice(0, 4);
     var h = '<div class="pane-head"><h2 class="h-sec">Open Gyms diese Woche</h2><button class="linkbtn" type="button" data-act="tab" data-tab="gyms">Alle Open Gyms</button></div>';
     if (!gyms.length) { el.innerHTML = h + '<p class="sub" style="margin:0">In den nächsten 7 Tagen kein Open Gym im Feed. Kennst du eins? Trag es im Tab „Open Gyms“ ein.</p>'; return; }
