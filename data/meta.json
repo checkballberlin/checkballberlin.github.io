@@ -1,14 +1,14 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-02T05:58:00+01:00",
+ "lastRun": "2026-12-02T17:58:00+01:00",
  "log": [
-  "05:58  Morgenlauf · Stadt: Berlin",
-  "FIBA 3x3 / Websuche (Dez. 2026 – Jan. 2027, Berlin, Potsdam, Brandenburg): keine neuen Events.",
+  "17:58  Abendlauf · Stadt: Berlin",
+  "FIBA 3x3 / Websuche (Dez. 2026 – Jan. 2027, Berlin/Brandenburg): keine neuen Events.",
   "BBV Winterturnier 20.12.: weiter kein öffentlicher Ort gefunden.",
-  "Streetball-Team: Open Gyms Mo/Mi laufen im Dezember weiter (bereits erfasst).",
-  "visitBerlin (3 Nodes), Bezirksamt Mitte, Meetup, BBV-Lehrgang geprüft: nichts übernehmbar.",
-  "Bestand jetzt 47 items (Freibeuter Freizeit Montag seit gestern); alle mit summaryEn und district.",
-  "Keine Änderungen an items; keine Community-Meldungen.",
+  "Streetball-Team: Open Gym Mi (2.–30.12.) und Weekly Gym Mo (7.–28.12.) bestätigt, bereits erfasst.",
+  "visitBerlin: Berlin Dreams (bis 03.04.2027, erfasst), TuS Neukölln Sommerfest (Juli 2026, vergangen, ohne Tag) – nichts übernommen.",
+  "DBB, bbv-inside, Weihnachtsturniere (Websuche): nichts Neues mit Berlin-Bezug.",
+  "Keine Änderungen an items (47, alle mit summaryEn); keine Community-Meldungen.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
@@ -153,5 +153,5 @@
   "soon": 4,
   "sources": 23
  },
- "exportedAt": "2026-12-02T05:26:10+00:00"
+ "exportedAt": "2026-12-02T17:26:42+00:00"
 }
