@@ -709,6 +709,8 @@ textarea.input{min-height:84px;resize:vertical}
   }
   /* Keys stay remembered two weeks, so a running multi-day Open Gym keeps its yes. */
   function rsvpCutoff() { return ymd(addDays(new Date(), -14)); }
+  /* Registration links only count as FIBA when they point to play.fiba3x3.com. */
+  function isFibaUrl(u) { return /^https:\/\/([a-z0-9-]+\.)*fiba3x3\.com\//i.test(str(u)); }
   function startOf(item) {
     if (isCancelled(item)) return null;
     if (item.recurring) return nextOccurrence(item.recurring);
@@ -848,7 +850,7 @@ textarea.input{min-height:84px;resize:vertical}
         var dd = dayDiff(new Date(), dl);
         if (dd >= 0 && dd <= 14) out.push('<span class="pill soon">Anmeldung ' + (dd === 0 ? 'endet heute' : 'noch ' + dd + (dd === 1 ? ' Tag' : ' Tage')) + '</span>');
       }
-      if (safeUrl(item.regUrl) && !isPlanned(item)) out.push('<span class="pill ok">Anmeldung über FIBA</span>');
+      if (safeUrl(item.regUrl) && !isPlanned(item)) out.push('<span class="pill ok">' + (isFibaUrl(item.regUrl) ? 'Anmeldung über FIBA' : 'Anmeldung online') + '</span>');
       if (forMe(item)) out.push('<span class="pill forme">Für dich</span>');
     }
     if (showNewBadge(item) && !isPast(item)) out.push('<span class="pill new">neu</span>');
@@ -904,8 +906,8 @@ textarea.input{min-height:84px;resize:vertical}
       h += sourceLine(item);
     }
     h += '<div class="actions">';
-    if (reg && !past) h += '<a class="btn primary" href="' + esc(reg) + '" target="_blank" rel="noopener">' + (item.type === 'turnier' ? 'Zur FIBA-Anmeldung' : 'Zur Anmeldung') + I.ext + '</a>';
-    else if (reg && past) h += '<a class="btn" href="' + esc(reg) + '" target="_blank" rel="noopener">FIBA-Eventseite' + I.ext + '</a>';
+    if (reg && !past) h += '<a class="btn primary" href="' + esc(reg) + '" target="_blank" rel="noopener">' + (item.type === 'turnier' && isFibaUrl(reg) ? 'Zur FIBA-Anmeldung' : 'Zur Anmeldung') + I.ext + '</a>';
+    else if (reg && past) h += '<a class="btn" href="' + esc(reg) + '" target="_blank" rel="noopener">' + (isFibaUrl(reg) ? 'FIBA-Eventseite' : 'Eventseite') + I.ext + '</a>';
     else if (src && !open) h += '<a class="btn" href="' + esc(src) + '" target="_blank" rel="noopener">Quelle' + I.ext + '</a>';
     if (!past) h += '<button class="btn icon" type="button" data-act="save" data-id="' + id + '" aria-pressed="' + saved + '" aria-label="' + (saved ? 'Gemerkt, entfernen' : 'Merken') + '" title="Merken">' + I.star + '</button>';
     if (cal) h += '<a class="btn icon" href="' + esc(cal) + '" target="_blank" rel="noopener" aria-label="In Google Kalender eintragen" title="In Google Kalender eintragen">' + I.cal + '</a>';
@@ -963,7 +965,7 @@ textarea.input{min-height:84px;resize:vertical}
       byType('gym').forEach(function (g) { if (occursOn(g, day)) g7++; });
     }
     var upcoming = state.items.filter(function (i) { return i.type !== 'news' && !isPast(i) && (i.recurring || parseDate(i.start)); })
-      .map(function (i) { return { i: i, s: startOf(i) }; }).filter(function (x) { return x.s; })
+      .map(function (i) { return { i: i, s: startOf(i) }; }).filter(function (x) { return x.s && x.s >= sod(now); })
       .sort(function (a, b) { return a.s - b.s; });
     var nx = upcoming[0];
     var end = addDays(now, 6);
@@ -1891,7 +1893,7 @@ textarea.input{min-height:84px;resize:vertical}
     'Alle 3x3-Turniere in Berlin und Umland, mit Erinnerung am Vortag.': 'All 3x3 tournaments in Berlin and the surrounding area, with a reminder the day before.',
     'Alle Angaben ohne Gewähr. Maßgeblich sind die Angaben der Veranstalter und der FIBA-Anmeldung.': 'All information without guarantee. The organiser and the FIBA registration page are authoritative.',
     'Alle regelmäßigen und einmaligen Open Gyms.': 'All regular and one-off Open Gyms.',
-    'Anmeldeschluss in 48 Stunden': 'Registration closes in 48 hours', 'Anmeldung': 'Registration', 'Anmeldung über FIBA': 'Register via FIBA', 'Art': 'Type',
+    'Anmeldeschluss in 48 Stunden': 'Registration closes in 48 hours', 'Anmeldung': 'Registration', 'Anmeldung über FIBA': 'Register via FIBA', 'Anmeldung online': 'Online registration', 'Eventseite': 'Event page', 'Art': 'Type',
     'Bei jedem Turnier führt ein Tipp zur FIBA-Anmeldung oder zur Seite des Veranstalters.': 'For every tournament, one tap takes you to the FIBA registration or the organiser’s page.',
     'Benachrichtigungen': 'Notifications', 'Berlin + Umland': 'Berlin + surroundings', 'Bezirk': 'District', 'Bezirk wählen': 'Choose district', 'Bis': 'Until',
     'Camp, Liga, Streetball-Turnier oder Watch Party in Berlin: Melde es hier, der Agent prüft es und nimmt es auf.': 'Camp, league, streetball tournament or watch party in Berlin: report it here, the agent checks it and adds it.',
