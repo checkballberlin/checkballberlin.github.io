@@ -1,13 +1,13 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-03T05:57:00+01:00",
+ "lastRun": "2026-12-03T17:57:00+01:00",
  "log": [
-  "05:57  Morgenlauf · Stadt: Berlin",
-  "FIBA 3x3 / Websuche (Dez. 2026 – Jan. 2027, Berlin/Brandenburg, Weihnachtsturniere): keine neuen Events.",
-  "BBV (binb.info): keine neuen Termine; Winterturnier 20.12. weiter ohne öffentlichen Ort.",
-  "Streetball-Team: Nights, Open Gym Mi und Weekly Gym Mo unverändert; Winterferien-Open-Gym noch nicht ausgeschrieben.",
-  "visitBerlin: geprüfte Nodes vergangen oder bereits erfasst (Berlin Dreams).",
-  "DBB 3x3, FLINTA*-Angebote, Pickup-Runs (Websuche): nichts Neues.",
+  "17:57  Abendlauf · Stadt: Berlin",
+  "FIBA 3x3 / Websuche (Dez. 2026 – Jan. 2027, Berlin/Brandenburg/Potsdam): keine neuen Events.",
+  "BBV (binb.info): nur Betreuer*innenlehrgang (kein Spieler-Event); Winterturnier 20.12. weiter ohne öffentlichen Ort.",
+  "Streetball-Team: Nights ab 11.12. unverändert; Ferien Open Gym nur Herbst (vergangen), Winterferien noch nicht ausgeschrieben.",
+  "visitBerlin: Nodes 2283837 und 2253951 vergangen; übrige bereits erfasst.",
+  "Meetup „womens-basketball-berlin“: Gruppe nicht mehr vorhanden; Pickup/FLINTA*-Suche ohne Neues.",
   "Keine Änderungen an items (48, alle mit summaryEn); keine Community-Meldungen.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
@@ -15,31 +15,31 @@
  "sources": [
   {
    "name": "FIBA 3x3 (play.fiba3x3.com)",
-   "note": "Direktabruf blockiert; Websuche am 03.12. (morgens) ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
+   "note": "Direktabruf blockiert; Websuche am 03.12. (abends) ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
    "status": "blockiert",
    "url": "https://play.fiba3x3.com/events/df43cac9-12ae-449e-b24c-af2a09b25fae"
   },
   {
    "name": "DBB 3x3: News",
-   "note": "03.12. abgerufen: keine datierten neuen Meldungen, kein Berlin-Bezug.",
+   "note": "03.12. (morgens) abgerufen: keine datierten neuen Meldungen, kein Berlin-Bezug.",
    "status": "ok",
    "url": "https://3x3.basketball-bund.de/news/"
   },
   {
    "name": "DBB 3x3: Kalender (iCal)",
-   "note": "In diesem Lauf nicht erneut geprüft; zuletzt keine Termine aus Berlin oder Brandenburg.",
+   "note": "Zuletzt keine Termine aus Berlin oder Brandenburg.",
    "status": "ok",
    "url": "https://3x3.basketball-bund.de/wp-json/dbb21/v1/event-calendar"
   },
   {
    "name": "Berliner Basketball Verband (binb.info)",
-   "note": "03.12.: News-Seite abgerufen; keine Termine ab 03.12., Winterturnier 20.12. weiter ohne öffentlichen Ort.",
+   "note": "03.12. abends: nur Betreuer*innenlehrgang (Trainerausbildung); Winterturnier 20.12. weiter ohne öffentlichen Ort.",
    "status": "ok",
    "url": "https://www.binb.info/puls/news"
   },
   {
    "name": "Streetball-Team Berlin",
-   "note": "03.12. geprüft: Streetball Nights (11.12., 15.01., 29.01., 19.02., 05.03., 19.03.), Open Gym Mi und Weekly Gym Mo unverändert und erfasst; noch kein Ferien Open Gym für die Winterferien veröffentlicht.",
+   "note": "03.12. abends geprüft: Streetball Nights (11.12., 15.01., 29.01., 19.02., 05.03., 19.03.) unverändert; Ferien Open Gym nur Herbst 2026, Winterferien noch nicht ausgeschrieben.",
    "status": "ok",
    "url": "https://www.streetball-team.de/"
   },
@@ -57,7 +57,7 @@
   },
   {
    "name": "Brandenburgischer Basketball-Verband",
-   "note": "29.11. geprüft: Prenzlau (13.12.) erfasst. 02.12. Websuche Potsdam/Brandenburg: nichts Neues.",
+   "note": "29.11. geprüft: Prenzlau (13.12.) erfasst. 03.12. Websuche Potsdam/Brandenburg Jan. 2027: nichts Neues.",
    "status": "ok",
    "url": "https://bbv-inside.de/veranstaltungen/"
   },
@@ -69,19 +69,19 @@
   },
   {
    "name": "Berliner Sportkalender / visitBerlin",
-   "note": "03.12.: Nodes 2294715 (Berlin Dreams, erfasst), 2287530, 2287735, 2290855 geprüft – vergangen bzw. erfasst; 2262873 nicht abrufbar.",
+   "note": "03.12.: Nodes 2294715, 2287530, 2287735, 2290855, 2283837, 2253951 geprüft – vergangen bzw. erfasst; 2262873 nicht abrufbar.",
    "status": "ok",
    "url": "https://www.visitberlin.de/de/sport-berlin"
   },
   {
    "name": "Vom Land Berlin geförderte Sportveranstaltungen",
-   "note": "Keine Basketball-Veranstaltung ab November; in diesem Lauf nicht erneut geprüft.",
+   "note": "Keine Basketball-Veranstaltung ab November.",
    "status": "ok",
    "url": "https://www.berlin.de/sen/inneres/sportmetropole-berlin/sport-erleben/gefoerderte-veranstaltungen/gefoerderte-veranstaltungen-1207961.php"
   },
   {
    "name": "Ballhaus Ost",
-   "note": "Streetball-Turnier und FLINTA+-Training nur 2025; in diesem Lauf nicht erneut geprüft.",
+   "note": "Streetball-Turnier und FLINTA+-Training nur 2025.",
    "status": "ok",
    "url": "https://www.ballhausost.de/flinta-basketball/?lang=en"
   },
@@ -99,7 +99,7 @@
   },
   {
    "name": "Bezirksamt Mitte (Sportamt)",
-   "note": "02.12.: Einladung FLINTA*-Sport-Runde (Juni/Aug. 2026) ist eine Fachsitzung, kein öffentliches Spieler-Event – nicht übernommen.",
+   "note": "02.12.: Einladung FLINTA*-Sport-Runde ist eine Fachsitzung, kein öffentliches Spieler-Event – nicht übernommen.",
    "status": "ok",
    "url": "https://www.berlin.de/ba-mitte/politik-und-verwaltung/aemter/schul-und-sportamt/sport/4ws_einladung.pdf"
   },
@@ -128,18 +128,24 @@
   },
   {
    "name": "FLINTA*-Angebote (Websuche)",
-   "note": "03.12.: keine neuen Berliner Angebote.",
+   "note": "03.12. abends: keine neuen Berliner Angebote.",
    "status": "ok"
   },
   {
    "name": "Meetup: Women's and FLINTA Outdoor Pick up Basketball",
-   "note": "03.12.: Event 314210644 ist vom 11.04.2026; keine kommenden Termine sichtbar – beobachten.",
+   "note": "03.12.: letztes Event vom 11.04.2026; keine kommenden Termine sichtbar – beobachten.",
    "status": "ok",
    "url": "https://www.meetup.com/womens-and-flinta-outdoor-pick-up-basketball/"
   },
   {
+   "name": "Meetup: womens-basketball-berlin",
+   "note": "03.12.: Gruppe nicht gefunden (nicht mehr vorhanden).",
+   "status": "ok",
+   "url": "https://www.meetup.com/womens-basketball-berlin"
+  },
+  {
    "name": "Internationale Pickup-Runs (Websuche)",
-   "note": "03.12.: keine öffentlich ausgeschriebenen Runs gefunden.",
+   "note": "03.12. abends: keine öffentlich ausgeschriebenen Runs gefunden.",
    "status": "ok"
   },
   {
@@ -151,7 +157,7 @@
  "stats": {
   "items": 48,
   "soon": 4,
-  "sources": 23
+  "sources": 24
  },
- "exportedAt": "2026-12-03T05:26:12+00:00"
+ "exportedAt": "2026-12-03T17:26:24+00:00"
 }
