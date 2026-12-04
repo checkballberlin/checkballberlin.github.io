@@ -1,13 +1,13 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-03T17:57:00+01:00",
+ "lastRun": "2026-12-04T06:05:00+01:00",
  "log": [
-  "17:57  Abendlauf · Stadt: Berlin",
+  "06:05  Morgenlauf · Stadt: Berlin",
   "FIBA 3x3 / Websuche (Dez. 2026 – Jan. 2027, Berlin/Brandenburg/Potsdam): keine neuen Events.",
-  "BBV (binb.info): nur Betreuer*innenlehrgang (kein Spieler-Event); Winterturnier 20.12. weiter ohne öffentlichen Ort.",
-  "Streetball-Team: Nights ab 11.12. unverändert; Ferien Open Gym nur Herbst (vergangen), Winterferien noch nicht ausgeschrieben.",
-  "visitBerlin: Nodes 2283837 und 2253951 vergangen; übrige bereits erfasst.",
-  "Meetup „womens-basketball-berlin“: Gruppe nicht mehr vorhanden; Pickup/FLINTA*-Suche ohne Neues.",
+  "visitBerlin: Nodes 2286182 (FLINTA*-Turnier/DM-Quali 30.–31.05.) und 2287392 (3x3 Series 20.–21.06.) vergangen und bereits erfasst.",
+  "BBV: keine neue öffentliche Ankündigung; Winterturnier 20.12. weiter ohne öffentlichen Ort.",
+  "Streetball-Team: Winterferien-Angebote noch nicht ausgeschrieben; Nights unverändert.",
+  "DBB 3x3 News und Pickup-/Open-Gym-Suche (Meetup, tip Berlin): nichts Neues für Berlin.",
   "Keine Änderungen an items (48, alle mit summaryEn); keine Community-Meldungen.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
@@ -159,5 +159,5 @@
   "soon": 4,
   "sources": 24
  },
- "exportedAt": "2026-12-03T17:26:24+00:00"
+ "exportedAt": "2026-12-04T05:25:40+00:00"
 }
