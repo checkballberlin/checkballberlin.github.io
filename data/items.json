@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T05:25:40+00:00",
+ "generatedAt": "2026-12-04T17:25:45+00:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -623,40 +623,6 @@
    "venue": "Grundschule am Gruscheweg, Gruscheweg 52-54, 15366 Neuenhagen bei Berlin"
   },
   {
-   "id": "streetballteam-ferien-opengym-herbst-2026",
-   "categories": [
-    "Offen"
-   ],
-   "district": "Pankow",
-   "end": "2026-10-23T16:00",
-   "foundAt": "2026-10-19",
-   "level": "",
-   "organizer": "Streetball-Team Berlin (GSJ gGmbH)",
-   "price": "kostenlos",
-   "recurring": {
-    "freq": "irregular",
-    "from": "11:00",
-    "to": "16:00",
-    "weekday": 1,
-    "weekdays": [
-     1,
-     2,
-     3,
-     4,
-     5
-    ]
-   },
-   "setting": "halle",
-   "sourceName": "Streetball-Team Berlin",
-   "sourceUrl": "https://www.streetball-team.de/ferien-open-gym/",
-   "start": "2026-10-19T11:00",
-   "summary": "In den Herbstferien täglich offene Halle zum Reinkommen, wann man will. Kostenlos und ohne Anmeldung, eigenen Ball und Hallenschuhe mitbringen.",
-   "summaryEn": "Open gym every day during the autumn holidays, drop in whenever you like. Free and no registration; bring your own ball and indoor shoes.",
-   "title": "Ferien Open Gym in der Seelenbinderhalle",
-   "type": "gym",
-   "venue": "Seelenbinderhalle, Paul-Heyse-Straße 26"
-  },
-  {
    "id": "streetballteam-indoor-grundschulturnier-2027",
    "audience": "Mädchen und Jungen der Jahrgänge 2014 bis 2017 von Berliner Schulen mit Grundstufe",
    "categories": [
@@ -676,36 +642,6 @@
    "title": "Indoor Streetball Challenge: Grundschulturnier",
    "type": "turnier",
    "venue": "Max-Schmeling-Halle, Nebenhallen A und B, Am Falkplatz 1"
-  },
-  {
-   "id": "streetballteam-open-gym-night-2026-11",
-   "categories": [
-    "Offen"
-   ],
-   "district": "Mitte",
-   "end": "2026-11-06T23:00",
-   "foundAt": "2026-10-19",
-   "level": "",
-   "organizer": "Streetball-Team Berlin (GSJ gGmbH)",
-   "price": "kostenlos",
-   "recurring": {
-    "freq": "irregular",
-    "from": "21:00",
-    "to": "23:00",
-    "weekday": 5,
-    "weekdays": [
-     5
-    ]
-   },
-   "setting": "halle",
-   "sourceName": "Streetball-Team Berlin",
-   "sourceUrl": "https://www.streetball-team.de/open-gym-night/",
-   "start": "2026-11-06T21:00",
-   "summary": "Freies Spiel auf Halbfeld und Ganzfeld am Freitagabend. Kostenlos, einfach vorbeikommen.",
-   "summaryEn": "Free play on half court and full court on Friday night. Free of charge, just drop by.",
-   "title": "Open Gym Night in Wedding",
-   "type": "gym",
-   "venue": "Sporthalle der Anna-Lindh-Schule, Reinickendorfer Straße 60"
   },
   {
    "id": "streetballteam-opengym-mittwoch",

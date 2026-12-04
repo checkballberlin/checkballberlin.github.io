@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bbv-flinta-night@checkballberlin.github.io
-DTSTAMP:20261204T052540Z
+DTSTAMP:20261204T172545Z
 DTSTART;TZID=Europe/Berlin:20270205T191500
 DTEND;TZID=Europe/Berlin:20270205T213000
 RRULE:FREQ=MONTHLY;BYDAY=1FR
@@ -44,7 +44,7 @@ DESCRIPTION:Jeden ersten Freitag im Monat gehört die Halle bei Friday Nigh
 END:VEVENT
 BEGIN:VEVENT
 UID:bbv-flinta-night-20270108@checkballberlin.github.io
-DTSTAMP:20261204T052540Z
+DTSTAMP:20261204T172545Z
 DTSTART;TZID=Europe/Berlin:20270108T191500
 DTEND;TZID=Europe/Berlin:20270108T213000
 SUMMARY:🏀 FLINTA* Night (Friday Night Hoops)
@@ -59,7 +59,7 @@ DESCRIPTION:Jeden ersten Freitag im Monat gehört die Halle bei Friday Nigh
 END:VEVENT
 BEGIN:VEVENT
 UID:bbv-friday-night-hoops@checkballberlin.github.io
-DTSTAMP:20261204T052540Z
+DTSTAMP:20261204T172545Z
 DTSTART;TZID=Europe/Berlin:20261204T191500
 DTEND;TZID=Europe/Berlin:20261204T213000
 RRULE:FREQ=WEEKLY;BYDAY=FR
@@ -80,7 +80,7 @@ DESCRIPTION:Das 3x3 Open Gym des BBV\, jeden Freitag in der Typen Sporthall
 END:VEVENT
 BEGIN:VEVENT
 UID:freibeuter-freizeit-montag@checkballberlin.github.io
-DTSTAMP:20261204T052540Z
+DTSTAMP:20261204T172545Z
 DTSTART;TZID=Europe/Berlin:20261207T190000
 DTEND;TZID=Europe/Berlin:20261207T210000
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -94,36 +94,8 @@ DESCRIPTION:Die Berliner Freibeuter haben jeden Montag eine offene Freizeit
 URL:https://www.instagram.com/freibeuter2010/
 END:VEVENT
 BEGIN:VEVENT
-UID:streetballteam-ferien-opengym-herbst-2026@checkballberlin.github.io
-DTSTAMP:20261204T052540Z
-DTSTART;TZID=Europe/Berlin:20261019T110000
-DTEND;TZID=Europe/Berlin:20261023T160000
-SUMMARY:🏀 Ferien Open Gym in der Seelenbinderhalle
-LOCATION:Seelenbinderhalle\, Paul-Heyse-Straße 26
-DESCRIPTION:In den Herbstferien täglich offene Halle zum Reinkommen\, wann
-  man will. Kostenlos und ohne Anmeldung\, eigenen Ball und Hallenschuhe mi
- tbringen.\nKosten: kostenlos\nVeranstalter: Streetball-Team Berlin (GSJ gG
- mbH)\nQuelle: https://www.streetball-team.de/ferien-open-gym/\nAlle Termin
- e: https://checkballberlin.github.io · Angaben ohne Gewähr
-URL:https://www.streetball-team.de/ferien-open-gym/
-END:VEVENT
-BEGIN:VEVENT
-UID:streetballteam-open-gym-night-2026-11@checkballberlin.github.io
-DTSTAMP:20261204T052540Z
-DTSTART;TZID=Europe/Berlin:20261106T210000
-DTEND;TZID=Europe/Berlin:20261106T230000
-SUMMARY:🏀 Open Gym Night in Wedding
-LOCATION:Sporthalle der Anna-Lindh-Schule\, Reinickendorfer Straße 60
-DESCRIPTION:Freies Spiel auf Halbfeld und Ganzfeld am Freitagabend. Kostenl
- os\, einfach vorbeikommen.\nKosten: kostenlos\nVeranstalter: Streetball-Te
- am Berlin (GSJ gGmbH)\nQuelle: https://www.streetball-team.de/open-gym-nig
- ht/\nAlle Termine: https://checkballberlin.github.io · Angaben ohne Gewä
- hr
-URL:https://www.streetball-team.de/open-gym-night/
-END:VEVENT
-BEGIN:VEVENT
 UID:streetballteam-opengym-mittwoch@checkballberlin.github.io
-DTSTAMP:20261204T052540Z
+DTSTAMP:20261204T172545Z
 DTSTART;TZID=Europe/Berlin:20261209T170000
 DTEND;TZID=Europe/Berlin:20261209T180000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -138,7 +110,7 @@ URL:https://www.streetball-team.de/turniere-open-gym/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-opengym-montag@checkballberlin.github.io
-DTSTAMP:20261204T052540Z
+DTSTAMP:20261204T172545Z
 DTSTART;TZID=Europe/Berlin:20261207T190000
 DTEND;TZID=Europe/Berlin:20261207T203000
 RRULE:FREQ=WEEKLY;BYDAY=MO

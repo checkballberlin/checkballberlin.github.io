@@ -1,27 +1,27 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-04T06:05:00+01:00",
+ "lastRun": "2026-12-04T17:55:00+01:00",
  "log": [
-  "06:05  Morgenlauf · Stadt: Berlin",
+  "17:55  Abendlauf · Stadt: Berlin",
   "FIBA 3x3 / Websuche (Dez. 2026 – Jan. 2027, Berlin/Brandenburg/Potsdam): keine neuen Events.",
-  "visitBerlin: Nodes 2286182 (FLINTA*-Turnier/DM-Quali 30.–31.05.) und 2287392 (3x3 Series 20.–21.06.) vergangen und bereits erfasst.",
-  "BBV: keine neue öffentliche Ankündigung; Winterturnier 20.12. weiter ohne öffentlichen Ort.",
-  "Streetball-Team: Winterferien-Angebote noch nicht ausgeschrieben; Nights unverändert.",
-  "DBB 3x3 News und Pickup-/Open-Gym-Suche (Meetup, tip Berlin): nichts Neues für Berlin.",
-  "Keine Änderungen an items (48, alle mit summaryEn); keine Community-Meldungen.",
+  "BBV (binb.info): keine neuen Meldungen; Winterturnier 20.12. weiter ohne öffentlichen Ort.",
+  "Streetball-Team: Open Gyms Mo/Mi bis 30.12. bestätigt, Bestand stimmt; Winterferien noch nicht ausgeschrieben.",
+  "DBB 3x3 News, Hochschulsport, FLINTA*- und Pickup-Suche: nichts Neues für Berlin.",
+  "Alle items haben summaryEn; keine Änderungen nötig.",
+  "items 46; keine Community-Meldungen.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
  "sources": [
   {
    "name": "FIBA 3x3 (play.fiba3x3.com)",
-   "note": "Direktabruf blockiert; Websuche am 03.12. (abends) ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
+   "note": "Direktabruf blockiert; Websuche am 04.12. (abends) ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
    "status": "blockiert",
    "url": "https://play.fiba3x3.com/events/df43cac9-12ae-449e-b24c-af2a09b25fae"
   },
   {
    "name": "DBB 3x3: News",
-   "note": "03.12. (morgens) abgerufen: keine datierten neuen Meldungen, kein Berlin-Bezug.",
+   "note": "04.12. abends abgerufen: Nachrichtenliste leer geladen, kein Berlin-Bezug erkennbar.",
    "status": "ok",
    "url": "https://3x3.basketball-bund.de/news/"
   },
@@ -33,13 +33,13 @@
   },
   {
    "name": "Berliner Basketball Verband (binb.info)",
-   "note": "03.12. abends: nur Betreuer*innenlehrgang (Trainerausbildung); Winterturnier 20.12. weiter ohne öffentlichen Ort.",
+   "note": "04.12. abends: keine neuen Meldungen; Winterturnier 20.12. weiter ohne öffentlichen Ort.",
    "status": "ok",
    "url": "https://www.binb.info/puls/news"
   },
   {
    "name": "Streetball-Team Berlin",
-   "note": "03.12. abends geprüft: Streetball Nights (11.12., 15.01., 29.01., 19.02., 05.03., 19.03.) unverändert; Ferien Open Gym nur Herbst 2026, Winterferien noch nicht ausgeschrieben.",
+   "note": "04.12. abends: Open Gym Mi 17–18 Uhr (Herder-Gymnasium) und Weekly Gym Mo 19–20:30 Uhr (Max-Schmeling-Halle) bis Ende Dezember bestätigt, deckungsgleich mit Bestand. Winterferien-Open-Gym noch nicht ausgeschrieben.",
    "status": "ok",
    "url": "https://www.streetball-team.de/"
   },
@@ -57,7 +57,7 @@
   },
   {
    "name": "Brandenburgischer Basketball-Verband",
-   "note": "29.11. geprüft: Prenzlau (13.12.) erfasst. 03.12. Websuche Potsdam/Brandenburg Jan. 2027: nichts Neues.",
+   "note": "04.12. Websuche Potsdam/Brandenburg Jan. 2027: nichts Neues. Prenzlau (13.12.) erfasst.",
    "status": "ok",
    "url": "https://bbv-inside.de/veranstaltungen/"
   },
@@ -69,7 +69,7 @@
   },
   {
    "name": "Berliner Sportkalender / visitBerlin",
-   "note": "03.12.: Nodes 2294715, 2287530, 2287735, 2290855, 2283837, 2253951 geprüft – vergangen bzw. erfasst; 2262873 nicht abrufbar.",
+   "note": "04.12. abends: Suchtreffer nur bereits erfasste oder vergangene Nodes.",
    "status": "ok",
    "url": "https://www.visitberlin.de/de/sport-berlin"
   },
@@ -87,7 +87,7 @@
   },
   {
    "name": "Hochschulsport Berlin",
-   "note": "Websuche am 29.11.: keine offenen 3x3-Turniere im Wintersemester in Berlin.",
+   "note": "Websuche am 04.12.: keine offenen 3x3- oder Weihnachtsturniere in Berlin (nur andere Städte).",
    "status": "blockiert",
    "url": "https://www.hochschulsport.hu-berlin.de/en/competitive-sport"
   },
@@ -128,12 +128,12 @@
   },
   {
    "name": "FLINTA*-Angebote (Websuche)",
-   "note": "03.12. abends: keine neuen Berliner Angebote.",
+   "note": "04.12. abends: keine neuen Berliner Angebote.",
    "status": "ok"
   },
   {
    "name": "Meetup: Women's and FLINTA Outdoor Pick up Basketball",
-   "note": "03.12.: letztes Event vom 11.04.2026; keine kommenden Termine sichtbar – beobachten.",
+   "note": "Letztes Event vom 11.04.2026; keine kommenden Termine sichtbar – beobachten.",
    "status": "ok",
    "url": "https://www.meetup.com/womens-and-flinta-outdoor-pick-up-basketball/"
   },
@@ -145,7 +145,7 @@
   },
   {
    "name": "Internationale Pickup-Runs (Websuche)",
-   "note": "03.12. abends: keine öffentlich ausgeschriebenen Runs gefunden.",
+   "note": "04.12. abends: keine öffentlich ausgeschriebenen Runs gefunden.",
    "status": "ok"
   },
   {
@@ -155,9 +155,9 @@
   }
  ],
  "stats": {
-  "items": 48,
+  "items": 46,
   "soon": 4,
   "sources": 24
  },
- "exportedAt": "2026-12-04T05:25:40+00:00"
+ "exportedAt": "2026-12-04T17:25:45+00:00"
 }
