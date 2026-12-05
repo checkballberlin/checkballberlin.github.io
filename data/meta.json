@@ -1,12 +1,12 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-05T05:58:00+01:00",
+ "lastRun": "2026-12-05T17:56:00+01:00",
  "log": [
-  "05:55  Morgenlauf · Stadt: Berlin",
+  "17:55  Abendlauf · Stadt: Berlin",
   "FIBA 3x3 / Websuche (Dez. 2026 – Jan. 2027, Berlin/Brandenburg/Potsdam): keine neuen Events.",
-  "BBV (binb.info): nur Stellenanzeigen/Fortbildungen; Winterturnier 20.12. weiter ohne öffentlichen Ort.",
-  "Streetball-Team: Nights, Weekly Gym Mo und Open Gym Mi deckungsgleich mit Bestand.",
-  "visitBerlin, DBB 3x3, Pickup- und Weihnachtsturnier-Suche: nichts Neues für Berlin.",
+  "Weihnachts- und Winterturnier-Suche: nur Kaiserslautern (nicht Berlin); BBV-Winterturnier 20.12. weiter ohne öffentlichen Ort.",
+  "visitBerlin geprüft: Berlin Dreams (bereits erfasst), Kranzler Eck 25.04. und TuS Neukölln Juli (vergangen bzw. ohne genaues Datum) – nicht übernommen.",
+  "Open-Gym-, Winterferien- und Pickup-Suche: nichts Neues.",
   "Alle items haben summaryEn; keine Änderungen nötig.",
   "items 46; keine Community-Meldungen.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
@@ -159,5 +159,5 @@
   "soon": 4,
   "sources": 24
  },
- "exportedAt": "2026-12-05T05:25:36+00:00"
+ "exportedAt": "2026-12-05T17:25:35+00:00"
 }
