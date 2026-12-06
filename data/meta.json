@@ -1,14 +1,14 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-06T05:58:00+01:00",
+ "lastRun": "2026-12-06T17:58:00+01:00",
  "log": [
-  "05:55  Morgenlauf · Stadt: Berlin",
+  "17:55  Abendlauf · Stadt: Berlin",
   "FIBA 3x3 / Websuche (Dez. 2026 – Jan. 2027, Berlin/Brandenburg/Potsdam): keine neuen Events.",
-  "Weihnachtsturnier-Suche: nur Kaiserslautern und Kroatien (nicht Berlin); BBV-Winterturnier 20.12. weiter ohne öffentlichen Ort.",
-  "visitBerlin-Knoten 2294715, 2290855, 2287735, 2287530 geprüft: alles bereits erfasst oder vergangen.",
-  "Open-Gym-, Winterferien- und internationale Pickup-Suche: nichts Neues.",
-  "Alle items haben summaryEn; keine Änderungen nötig.",
-  "items 46; keine Community-Meldungen.",
+  "BBV-Winterturnier 20.12. weiter ohne öffentlichen Ort; binb.info ohne neue Termin-Meldungen.",
+  "visitBerlin-Knoten 2283837 (Kranzler Eck, 25.04.) und 2253951 (Damen-WM, Sept.) geprüft: vergangen, nicht übernommen; 2262873 nicht abrufbar.",
+  "Streetball-Team: Weekly Gym Mo und Open Gym Mi im Dezember wie im Bestand; Winterferien-Open-Gym noch nicht ausgeschrieben.",
+  "Meetup FLINTA Pick-up (Krausenstraße): weiter kein kommender Termin.",
+  "items 46; keine Community-Meldungen; summaryEn vollständig.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
@@ -159,5 +159,5 @@
   "soon": 4,
   "sources": 24
  },
- "exportedAt": "2026-12-06T05:25:39+00:00"
+ "exportedAt": "2026-12-06T17:25:45+00:00"
 }
