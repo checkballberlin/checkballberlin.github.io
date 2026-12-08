@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T05:25:33+00:00",
+ "generatedAt": "2026-12-08T17:25:35+00:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -448,6 +448,52 @@
    "summaryEn": "The Berlin programme offers open sessions, camps and workshops with FLINTA* coaches. Together with the BBV it organises the girls* basketball action week, most recently with more than 24 clubs in Berlin and Brandenburg.",
    "title": "HereToHoop: kostenlose Sessions für Mädchen* und FLINTA*",
    "type": "news"
+  },
+  {
+   "id": "hoopkultur-weihnachtscamp-2026-w1",
+   "audience": "9–14 Jahre (9:00–12:00 Uhr) oder 15–20 Jahre (13:15–16:15 Uhr)",
+   "categories": [
+    "U14",
+    "U16",
+    "U18"
+   ],
+   "district": "Steglitz-Zehlendorf",
+   "end": "2026-12-26T16:15",
+   "foundAt": "2026-12-08",
+   "organizer": "HOOPKULTUR",
+   "price": "250 € für 4 Tage, 450 € für beide Wochen, Camp-Shirt inklusive",
+   "regUrl": "https://www.hoopkultur.com/de/camps/weihnachtscamp-2026",
+   "sourceName": "HOOPKULTUR",
+   "sourceUrl": "https://www.hoopkultur.com/de/camps/uebersicht",
+   "start": "2026-12-23T09:00",
+   "summary": "Basketball-Camp über die Feiertage in zwei Altersgruppen: 9 bis 14 Jahre vormittags, 15 bis 20 Jahre nachmittags. Die erste Woche geht vom 23. bis 26.12., buchbar einzeln oder zusammen mit der zweiten Woche. Anmeldung per Formular, der Platz ist erst mit Zahlungseingang sicher.",
+   "summaryEn": "Holiday basketball camp in two age groups: ages 9 to 14 in the morning, 15 to 20 in the afternoon. Week one runs 23 to 26 December, bookable on its own or together with week two. Sign up via the form; your spot is confirmed once payment arrives.",
+   "title": "HOOPKULTUR Weihnachtscamp 2026 (Woche 1)",
+   "type": "event",
+   "venue": "Robert-W.-Kempner-Straße 6, Berlin-Zehlendorf"
+  },
+  {
+   "id": "hoopkultur-weihnachtscamp-2026-w2",
+   "audience": "9–14 Jahre (9:00–12:00 Uhr) oder 15–20 Jahre (13:15–16:15 Uhr)",
+   "categories": [
+    "U14",
+    "U16",
+    "U18"
+   ],
+   "district": "Steglitz-Zehlendorf",
+   "end": "2026-12-31T16:15",
+   "foundAt": "2026-12-08",
+   "organizer": "HOOPKULTUR",
+   "price": "250 € für 4 Tage, 450 € für beide Wochen, Camp-Shirt inklusive",
+   "regUrl": "https://www.hoopkultur.com/de/camps/weihnachtscamp-2026",
+   "sourceName": "HOOPKULTUR",
+   "sourceUrl": "https://www.hoopkultur.com/de/camps/uebersicht",
+   "start": "2026-12-28T09:00",
+   "summary": "Basketball-Camp zwischen den Jahren in zwei Altersgruppen: 9 bis 14 Jahre vormittags, 15 bis 20 Jahre nachmittags. Die zweite Woche geht vom 28. bis 31.12., buchbar einzeln oder zusammen mit der ersten Woche. Anmeldung per Formular, der Platz ist erst mit Zahlungseingang sicher.",
+   "summaryEn": "Basketball camp between Christmas and New Year in two age groups: ages 9 to 14 in the morning, 15 to 20 in the afternoon. Week two runs 28 to 31 December, bookable on its own or together with week one. Sign up via the form; your spot is confirmed once payment arrives.",
+   "title": "HOOPKULTUR Weihnachtscamp 2026 (Woche 2)",
+   "type": "event",
+   "venue": "Robert-W.-Kempner-Straße 6, Berlin-Zehlendorf"
   },
   {
    "id": "kiezcamp-maedchen-reinickendorf-herbst-2026",

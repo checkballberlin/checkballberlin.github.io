@@ -1,14 +1,14 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-08T06:05:00+01:00",
+ "lastRun": "2026-12-08T18:05:00+01:00",
  "log": [
-  "05:55  Morgenlauf · Stadt: Berlin",
+  "17:55  Abendlauf · Stadt: Berlin",
   "Websuche FIBA 3x3 / 3x3 Berlin Dez. 2026 – Jan. 2027: keine neuen Berliner oder Brandenburger Events.",
-  "visitBerlin: neuer Treffer 2294715 = Berlin Dreams Heimspiele (bereits erfasst); 2283837, 2287530, 2253951 vergangen.",
+  "visitBerlin 2286182, 2287392, 2287735, 2290855 geprüft: alle 2026 vergangen und bereits erfasst.",
   "BBV-Winterturnier 20.12.: weiterhin kein öffentlicher Ort gefunden.",
-  "Streetball-Team: kein Winterferien-Open-Gym ausgeschrieben; Potsdam/Brandenburg nichts Neues.",
-  "DBB 3x3 News, Hochschulsport, FLINTA* und internationale Pickup-Runs: keine neuen Berliner Termine.",
-  "items 46; keine Community-Meldungen; summaryEn vollständig.",
+  "Streetball-Team, Potsdam/Brandenburg, Hochschulsport, DBB 3x3 News: nichts Neues.",
+  "Internationale Pickup-Runs und FLINTA*-Angebote: keine neuen öffentlichen Termine.",
+  "items 48 (inkl. 2 HOOPKULTUR-Weihnachtscamps); keine Community-Meldungen; summaryEn vollständig.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
@@ -155,9 +155,9 @@
   }
  ],
  "stats": {
-  "items": 46,
+  "items": 48,
   "soon": 4,
   "sources": 24
  },
- "exportedAt": "2026-12-08T05:25:33+00:00"
+ "exportedAt": "2026-12-08T17:25:35+00:00"
 }
