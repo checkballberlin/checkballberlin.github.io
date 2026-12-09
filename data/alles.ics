@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:bbv-flinta-night@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270205T191500
 DTEND;TZID=Europe/Berlin:20270205T213000
 RRULE:FREQ=MONTHLY;BYDAY=1FR
@@ -44,7 +44,7 @@ DESCRIPTION:Jeden ersten Freitag im Monat gehört die Halle bei Friday Nigh
 END:VEVENT
 BEGIN:VEVENT
 UID:bbv-flinta-night-20270108@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270108T191500
 DTEND;TZID=Europe/Berlin:20270108T213000
 SUMMARY:🏀 FLINTA* Night (Friday Night Hoops)
@@ -59,7 +59,7 @@ DESCRIPTION:Jeden ersten Freitag im Monat gehört die Halle bei Friday Nigh
 END:VEVENT
 BEGIN:VEVENT
 UID:bbv-friday-night-hoops@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261211T191500
 DTEND;TZID=Europe/Berlin:20261211T213000
 RRULE:FREQ=WEEKLY;BYDAY=FR
@@ -80,7 +80,7 @@ DESCRIPTION:Das 3x3 Open Gym des BBV\, jeden Freitag in der Typen Sporthall
 END:VEVENT
 BEGIN:VEVENT
 UID:bbv-gamepoint-wittstock-2026@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261128T090000
 DTEND;TZID=Europe/Berlin:20261128T160000
 SUMMARY:📅 GamePoint in Wittstock
@@ -95,44 +95,26 @@ DESCRIPTION:Kostenloser offener Basketball-Spieletreff des Brandenburgische
 URL:https://bbv-inside.de/events/gamepoint-in-wittstock/
 END:VEVENT
 BEGIN:VEVENT
-UID:bbv-prenzlau-maedchen-frauenturnier-2026@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
-DTSTART;TZID=Europe/Berlin:20261213T100000
-DTEND;TZID=Europe/Berlin:20261213T170000
-SUMMARY:📅 Offenes Mädchen- und Frauenturnier in Prenzlau
-LOCATION:Grabow-Halle\, Berliner Straße 29\, 17291 Prenzlau
-DESCRIPTION:Offenes Basketballturnier des FSV Rot-Weiß Prenzlau für Mädc
- hen von U12 bis U18. Der Spielmodus wird vor Ort abgestimmt\, Meldeschluss
-  ist der 06.12.2026.\nFür: Mädchen\, U12 bis U18\nVeranstalter: FSV Rot-
- Weiß Prenzlau e.V.\nAnmeldung: https://bbv-inside.de/events/offenes-maedc
- hen-und-frauenturnier-fsv-rot-weiss-prenzlau-e-v-u12-u18/\nQuelle: https:/
- /bbv-inside.de/events/offenes-maedchen-und-frauenturnier-fsv-rot-weiss-pre
- nzlau-e-v-u12-u18/\nAlle Termine: https://checkballberlin.github.io · Ang
- aben ohne Gewähr
-URL:https://bbv-inside.de/events/offenes-maedchen-und-frauenturnier-fsv-rot
- -weiss-prenzlau-e-v-u12-u18/
-END:VEVENT
-BEGIN:VEVENT
 UID:berlin-dreams-heimspiele-2026-27@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261121T180000
 DTEND;TZID=Europe/Berlin:20270403T200000
 SUMMARY:📅 Berlin Dreams: Heimspiele in der Sömmeringhalle
 LOCATION:Sömmeringhalle\, Sömmeringstraße 29\, 10589 Berlin
 DESCRIPTION:Die Herren von Berlin Dreams spielen in der 1. Regionalliga Nor
  d ihre Heimspiele in der Sömmeringhalle in Charlottenburg. Nächste Termi
- ne: Sa 21.11. (18 Uhr)\, Sa 05.12. (18 Uhr) und Fr 18.12. (19 Uhr)\; die S
- aison läuft bis April 2027. Tickets ab 5 Euro\, für Kinder und Jugendlic
- he teils frei.\nFür: Zuschauerinnen und Zuschauer\nKosten: ab 5 €\nVera
- nstalter: Berlin Dreams\nQuelle: https://www.visitberlin.de/de/event/berli
- n-dreams-basketball-der-soemmeringhalle\nAlle Termine: https://checkballbe
- rlin.github.io · Angaben ohne Gewähr
+ ne: Fr 18.12. (19 Uhr) und Sa 09.01.2027\; die Saison läuft bis April 202
+ 7. Tickets ab 5 Euro\, Kinder unter 12 haben freien Eintritt.\nFür: Zusch
+ auerinnen und Zuschauer\nKosten: ab 5 €\nVeranstalter: Berlin Dreams\nQu
+ elle: https://www.visitberlin.de/de/event/berlin-dreams-basketball-der-soe
+ mmeringhalle\nAlle Termine: https://checkballberlin.github.io · Angaben o
+ hne Gewähr
 URL:https://www.visitberlin.de/de/event/berlin-dreams-basketball-der-soemme
  ringhalle
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-yog-3x3@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261114
 SUMMARY:📅 Olympische Jugendspiele: 3x3 in Dakar
@@ -146,7 +128,7 @@ URL:https://www.basketball-bund.de/team-d-athletinnen-fuer-dakar-2026-nomin
 END:VEVENT
 BEGIN:VEVENT
 UID:fiba-138ffe87@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261101T110000
 DTEND;TZID=Europe/Berlin:20261101T143000
 SUMMARY:🏆 The Battle for the Heimathafen
@@ -168,7 +150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fiba-a688308c@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:🏆 BBV Winterturnier
@@ -188,7 +170,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freibeuter-freizeit-montag@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261214T190000
 DTEND;TZID=Europe/Berlin:20261214T210000
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -203,7 +185,7 @@ URL:https://www.instagram.com/freibeuter2010/
 END:VEVENT
 BEGIN:VEVENT
 UID:friedenau-herbstcamps-2026@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261031
 SUMMARY:📅 Mammut Basketball Camps in den Herbstferien
@@ -223,7 +205,7 @@ URL:https://www.friedenau-basketball.de/mammut-basketball-camps-in-den-schu
 END:VEVENT
 BEGIN:VEVENT
 UID:hoopkultur-weihnachtscamp-2026-w1@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261223T090000
 DTEND;TZID=Europe/Berlin:20261226T161500
 SUMMARY:📅 HOOPKULTUR Weihnachtscamp 2026 (Woche 1)
@@ -242,7 +224,7 @@ URL:https://www.hoopkultur.com/de/camps/weihnachtscamp-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hoopkultur-weihnachtscamp-2026-w2@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261228T090000
 DTEND;TZID=Europe/Berlin:20261231T161500
 SUMMARY:📅 HOOPKULTUR Weihnachtscamp 2026 (Woche 2)
@@ -261,7 +243,7 @@ URL:https://www.hoopkultur.com/de/camps/weihnachtscamp-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:kiezcamp-maedchen-reinickendorf-herbst-2026@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261026T090000
 DTEND;TZID=Europe/Berlin:20261030T154500
 SUMMARY:📅 Herbstferiencamp für Mädchen in Reinickendorf
@@ -276,7 +258,7 @@ URL:https://app.campai.com/em/7hfci/events/6a8ecb1b0f823e2a681cff92/info
 END:VEVENT
 BEGIN:VEVENT
 UID:mbf-ferienliga-abschluss-2027@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270522T100000
 DTEND;TZID=Europe/Berlin:20270523T180000
 SUMMARY:📅 MBL Ferienliga: Abschlussevent
@@ -290,7 +272,7 @@ URL:https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627
 END:VEVENT
 BEGIN:VEVENT
 UID:mbf-ferienliga-runde2-2026@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261031T100000
 DTEND;TZID=Europe/Berlin:20261101T180000
 SUMMARY:📅 MBL Ferienliga: Runde 2
@@ -305,7 +287,7 @@ URL:https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627
 END:VEVENT
 BEGIN:VEVENT
 UID:mbf-ferienliga-runde3-2026@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:📅 MBL Ferienliga: Runde 3 und Weihnachtsevent
@@ -319,7 +301,7 @@ URL:https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627
 END:VEVENT
 BEGIN:VEVENT
 UID:mbf-ferienliga-runde4-2027@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270206T100000
 DTEND;TZID=Europe/Berlin:20270207T180000
 SUMMARY:📅 MBL Ferienliga: Runde 4
@@ -333,7 +315,7 @@ URL:https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627
 END:VEVENT
 BEGIN:VEVENT
 UID:mbf-ferienliga-runde5-2027@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270320T100000
 DTEND;TZID=Europe/Berlin:20270321T180000
 SUMMARY:📅 MBL Ferienliga: Runde 5
@@ -347,7 +329,7 @@ URL:https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627
 END:VEVENT
 BEGIN:VEVENT
 UID:neuenhagen-maedchen-frauenturnier-2027@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270522T090000
 DTEND;TZID=Europe/Berlin:20270522T160000
 SUMMARY:📅 Offenes Mädchen- und Frauenturnier in Neuenhagen
@@ -366,7 +348,7 @@ URL:https://bbv-inside.de/events/offenes-maedchen-und-frauenturnier-sg-rot-
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-indoor-grundschulturnier-2027@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270210T093000
 DTEND;TZID=Europe/Berlin:20270210T153000
 SUMMARY:🏆 Indoor Streetball Challenge: Grundschulturnier
@@ -389,7 +371,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-opengym-mittwoch@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261209T170000
 DTEND;TZID=Europe/Berlin:20261209T180000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -404,7 +386,7 @@ URL:https://www.streetball-team.de/turniere-open-gym/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-opengym-montag@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261214T190000
 DTEND;TZID=Europe/Berlin:20261214T203000
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -420,7 +402,7 @@ URL:https://www.streetball-team.de/turniere-open-gym/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2026-11-13@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261113T223000
 DTEND;TZID=Europe/Berlin:20261114T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -442,7 +424,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2026-11-27@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261127T223000
 DTEND;TZID=Europe/Berlin:20261128T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -464,7 +446,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2026-12-11@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261211T223000
 DTEND;TZID=Europe/Berlin:20261212T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -486,7 +468,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2026@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20261030T223000
 DTEND;TZID=Europe/Berlin:20261031T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -507,7 +489,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2027-01-15@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270115T223000
 DTEND;TZID=Europe/Berlin:20270116T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -529,7 +511,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2027-01-29@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270129T223000
 DTEND;TZID=Europe/Berlin:20270130T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -551,7 +533,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2027-02-19@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270219T223000
 DTEND;TZID=Europe/Berlin:20270220T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -573,7 +555,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2027-03-05@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270305T223000
 DTEND;TZID=Europe/Berlin:20270306T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -595,7 +577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2027-03-19@checkballberlin.github.io
-DTSTAMP:20261208T172535Z
+DTSTAMP:20261209T052539Z
 DTSTART;TZID=Europe/Berlin:20270319T223000
 DTEND;TZID=Europe/Berlin:20270320T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle

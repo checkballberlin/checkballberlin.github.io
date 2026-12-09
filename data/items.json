@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T17:25:35+00:00",
+ "generatedAt": "2026-12-09T05:25:39+00:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -139,6 +139,7 @@
   {
    "id": "bbv-prenzlau-maedchen-frauenturnier-2026",
    "audience": "Mädchen, U12 bis U18",
+   "cancelNote": "Laut Brandenburgischem Basketball-Verband wegen zu weniger Anmeldungen abgesagt (Stand 09.12.2026)",
    "categories": [
     "U14",
     "U16",
@@ -153,8 +154,9 @@
    "sourceName": "Brandenburgischer Basketball-Verband",
    "sourceUrl": "https://bbv-inside.de/events/offenes-maedchen-und-frauenturnier-fsv-rot-weiss-prenzlau-e-v-u12-u18/",
    "start": "2026-12-13T10:00",
-   "summary": "Offenes Basketballturnier des FSV Rot-Weiß Prenzlau für Mädchen von U12 bis U18. Der Spielmodus wird vor Ort abgestimmt, Meldeschluss ist der 06.12.2026.",
-   "summaryEn": "Open basketball tournament hosted by FSV Rot-Weiß Prenzlau for girls from U12 to U18. The game format is agreed on site; the registration deadline is 6 December 2026.",
+   "status": "abgesagt",
+   "summary": "ABGESAGT: Das offene Turnier des FSV Rot-Weiß Prenzlau für Mädchen von U12 bis U18 am 13.12.2026 fällt aus, weil sich zu wenige Spielerinnen angemeldet haben.",
+   "summaryEn": "CANCELLED: FSV Rot-Weiß Prenzlau's open tournament for girls from U12 to U18 on 13 Dec 2026 will not take place because too few players registered.",
    "title": "Offenes Mädchen- und Frauenturnier in Prenzlau",
    "type": "event",
    "venue": "Grabow-Halle, Berliner Straße 29, 17291 Prenzlau"
@@ -174,8 +176,8 @@
    "sourceUrl": "https://www.visitberlin.de/de/event/berlin-dreams-basketball-der-soemmeringhalle",
    "start": "2026-11-21T18:00",
    "status": "bestätigt",
-   "summary": "Die Herren von Berlin Dreams spielen in der 1. Regionalliga Nord ihre Heimspiele in der Sömmeringhalle in Charlottenburg. Nächste Termine: Sa 21.11. (18 Uhr), Sa 05.12. (18 Uhr) und Fr 18.12. (19 Uhr); die Saison läuft bis April 2027. Tickets ab 5 Euro, für Kinder und Jugendliche teils frei.",
-   "summaryEn": "Berlin Dreams' men's team plays its 1. Regionalliga Nord home games at the Sömmeringhalle in Charlottenburg. Next dates: Sat 21 Nov (6 pm), Sat 5 Dec (6 pm) and Fri 18 Dec (7 pm); the season runs until April 2027. Tickets from 5 euros, partly free for kids and teens.",
+   "summary": "Die Herren von Berlin Dreams spielen in der 1. Regionalliga Nord ihre Heimspiele in der Sömmeringhalle in Charlottenburg. Nächste Termine: Fr 18.12. (19 Uhr) und Sa 09.01.2027; die Saison läuft bis April 2027. Tickets ab 5 Euro, Kinder unter 12 haben freien Eintritt.",
+   "summaryEn": "Berlin Dreams' men's team plays its 1. Regionalliga Nord home games at the Sömmeringhalle in Charlottenburg. Next dates: Fri 18 Dec (7 pm) and Sat 9 Jan 2027; the season runs until April 2027. Tickets from 5 euros, free for children under 12.",
    "title": "Berlin Dreams: Heimspiele in der Sömmeringhalle",
    "type": "event",
    "venue": "Sömmeringhalle, Sömmeringstraße 29, 10589 Berlin"
