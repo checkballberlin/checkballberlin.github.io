@@ -1,14 +1,14 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-09T06:05:00+01:00",
+ "lastRun": "2026-12-09T18:05:00+01:00",
  "log": [
-  "05:55  Morgenlauf · Stadt: Berlin",
-  "Prenzlau-Mädchenturnier 13.12. laut BBV Brandenburg wegen zu weniger Anmeldungen abgesagt – Eintrag auf „abgesagt“ gesetzt.",
-  "Berlin Dreams: nächste Heimspiele aktualisiert (18.12., 09.01.2027) laut visitBerlin 2294715.",
-  "Websuche FIBA 3x3 / 3x3 Berlin Dez.–Feb.: keine neuen Berliner oder Brandenburger Turniere.",
-  "BBV-Winterturnier 20.12.: weiterhin kein öffentlicher Ort gefunden; binb.info ohne neue 3x3-Meldung.",
-  "BBV Brandenburg: nur Mini-Tour-Termine (U8–U11), nicht übernommen. Streetball-Team: Gyms Mo/Mi bis Ende Dez. wie im Bestand.",
-  "Hochschulsport, FLINTA*, internationale Pickup-Runs: nichts Neues. Keine Community-Meldungen.",
+  "17:55  Abendlauf · Stadt: Berlin",
+  "Websuche FIBA 3x3 / 3x3 Berlin Dez.–Jan.: keine neuen Berliner oder Brandenburger Turniere.",
+  "BBV-Winterturnier 20.12.: weiter kein öffentlicher Ort; binb.info ohne neue 3x3-Meldung.",
+  "Hoop District (Kraftwerk, EuroLeague F4) und ChaWi goes Basketball geprüft: vergangen, nicht übernommen.",
+  "International Eastercup Moabit: kein öffentlicher Termin für 2027 gefunden – beobachten.",
+  "Potsdam/Umland, Open Gyms, internationale Pickup-Runs: nichts Neues. Keine Community-Meldungen.",
+  "Alle Einträge haben summaryEn; keine Änderungen am Bestand.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
@@ -159,5 +159,5 @@
   "soon": 4,
   "sources": 24
  },
- "exportedAt": "2026-12-09T05:25:39+00:00"
+ "exportedAt": "2026-12-09T17:25:32+00:00"
 }
