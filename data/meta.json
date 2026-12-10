@@ -1,13 +1,13 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-09T18:05:00+01:00",
+ "lastRun": "2026-12-10T06:05:00+01:00",
  "log": [
-  "17:55  Abendlauf · Stadt: Berlin",
+  "05:55  Morgenlauf · Stadt: Berlin",
   "Websuche FIBA 3x3 / 3x3 Berlin Dez.–Jan.: keine neuen Berliner oder Brandenburger Turniere.",
   "BBV-Winterturnier 20.12.: weiter kein öffentlicher Ort; binb.info ohne neue 3x3-Meldung.",
-  "Hoop District (Kraftwerk, EuroLeague F4) und ChaWi goes Basketball geprüft: vergangen, nicht übernommen.",
-  "International Eastercup Moabit: kein öffentlicher Termin für 2027 gefunden – beobachten.",
-  "Potsdam/Umland, Open Gyms, internationale Pickup-Runs: nichts Neues. Keine Community-Meldungen.",
+  "Brandenburg: nur Mini-Tour (U8–U11) und Mustangs-Mini-Cup 10.01. ohne Ort – nicht übernommen.",
+  "Meetup Berlin Mitte Basketball: Gruppe voll, Anmeldung nur über Viktoria Mitte – nicht übernommen.",
+  "Hochschulsport, Potsdam, internationale Pickup-Runs: nichts Neues. Keine Community-Meldungen.",
   "Alle Einträge haben summaryEn; keine Änderungen am Bestand.",
   "4 Berliner Turniere in 60 Tagen (11.12., 20.12., 15.01., 29.01.)."
  ],
@@ -15,13 +15,13 @@
  "sources": [
   {
    "name": "FIBA 3x3 (play.fiba3x3.com)",
-   "note": "Direktabruf blockiert; Websuche am 09.12. ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
+   "note": "Direktabruf blockiert; Websuche am 10.12. ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
    "status": "blockiert",
    "url": "https://play.fiba3x3.com/events/df43cac9-12ae-449e-b24c-af2a09b25fae"
   },
   {
    "name": "DBB 3x3: News",
-   "note": "09.12.: News-Seite ohne datierte Meldungen; keine Berlin-Bezüge.",
+   "note": "10.12.: News-Seite ohne datierte Meldungen; keine Berlin-Bezüge.",
    "status": "ok",
    "url": "https://3x3.basketball-bund.de/news/"
   },
@@ -33,13 +33,13 @@
   },
   {
    "name": "Berliner Basketball Verband (binb.info)",
-   "note": "09.12.: keine neuen 3x3-Meldungen; Winterturnier 20.12. weiter ohne öffentlichen Ort.",
+   "note": "10.12.: keine neuen 3x3-Meldungen; Winterturnier 20.12. weiter ohne öffentlichen Ort.",
    "status": "ok",
    "url": "https://www.binb.info/puls/news"
   },
   {
    "name": "Streetball-Team Berlin",
-   "note": "09.12.: Open Gym Mi und Weekly Gym Mo bis 30.12. wie im Bestand; Winterferien-Angebote noch nicht ausgeschrieben.",
+   "note": "10.12.: Open Gym Mi und Weekly Gym Mo bis 30.12. wie im Bestand; Winterferien-Angebote noch nicht ausgeschrieben.",
    "status": "ok",
    "url": "https://www.streetball-team.de/"
   },
@@ -57,7 +57,7 @@
   },
   {
    "name": "Brandenburgischer Basketball-Verband",
-   "note": "09.12.: Prenzlau 13.12. abgesagt; sonst nur Mini-Tour-Termine (U8–U11) und Mustangs-Mini-Cup 10.01. ohne Ort – nicht übernommen.",
+   "note": "10.12.: Prenzlau 13.12. abgesagt; sonst nur Mini-Tour-Termine (U8–U11) und Mustangs-Mini-Cup 10.01. ohne Ort – nicht übernommen.",
    "status": "ok",
    "url": "https://bbv-inside.de/veranstaltungen/"
   },
@@ -69,7 +69,7 @@
   },
   {
    "name": "Berliner Sportkalender / visitBerlin",
-   "note": "09.12.: Berlin Dreams (2294715) aktualisiert; ChaWi goes Basketball (25.04.2026) und TuS-Neukölln-Sommerfest (Juli 2026) vergangen.",
+   "note": "10.12.: Berlin Dreams wie im Bestand; keine neuen Basketball-Events.",
    "status": "ok",
    "url": "https://www.visitberlin.de/de/sport-berlin"
   },
@@ -87,7 +87,7 @@
   },
   {
    "name": "Hochschulsport Berlin",
-   "note": "Websuche am 09.12.: keine offenen 3x3- oder Weihnachtsturniere in Berlin (nur andere Städte).",
+   "note": "Websuche am 10.12.: keine offenen 3x3- oder Weihnachtsturniere in Berlin (nur andere Städte).",
    "status": "blockiert",
    "url": "https://www.hochschulsport.hu-berlin.de/en/competitive-sport"
   },
@@ -111,7 +111,7 @@
   },
   {
    "name": "rausgegangen.de",
-   "note": "09.12.: FLINTA*-Sport-Artikel nennt nur Angebote aus 2025; I called Game Winter League in Leipzig.",
+   "note": "09.12.: FLINTA*-Sport-Artikel nennt nur Angebote aus 2025.",
    "status": "ok",
    "url": "https://rausgegangen.de/en/blog/flinta-sport-safer-spaces-berlin/"
   },
@@ -128,24 +128,24 @@
   },
   {
    "name": "FLINTA*-Angebote (Websuche)",
-   "note": "09.12.: keine neuen Berliner Angebote.",
+   "note": "10.12.: keine neuen Berliner Angebote.",
    "status": "ok"
   },
   {
    "name": "Meetup: Women's and FLINTA Outdoor Pick up Basketball",
-   "note": "09.12.: letztes Event 11.04.2026 sichtbar, Rhythmus etwa alle zwei Wochen; keine kommenden Termine – beobachten.",
+   "note": "09.12.: keine kommenden Termine – beobachten.",
    "status": "ok",
    "url": "https://www.meetup.com/womens-and-flinta-outdoor-pick-up-basketball/"
   },
   {
-   "name": "Meetup: womens-basketball-berlin",
-   "note": "03.12.: Gruppe nicht gefunden (nicht mehr vorhanden).",
+   "name": "Meetup: Berlin Mitte Basketball",
+   "note": "10.12.: Gruppe voll, keine kommenden Termine, Anmeldung nur über Viktoria Mitte – nicht übernommen. Terrible Basketball Berlin: letzter Termin Juni 2025.",
    "status": "ok",
-   "url": "https://www.meetup.com/womens-basketball-berlin"
+   "url": "https://www.meetup.com/berlin-mitte-basketball"
   },
   {
    "name": "Internationale Pickup-Runs (Websuche)",
-   "note": "09.12.: keine öffentlich ausgeschriebenen Runs gefunden.",
+   "note": "10.12.: keine öffentlich ausgeschriebenen Runs gefunden.",
    "status": "ok"
   },
   {
@@ -159,5 +159,5 @@
   "soon": 4,
   "sources": 24
  },
- "exportedAt": "2026-12-09T17:25:32+00:00"
+ "exportedAt": "2026-12-10T05:25:44+00:00"
 }
