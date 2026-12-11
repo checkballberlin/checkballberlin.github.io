@@ -13,5 +13,15 @@ service cloud.firestore {
         && request.resource.data.v == 1;
       allow delete: if request.auth != null && request.auth.uid == uid;
     }
+    // Checkball: anonymer Zähler der Seitenaufrufe pro Tag, stats/<JJJJ-MM-TT> = {v: Anzahl}.
+    // Keine Kennung, keine IP: jeder Aufruf darf den Zähler nur um genau 1 erhöhen.
+    match /stats/{day} {
+      allow read: if true;
+      allow create: if day.matches('[0-9]{4}-[0-9]{2}-[0-9]{2}')
+        && request.resource.data.keys().hasOnly(['v'])
+        && request.resource.data.v == 1;
+      allow update: if request.resource.data.keys().hasOnly(['v'])
+        && request.resource.data.v == resource.data.v + 1;
+    }
   }
 }

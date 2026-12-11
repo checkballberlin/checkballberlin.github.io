@@ -1810,9 +1810,23 @@ textarea.input{min-height:84px;resize:vertical}
       try { var a = JSON.parse(localStorage.getItem(AUTH_LS) || 'null'); if (a && a.uid && a.refreshToken) fbAuth = a; } catch (e) { /* new sign-in on first vote */ }
       loadMineLocal();
       state.rsvpMode = 'fb';
+      countPageView();
       renderGyms();
       if (state.tab === 'gyms' || state.tab === 'news') refreshCounts(true);
     }, function () { /* no config.json: attendance stays off */ });
+  }
+  /* Anonymous page-view counter: stats/<Berlin date> {v: n}. Nothing is stored on the device
+     and no identifier is sent, so a reload counts again (page views, not people). */
+  function countPageView() {
+    if (location.hostname !== 'checkballberlin.github.io') return;
+    var day;
+    try { day = new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/Berlin', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date()); }
+    catch (e) { day = ymd(new Date()); }
+    var root = 'projects/' + FB.projectId + '/databases/(default)/documents';
+    fetch('https://firestore.googleapis.com/v1/' + root + ':commit?' + fbKey(), {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true,
+      body: JSON.stringify({ writes: [{ transform: { document: root + '/stats/' + day, fieldTransforms: [{ fieldPath: 'v', increment: { integerValue: '1' } }] } }] })
+    }).catch(function () { /* counting is best effort */ });
   }
   function refreshCounts(force) {
     if (state.rsvpMode !== 'fb') return;
