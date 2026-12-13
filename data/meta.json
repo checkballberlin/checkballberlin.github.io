@@ -1,15 +1,15 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-13T06:05:00+01:00",
+ "lastRun": "2026-12-13T18:05:00+01:00",
  "log": [
-  "05:55  Morgenlauf · Stadt: Berlin",
-  "Websuche FIBA 3x3 / 3x3 Berlin Dez. 2026–Jan. 2027 und Weihnachtsturniere: keine neuen Berliner oder Brandenburger Turniere.",
-  "BBV-Winterturnier 20.12.: binb.info und Websuche weiter ohne öffentlichen Ort.",
-  "bbv-inside: bis 21.03. nur Mini-Tour (U8–U11), SR-Lehrgang, Mustangs-Mini-Cup ohne Ort – nicht übernommen.",
-  "Streetball-Team: Open Gym Mi und Weekly Gym Mo im Dezember wie im Bestand; Jan./Feb. noch ohne Termine.",
-  "FU-Hochschulsport: ALBA Campus Cup 28.11. vorbei, ohne Ort/Bedingungen – nicht übernommen; keine Basketball-Events ab Dez.",
-  "Pickup-Runs und FLINTA*-Trainings (Websuche): nichts Neues für Berlin.",
-  "Keine Community-Meldungen, keine Änderungen am Bestand; 4 Berliner Turniere in 60 Tagen."
+  "17:55  Abendlauf · Stadt: Berlin",
+  "Websuche FIBA 3x3 / 3x3-Turniere Berlin Jan. 2027, Weihnachtsturniere: nichts Neues für Berlin/Brandenburg.",
+  "BBV-Winterturnier 20.12.: weiter kein öffentlich genannter Ort – Eintrag unverändert.",
+  "Streetball-Team: Open Gym Mo (Max-Schmeling-Halle) und Mi (Lichtenberg) wie im Bestand; keine Termine Jan./Feb.",
+  "visitBerlin: Berlin Dreams wie im Bestand; keine neuen Basketball-Events.",
+  "Open-Gym- und Drop-in-Suche (englisch): keine öffentlich ausgeschriebenen neuen Runs.",
+  "Keine Community-Meldungen; alle Einträge haben summaryEn.",
+  "Keine Änderungen am Bestand; 4 Berliner Turniere in den nächsten 60 Tagen."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
  "sources": [
@@ -165,5 +165,5 @@
   "soon": 4,
   "sources": 25
  },
- "exportedAt": "2026-12-13T05:25:45+00:00"
+ "exportedAt": "2026-12-13T17:25:30+00:00"
 }
