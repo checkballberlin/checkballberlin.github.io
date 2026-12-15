@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T17:25:40+00:00",
+ "generatedAt": "2026-12-15T05:25:44+00:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -385,6 +385,18 @@
    "title": "BBV 3x3 Sommertour: Königs Wusterhausen",
    "type": "turnier",
    "venue": "Königs Wusterhausen"
+  },
+  {
+   "id": "fiba-wt-final-rio-2026",
+   "date": "2026-12-13",
+   "foundAt": "2026-12-15",
+   "sourceName": "FIBA",
+   "sourceUrl": "https://about.fiba.basketball/en/news/baskets-bonn-make-history-with-first-ever-world-tour-final-title-in-rio",
+   "summary": "Die Baskets Bonn haben das FIBA 3x3 World Tour Final in Niterói bei Rio de Janeiro gewonnen. Im Endspiel schlugen sie Amsterdam 16:14 und sind damit das erste deutsche Team, das den Saisonabschluss der World Tour gewinnt.",
+   "summaryEn": "Baskets Bonn won the FIBA 3x3 World Tour Final in Niterói near Rio de Janeiro. They beat Amsterdam 16–14 in the final, becoming the first German team ever to win the World Tour's season finale.",
+   "title": "World Tour Final: Baskets Bonn holen den Titel in Rio",
+   "type": "news",
+   "venue": "Niterói / Rio de Janeiro, Brasilien"
   },
   {
    "id": "freibeuter-freizeit-montag",
