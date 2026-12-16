@@ -1,13 +1,13 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-15T18:05:00+01:00",
+ "lastRun": "2026-12-16T06:05:00+01:00",
  "log": [
-  "17:55  Abendlauf · Stadt: Berlin",
+  "05:55  Morgenlauf · Stadt: Berlin",
   "Keine neuen Einträge, keine Änderungen am Bestand.",
   "Websuche FIBA 3x3 / 3x3-Turniere Berlin & Brandenburg Dez./Jan.: nichts Neues.",
-  "BBV-Winterturnier 20.12.: binb.info weiter ohne öffentlichen Ort – Eintrag unverändert.",
-  "Streetball-Team: Dez. nur Weekly Gym Mo / Open Gym Mi; keine Turniere. bbv-inside: nur Mini-Tour (U8–U11).",
-  "Pickup-/FLINTA*-Suche: Meetup-Gruppe „Women's Basketball Berlin“ existiert nicht mehr; nichts übernommen.",
+  "BBV-Winterturnier 20.12.: weiter kein öffentlicher Ort auf binb.info oder im Netz – Eintrag unverändert.",
+  "Streetball-Team: Dez. weiter nur Weekly Gym Mo / Open Gym Mi; Jan./Feb. ohne neue Termine.",
+  "DBB-3x3-News: keine Meldungen mit Berlin-Bezug. Weihnachtsferien-Open-Gyms: nichts öffentlich ausgeschrieben.",
   "Keine Community-Meldungen; alle Einträge haben summaryEn.",
   "4 Berliner Turniere in den nächsten 60 Tagen."
  ],
@@ -15,7 +15,7 @@
  "sources": [
   {
    "name": "FIBA 3x3 (play.fiba3x3.com)",
-   "note": "Direktabruf blockiert; Websuche am 15.12. ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
+   "note": "Direktabruf blockiert; Websuche am 16.12. ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City Ferienliga Turnier) weiter ohne bestätigtes Datum – beobachten.",
    "status": "blockiert",
    "url": "https://play.fiba3x3.com/events/df43cac9-12ae-449e-b24c-af2a09b25fae"
   },
@@ -27,7 +27,7 @@
   },
   {
    "name": "DBB 3x3: News",
-   "note": "15.12.: keine neuen Meldungen mit Berlin-Bezug.",
+   "note": "16.12.: keine neuen Meldungen mit Berlin-Bezug.",
    "status": "ok",
    "url": "https://3x3.basketball-bund.de/news/"
   },
@@ -39,13 +39,13 @@
   },
   {
    "name": "Berliner Basketball Verband (binb.info)",
-   "note": "15.12.: keine neuen 3x3-Meldungen; Winterturnier 20.12. weiter ohne öffentlichen Ort.",
+   "note": "16.12.: keine neuen 3x3-Meldungen; Winterturnier 20.12. weiter ohne öffentlichen Ort.",
    "status": "ok",
    "url": "https://www.binb.info/puls/news"
   },
   {
    "name": "Streetball-Team Berlin",
-   "note": "15.12.: Weekly Gym Mo und Open Gym Mi im Dezember wie im Bestand; Januar/Februar noch ohne Termine.",
+   "note": "16.12.: Weekly Gym Mo und Open Gym Mi im Dezember wie im Bestand; Januar/Februar noch ohne Termine.",
    "status": "ok",
    "url": "https://www.streetball-team.de/"
   },
@@ -75,7 +75,7 @@
   },
   {
    "name": "Berliner Sportkalender / visitBerlin",
-   "note": "15.12.: Berlin Dreams 18.12. (19 Uhr) und 09.01. in der Sömmeringhalle bestätigt; keine neuen Basketball-Events.",
+   "note": "16.12.: Berlin Dreams 18.12. (19 Uhr) bestätigt; keine neuen Basketball-Events.",
    "status": "ok",
    "url": "https://www.visitberlin.de/de/event/berlin-dreams-basketball-der-soemmeringhalle"
   },
@@ -151,7 +151,7 @@
   },
   {
    "name": "Internationale Pickup-Runs (Websuche)",
-   "note": "15.12.: keine öffentlich ausgeschriebenen Runs gefunden; Meetup Bergstr. läuft über WhatsApp – nicht übernommen.",
+   "note": "16.12.: keine öffentlich ausgeschriebenen Runs gefunden; Meetup Bergstr. läuft über WhatsApp – nicht übernommen.",
    "status": "ok"
   },
   {
@@ -165,5 +165,5 @@
   "soon": 4,
   "sources": 25
  },
- "exportedAt": "2026-12-15T17:25:33+00:00"
+ "exportedAt": "2026-12-16T05:25:43+00:00"
 }
