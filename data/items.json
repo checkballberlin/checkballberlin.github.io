@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T05:25:43+00:00",
+ "generatedAt": "2026-12-16T17:25:34+00:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -299,15 +299,21 @@
   },
   {
    "id": "fiba-a688308c",
+   "categories": [
+    "U16",
+    "Damen",
+    "Herren"
+   ],
    "end": "2026-12-20",
    "foundAt": "2026-11-10",
    "organizer": "Berliner Basketball Verband",
+   "price": "U16 kostenlos · Damen/Herren 40 € pro Team",
    "regUrl": "https://play.fiba3x3.com/events/a688308c-3291-406e-bb51-91b16751a12c",
    "sourceName": "FIBA 3x3",
    "sourceUrl": "https://play.fiba3x3.com/events/a688308c-3291-406e-bb51-91b16751a12c",
    "start": "2026-12-20",
-   "summary": "Der Berliner Basketball Verband lädt am 20. Dezember zum 3x3-Winterturnier. Die Anmeldung läuft über die FIBA-3x3-Eventseite, dort stehen auch Ort, Klassen und Anmeldeschluss.",
-   "summaryEn": "The Berlin Basketball Association hosts a 3x3 winter tournament on 20 December. Registration is via the FIBA 3x3 event page, which also lists venue, divisions and deadline.",
+   "summary": "Der Berliner Basketball Verband lädt am 20. Dezember zum 3x3-Winterturnier. Für U16-Teams ist die Teilnahme kostenlos, Damen- und Herrenteams zahlen 40 € Startgebühr. Angemeldet wird über die FIBA-3x3-Eventseite.",
+   "summaryEn": "The Berlin Basketball Association hosts a 3x3 winter tournament on 20 December. Entry is free for U16 teams; women's and men's teams pay a €40 entry fee. Registration is via the FIBA 3x3 event page.",
    "title": "BBV Winterturnier",
    "type": "turnier"
   },
