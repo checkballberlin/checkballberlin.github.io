@@ -1,12 +1,12 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-22T18:05:00+01:00",
+ "lastRun": "2026-12-23T06:10:00+01:00",
  "log": [
-  "17:55  Abendlauf · Stadt: Berlin",
+  "05:55  Morgenlauf · Stadt: Berlin",
   "Keine neuen Einträge, keine Änderungen.",
-  "Websuche 3x3/FIBA Berlin 2027, Open Gyms Jan. 2027, Potsdam/Brandenburg, FLINTA*: nichts Neues mit öffentlicher Quelle.",
-  "binb.info: weiter keine 3x3-Termine 2027 und kein Bericht zum Winterturnier.",
-  "Streetball-Team: Kalender nur Dezember, Terminseite lädt ohne Liste.",
+  "Websuche 3x3/FIBA Berlin 2027, Open Gyms Weihnachtsferien, Potsdam/Brandenburg, FLINTA*/Pickup: nichts Neues mit öffentlicher Quelle.",
+  "binb.info: keine neuen 3x3-Termine, kein Bericht zum Winterturnier.",
+  "Streetball-Team: Startseite nur mit Dezember-Terminen (Open Gym Mi, Weekly Gym Mo), Januar fehlt.",
   "DBB 3x3 News: keine Meldungen.",
   "Alle Einträge haben summaryEn.",
   "Keine Community-Meldungen; 4 Berliner Turniere in den nächsten 60 Tagen."
@@ -165,5 +165,5 @@
   "soon": 4,
   "sources": 25
  },
- "exportedAt": "2026-12-22T17:25:45+00:00"
+ "exportedAt": "2026-12-23T05:25:35+00:00"
 }
