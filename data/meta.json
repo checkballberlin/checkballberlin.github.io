@@ -1,13 +1,13 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-24T05:58:00+01:00",
+ "lastRun": "2026-12-24T17:58:00+01:00",
  "log": [
-  "05:55  Morgenlauf · Stadt: Berlin",
+  "17:55  Abendlauf · Stadt: Berlin",
   "Keine neuen Einträge, keine Änderungen.",
-  "Websuche FIBA 3x3 Berlin 2027, 3x3 Januar 2027, Open Gyms Weihnachtsferien, Potsdam/Brandenburg 2027, Pickup-Runs: nichts Neues mit öffentlicher Quelle.",
-  "Streetball-Team: weiter nur Dezember-Kalender (Open Gym Mi, Weekly Gym Mo), Januar fehlt.",
-  "BBV (binb.info): keine neuen 3x3-Meldungen, kein Bericht zum Winterturnier 20.12.",
-  "DBB 3x3 News: weiterhin leer. Berlin Dreams Heimspiele 2027 unverändert im Bestand.",
+  "Websuche 3x3 Berlin Januar 2027, FIBA 3x3 Berlin 2027, Open Gym Januar 2027, Potsdam/Brandenburg, Pickup-Runs: nichts Neues mit öffentlicher Quelle.",
+  "Streetball-Team: weiter nur Dezember-Kalender, Januar fehlt.",
+  "BBV (binb.info): keine neuen 3x3-Meldungen, kein Bericht zum Winterturnier.",
+  "DBB 3x3 News: weiterhin leer. Berlin Dreams Heimspiele unverändert im Bestand.",
   "Alle Einträge haben summaryEn.",
   "Keine Community-Meldungen; 4 Berliner Turniere in den nächsten 60 Tagen."
  ],
@@ -165,5 +165,5 @@
   "soon": 4,
   "sources": 25
  },
- "exportedAt": "2026-12-24T05:25:44+00:00"
+ "exportedAt": "2026-12-24T17:25:59+00:00"
 }
