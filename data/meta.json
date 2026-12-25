@@ -1,14 +1,14 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-25T06:05:00+01:00",
+ "lastRun": "2026-12-25T18:05:00+01:00",
  "log": [
-  "05:55  Morgenlauf (25.12.) · Stadt: Berlin",
-  "Keine neuen Einträge, keine Änderungen.",
-  "Websuche 3x3 Berlin Januar 2027, FIBA 3x3 Berlin/Brandenburg 2027, 3x3 Quest, Potsdam/Brandenburg, Pickup-Runs: nichts Neues mit öffentlicher Quelle.",
-  "Streetball-Team: Kalender zeigt nur Weekly Gym 28.12. und Open Gym 30.12. (im Bestand); Januar fehlt weiter.",
-  "BBV (binb.info): Weihnachtsgruß und ALBA-Camps-2027-Hinweis ohne konkrete Termine; kein Bericht zum Winterturnier.",
-  "DBB 3x3 News: weiterhin leer.",
-  "Meetup „Women's Basketball, Neukölln“ ohne Ort und Zeiten – nicht übernommen.",
+  "17:55  Abendlauf (25.12.) · Stadt: Berlin",
+  "Keine neuen Einträge, keine Änderungen; alle Einträge haben summaryEn.",
+  "Websuche 3x3 Berlin Januar 2027, FIBA 3x3 Berlin 2027, Potsdam/Brandenburg, Open Gym/Silvester, Pickup-Runs: nichts Neues mit öffentlicher Quelle.",
+  "Streetball-Team: weiter nur Weekly Gym 28.12. und Open Gym 30.12.; Januar fehlt.",
+  "BBV (binb.info): keine neuen 3x3-Termine seit dem Weihnachtsgruß.",
+  "visitBerlin: Berlin Dreams Heimspiele Jan–Apr 2027 unverändert (im Bestand).",
+  "Meetup „Friday Baskets“ ohne Ort und Zeiten – nicht übernommen.",
   "Keine Community-Meldungen; 4 Berliner Turniere in den nächsten 60 Tagen."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
@@ -165,5 +165,5 @@
   "soon": 4,
   "sources": 25
  },
- "exportedAt": "2026-12-25T05:25:44+00:00"
+ "exportedAt": "2026-12-25T17:25:56+00:00"
 }
