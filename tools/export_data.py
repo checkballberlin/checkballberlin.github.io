@@ -69,6 +69,13 @@ def main():
     except Exception as e:  # Kalender darf den Export nie blockieren
         print(f"Kalender nicht erzeugt: {e}")
 
+    try:
+        # Statische Terminseiten und Sitemap für Suchmaschinen (termine/, sitemap.xml)
+        import seo_pages
+        print(f"Terminseiten: {seo_pages.write_all(items, SITE)}")
+    except Exception as e:  # darf den Export nie blockieren
+        print(f"Terminseiten nicht erzeugt: {e}")
+
     print(f"{len(items)} öffentliche Einträge exportiert, {len(held_back)} zurückgehalten"
           + (": " + ", ".join(i["id"] for i in held_back) if held_back else ""))
 

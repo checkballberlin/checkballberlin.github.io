@@ -236,6 +236,9 @@ a.linkbtn:hover{text-decoration:underline}
 .notice-head{display:flex;gap:12px;align-items:center}
 .about{border-style:solid;margin-top:16px}
 .legal-foot{margin:24px 0 8px;font-size:12px;text-align:center}
+.stay{margin-top:18px}
+.stay .actions{margin:0}
+.stay .linkbtn{justify-self:start}
 .rsvp-anon{display:block;font-size:11px;opacity:.8}
 .rsvp-anon a{color:inherit;text-decoration:underline}
 .about p{color:var(--text,inherit)}
@@ -424,6 +427,12 @@ textarea.input{min-height:84px;resize:vertical}
       <div id="hero"></div>
       <div id="forYou" class="home-block"></div>
       <div id="homeGyms" class="home-block"></div>
+      <div class="panel stay" id="stay">
+        <h2>Nichts verpassen</h2>
+        <p>Abonnier den Checkball-Kalender: Neue Turniere und Open Gyms landen dann von selbst in deinem Handy-Kalender.</p>
+        <div class="actions"><button class="btn primary" type="button" data-act="sheet" data-sheet="calendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Kalender abonnieren</button><a class="btn" href="https://www.instagram.com/checkball.berlin/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.2 6.8h.01"/></svg><span class="no-tr">@checkball.berlin</span></a></div>
+        <a class="linkbtn" id="allTermineLink" href="termine/" hidden>Alle Termine als Liste</a>
+      </div>
       <div class="notice about" id="about">
         <div class="notice-head"><span class="shotclock" aria-hidden="true">?</span><h3>Warum gibt es Checkball?</h3></div>
         <p>In Berlin wird so viel 3x3 gespielt wie nie. Aber die Termine sind überall verstreut: auf der FIBA-Seite, bei Vereinen, auf Instagram und in WhatsApp-Gruppen. Wer nicht zufällig davon hört, verpasst das Turnier. Checkball bringt alles an einen Ort, damit in Berlin niemand mehr ein Turnier, Open Gym oder Event verpasst.</p>
@@ -443,7 +452,7 @@ textarea.input{min-height:84px;resize:vertical}
         <div class="pane-head"><h2 class="h-sec">News aus der 3x3-Welt</h2><span class="sub" id="newsCount"></span></div>
         <div id="newsList"></div>
       </div>
-      <p class="sub legal-foot">Alle Angaben ohne Gewähr. Maßgeblich sind die Angaben der Veranstalter und der FIBA-Anmeldung.<span class="no-tr"> · <button class="linkbtn" type="button" data-act="lang" data-v="de">Deutsch</button> · <button class="linkbtn" type="button" data-act="lang" data-v="en">English</button></span><span id="legalFootLinks" hidden> · <a class="linkbtn" href="impressum.html">Impressum</a> · <a class="linkbtn" href="datenschutz.html">Datenschutz</a></span></p>
+      <p class="sub legal-foot">Alle Angaben ohne Gewähr. Maßgeblich sind die Angaben der Veranstalter und der FIBA-Anmeldung.<span class="no-tr"> · <button class="linkbtn" type="button" data-act="lang" data-v="de">Deutsch</button> · <button class="linkbtn" type="button" data-act="lang" data-v="en">English</button></span><span id="legalFootLinks" hidden> · <a class="linkbtn" href="termine/">Alle Termine</a> · <a class="linkbtn" href="impressum.html">Impressum</a> · <a class="linkbtn" href="datenschutz.html">Datenschutz</a></span></p>
     </section>
 
     <!-- TURNIERE -->
@@ -1974,7 +1983,7 @@ textarea.input{min-height:84px;resize:vertical}
     'Im nächsten Schritt schickst du die Meldung per Mail oder Instagram-DM an uns. Wir prüfen jede Meldung, bevor sie im Feed erscheint.': 'Next, you send the report to us by email or Instagram DM. We check every report before it appears in the feed.',
     'In Berlin wird so viel 3x3 gespielt wie nie. Aber die Termine sind überall verstreut: auf der FIBA-Seite, bei Vereinen, auf Instagram und in WhatsApp-Gruppen. Wer nicht zufällig davon hört, verpasst das Turnier. Checkball bringt alles an einen Ort, damit in Berlin niemand mehr ein Turnier, Open Gym oder Event verpasst.': 'Berlin plays more 3x3 than ever. But the dates are scattered everywhere: on the FIBA site, at clubs, on Instagram and in WhatsApp groups. If you don’t hear about it by chance, you miss the tournament. Checkball brings it all into one place so nobody in Berlin misses a tournament, Open Gym or event again.',
     'In der FIBA 3x3 App: Profil öffnen, teilen, Link kopieren.': 'In the FIBA 3x3 app: open your profile, share, copy link.',
-    'In meinen Kalender': 'Add to my calendar', 'Open Gyms in meinen Kalender': 'Add Open Gyms to my calendar', 'Kalender abonnieren': 'Subscribe to calendar', 'Kalender-Abo': 'Calendar subscription',
+    'In meinen Kalender': 'Add to my calendar', 'Open Gyms in meinen Kalender': 'Add Open Gyms to my calendar', 'Kalender abonnieren': 'Subscribe to calendar', 'Nichts verpassen': 'Never miss a game', 'Abonnier den Checkball-Kalender: Neue Turniere und Open Gyms landen dann von selbst in deinem Handy-Kalender.': 'Subscribe to the Checkball calendar and new tournaments and Open Gyms show up in your phone calendar by themselves.', 'Alle Termine als Liste': 'All events as a list', 'Alle Termine': 'All events', 'Kalender-Abo': 'Calendar subscription',
     'Jede Woche': 'Every week', 'Wechselnde Termine': 'Varying dates', 'Jeden Morgen gecheckt:': 'Checked every morning:', 'Jetzt einstellen': 'Set up now',
     'Kein Bezirk gewählt': 'No district chosen', 'Kosten': 'Cost',
     'Kostenlos, ohne Anmeldung, ohne Werbung und ohne Tracking. Von U14 bis zu den Erwachsenen, Damen, Herren und Mixed.': 'Free, no sign-up, no ads, no tracking. From U14 to adults, women, men and mixed.',
@@ -2091,7 +2100,7 @@ textarea.input{min-height:84px;resize:vertical}
 
   /* ---------- boot ---------- */
   if (IS_WEB) document.getElementById('legalLinks').hidden = false;
-  if (IS_WEB) document.getElementById('legalFootLinks').hidden = false;
+  if (IS_WEB) { document.getElementById('legalFootLinks').hidden = false; document.getElementById('allTermineLink').hidden = false; }
   renderFiba(); renderClasses(); renderDistrict(); renderInstall();
   state.forMe = hasPrefs();
   initLang();
