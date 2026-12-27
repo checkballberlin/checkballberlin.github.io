@@ -1,0 +1,52 @@
+# Liest den anonymen Besucherzähler (Firestore-Sammlung "stats", öffentlich lesbar) und schreibt
+# die Seitenaufrufe pro Tag nach data/stats.json, damit der Montags-Report sie lesen kann.
+name: Besucherzaehler
+on:
+  schedule:
+    - cron: '50 22 * * *'   # täglich 23:50 (Winterzeit Berlin)
+  workflow_dispatch:
+  push:
+    paths: ['.github/workflows/besucherzaehler.yml']
+permissions:
+  contents: write
+concurrency:
+  group: besucherzaehler
+  cancel-in-progress: false
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Zähler lesen
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request
+          url = "https://firestore.googleapis.com/v1/projects/checkball-berlin-f2c00/databases/(default)/documents/stats?pageSize=300"
+          days, token = {}, None
+          while True:
+              u = url + (f"&pageToken={token}" if token else "")
+              with urllib.request.urlopen(u, timeout=30) as r:
+                  d = json.load(r)
+              for doc in d.get("documents", []):
+                  day = doc["name"].rsplit("/", 1)[-1]
+                  v = doc.get("fields", {}).get("v", {}).get("integerValue")
+                  if v is not None:
+                      days[day] = int(v)
+              token = d.get("nextPageToken")
+              if not token:
+                  break
+          out = {"note": "Seitenaufrufe pro Tag (Berliner Datum), anonym, ohne Kennung", "views": dict(sorted(days.items()))}
+          with open("data/stats.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, ensure_ascii=False, indent=1)
+              f.write("\n")
+          print(len(days), "Tage,", sum(days.values()), "Aufrufe")
+          PY
+      - name: Speichern
+        run: |
+          git config user.name "checkball-bot"
+          git config user.email "ambitioncheckball@gmail.com"
+          git add data/stats.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Besucherzähler: Stand $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0; sleep 10; done
+          exit 1
