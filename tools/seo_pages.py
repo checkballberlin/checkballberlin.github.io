@@ -4,9 +4,12 @@
 The app itself renders in the browser, which search engines read poorly. This writes
 plain HTML next to it, regenerated with every feed export:
 
-  termine/index.html        list of all upcoming tournaments and events
-  termine/<id>.html         one page per event with schema.org Event data (Google event results)
-  sitemap.xml               app, list, event pages, legal pages
+  data/termine/index.html   list of all upcoming tournaments and events
+  data/termine/<id>.html    one page per event with schema.org Event data (Google event results)
+  data/sitemap.xml          app, list, event pages, legal pages (announced in robots.txt)
+
+Everything lives under data/ because the scheduled web updates publish exactly that folder.
+termine/index.html at the site root is a static forward to data/termine/.
 
 Only public items (already filtered by export_data.py), only types "turnier" and "event",
 only events that have not ended more than KEEP_DAYS ago. Pages of older events are removed.
@@ -108,7 +111,7 @@ def event_ld(item, start, end):
         "location": {"@type": "Place", "name": loc_name, "address": addr or loc_name},
         "image": [SITE_URL + "icons/icon-512.png"],
         "description": item.get("summary") or "",
-        "url": f"{SITE_URL}termine/{item['id']}.html",
+        "url": f"{SITE_URL}data/termine/{item['id']}.html",
     }
     if end:
         ld["endDate"] = iso(end)
@@ -132,8 +135,8 @@ HEAD = """<!doctype html>
 <meta name="description" content="{desc}">
 <link rel="canonical" href="{canonical}">
 <meta name="color-scheme" content="light dark">
-<link rel="icon" href="../icons/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../legal.css">
+<link rel="icon" href="../../icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../../legal.css">
 <style>
 .ev{{display:grid;gap:4px;padding:14px 0;border-top:1px solid var(--line)}}
 .ev:first-child{{border-top:0;padding-top:0}}
@@ -149,7 +152,7 @@ dl{{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:14px 0 0}} d
 <main>
 <a class="back" href="{back}">← {backlabel}</a>
 """
-FOOT = """<p class="meta" style="margin-top:28px">Alle Angaben ohne Gewähr, Quelle jeweils verlinkt. Gefunden von <a href="../">Checkball Berlin</a>, der App für 3x3-Basketball in Berlin. <a href="../impressum.html">Impressum</a> · <a href="../datenschutz.html">Datenschutz</a></p>
+FOOT = """<p class="meta" style="margin-top:28px">Alle Angaben ohne Gewähr, Quelle jeweils verlinkt. Gefunden von <a href="../../">Checkball Berlin</a>, der App für 3x3-Basketball in Berlin. <a href="../../impressum.html">Impressum</a> · <a href="../../datenschutz.html">Datenschutz</a></p>
 </main>
 </body>
 </html>
@@ -162,7 +165,7 @@ def event_page(item, start, has_t, end, end_t):
     place = ", ".join(x for x in [item.get("venue"), item.get("district")] if x)
     desc = f"{TYPES[item['type']]} am {when}" + (f" in {place}" if place else "") + ". " + (item.get("summary") or "")
     h = HEAD.format(title=esc(f"{item['title']} · {day(start):%d.%m.%Y} · Checkball Berlin"), desc=esc(desc[:300]),
-                    canonical=f"{SITE_URL}termine/{item['id']}.html",
+                    canonical=f"{SITE_URL}data/termine/{item['id']}.html",
                     ld=f'<script type="application/ld+json">{ld}</script>\n', back="./", backlabel="Alle Termine")
     h += f"<h1>{esc(item['title'])}</h1>\n<div class=\"card\">\n"
     if cancelled(item):
@@ -180,7 +183,7 @@ def event_page(item, start, has_t, end, end_t):
         h += f'<a class="cta" href="{esc(reg)}" rel="noopener" target="_blank">Zur Anmeldung</a>'
     if src:
         h += f'<a class="cta sec" href="{esc(src)}" rel="noopener" target="_blank">Quelle: {esc(item.get("sourceName") or "Veranstalter")}</a>'
-    h += '<a class="cta sec" href="../">In der Checkball-App öffnen</a>\n</div>\n'
+    h += '<a class="cta sec" href="../../">In der Checkball-App öffnen</a>\n</div>\n'
     return h + FOOT
 
 
@@ -205,11 +208,11 @@ def list_page(evs, today):
     h = HEAD.format(title="3x3-Turniere und Basketball-Events in Berlin · Checkball Berlin",
                     desc="Alle kommenden 3x3-Turniere, Streetball-Nights und Basketball-Events in Berlin und Umland, "
                          "mit Datum, Ort und Anmeldelink. Zweimal täglich aktualisiert.",
-                    canonical=f"{SITE_URL}termine/", ld="", back="../", backlabel="Zur Checkball-App")
+                    canonical=f"{SITE_URL}data/termine/", ld="", back="../../", backlabel="Zur Checkball-App")
     h += "<h1>3x3-Termine in Berlin</h1>\n"
     h += ("<p>Alle kommenden 3x3-Turniere und Basketball-Events in Berlin und Umland. Checkball sucht die Termine "
           "zweimal täglich aus öffentlichen Quellen zusammen. Open Gyms und den Kalender zum Abonnieren findest du "
-          "<a href=\"../\">in der App</a>.</p>\n")
+          "<a href=\"../../\">in der App</a>.</p>\n")
     month = None
     upcoming = [e for e in evs if (day(e[3]) if e[3] else day(e[1])) >= today]
     if not upcoming:
@@ -234,8 +237,8 @@ def write_all(items, site):
     site = pathlib.Path(site)
     today = datetime.datetime.now(TZ).date()
     evs = collect(items, today)
-    folder = site / "termine"
-    folder.mkdir(exist_ok=True)
+    folder = site / "data" / "termine"
+    folder.mkdir(parents=True, exist_ok=True)
     keep = {"index.html"}
     for e in evs:
         name = f"{e[0]['id']}.html"
@@ -245,13 +248,13 @@ def write_all(items, site):
     for f in folder.glob("*.html"):
         if f.name not in keep:
             f.unlink()
-    urls = [(SITE_URL, "daily"), (SITE_URL + "termine/", "daily")]
-    urls += [(f"{SITE_URL}termine/{e[0]['id']}.html", "weekly") for e in evs]
+    urls = [(SITE_URL, "daily"), (SITE_URL + "data/termine/", "daily")]
+    urls += [(f"{SITE_URL}data/termine/{e[0]['id']}.html", "weekly") for e in evs]
     urls += [(SITE_URL + "impressum.html", "yearly"), (SITE_URL + "datenschutz.html", "yearly")]
     sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     sm += [f"<url><loc>{esc(u)}</loc><lastmod>{today.isoformat()}</lastmod><changefreq>{c}</changefreq></url>" for u, c in urls]
     sm.append("</urlset>")
-    (site / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
+    (site / "data" / "sitemap.xml").write_text("\n".join(sm) + "\n", encoding="utf-8")
     return len(evs)
 
 

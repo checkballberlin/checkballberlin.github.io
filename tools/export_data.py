@@ -70,7 +70,7 @@ def main():
         print(f"Kalender nicht erzeugt: {e}")
 
     try:
-        # Statische Terminseiten und Sitemap für Suchmaschinen (termine/, sitemap.xml)
+        # Statische Terminseiten und Sitemap für Suchmaschinen (data/termine/, data/sitemap.xml)
         import seo_pages
         print(f"Terminseiten: {seo_pages.write_all(items, SITE)}")
     except Exception as e:  # darf den Export nie blockieren

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://checkballberlin.github.io/sitemap.xml
+Sitemap: https://checkballberlin.github.io/data/sitemap.xml
