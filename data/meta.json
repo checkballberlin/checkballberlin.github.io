@@ -1,12 +1,12 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-28T18:05:00+01:00",
+ "lastRun": "2026-12-29T06:05:00+01:00",
  "log": [
-  "17:55  Abendlauf (28.12.) · Stadt: Berlin",
+  "05:55  Morgenlauf (29.12.) · Stadt: Berlin",
   "Keine neuen Einträge, keine Änderungen; alle 49 Einträge haben summaryEn.",
-  "Websuche 3x3 Berlin Jan/Feb 2027, FIBA 3x3 Berlin 2027, Open Gym/Pickup Januar, Potsdam/Brandenburg 2027, Hochschulsport WS 26/27: nichts Neues mit öffentlicher Quelle.",
-  "Streetball-Team: Open-Gym-Seite bestätigt Weihnachtspause bis Mi 06.01.2027 (Mo 28.12., Mi 30.12., Mo 04.01. fallen aus). except-Felder nicht geändert – Hinweis an Betreiber.",
-  "Berlin Dreams: visitBerlin nennt zusätzlich Heimspiele 12.02. und 19.02.2027 – liegen im Zeitraum des bestehenden Eintrags.",
+  "Websuche 3x3 Berlin Januar 2027, FIBA 3x3 Berlin 2027, Open Gym Januar, Potsdam/Brandenburg Feb. 2027, Streetball Jugend 2027, englischsprachige Pickup-Runs: nichts Neues mit öffentlicher Quelle.",
+  "Streetball-Team: Open-Gym-Seite nennt weiter Weihnachtspause bis Mi 06.01.2027; except-Felder nicht geändert – Hinweis an Betreiber.",
+  "binb.info: keine neuen 3x3-Termine; DBB-3x3-News weiter leer.",
   "Keine Community-Meldungen; 4 Berliner Turniere in den nächsten 60 Tagen."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
@@ -163,5 +163,5 @@
   "soon": 4,
   "sources": 25
  },
- "exportedAt": "2026-12-28T17:25:52+00:00"
+ "exportedAt": "2026-12-29T05:26:02+00:00"
 }
