@@ -1,12 +1,13 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-29T06:05:00+01:00",
+ "lastRun": "2026-12-29T18:05:00+01:00",
  "log": [
-  "05:55  Morgenlauf (29.12.) · Stadt: Berlin",
+  "17:55  Abendlauf (29.12.) · Stadt: Berlin",
   "Keine neuen Einträge, keine Änderungen; alle 49 Einträge haben summaryEn.",
-  "Websuche 3x3 Berlin Januar 2027, FIBA 3x3 Berlin 2027, Open Gym Januar, Potsdam/Brandenburg Feb. 2027, Streetball Jugend 2027, englischsprachige Pickup-Runs: nichts Neues mit öffentlicher Quelle.",
-  "Streetball-Team: Open-Gym-Seite nennt weiter Weihnachtspause bis Mi 06.01.2027; except-Felder nicht geändert – Hinweis an Betreiber.",
-  "binb.info: keine neuen 3x3-Termine; DBB-3x3-News weiter leer.",
+  "Websuche 3x3 Berlin Jan./Feb. 2027, FIBA 3x3 Berlin 2027, Potsdam/Brandenburg, Open Gym 2027, Streetball Jugend 2027, englischsprachige Pickup-Runs: nichts Neues mit öffentlicher Quelle.",
+  "Streetball-Team: Open-Gym-Seite unverändert (Weihnachtspause, weiter ab Mi 06.01.2027); except-Felder nicht geändert.",
+  "binb.info: keine neuen 3x3-Meldungen; Berlin Dreams Heimspiele (visitBerlin) bereits im Bestand.",
+  "FIBA Masters Open 2027 (München) und Europe Cup 2027 (Athen) außerhalb Berlins – nicht übernommen.",
   "Keine Community-Meldungen; 4 Berliner Turniere in den nächsten 60 Tagen."
  ],
  "nextRun": "täglich um 05:55 und 17:55",
@@ -163,5 +164,5 @@
   "soon": 4,
   "sources": 25
  },
- "exportedAt": "2026-12-29T05:26:02+00:00"
+ "exportedAt": "2026-12-29T17:25:52+00:00"
 }
