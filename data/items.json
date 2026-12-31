@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T05:25:51+00:00",
+ "generatedAt": "2026-12-31T17:26:17+00:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -22,6 +22,48 @@
    "title": "ALBA & Allianz 3x3 Girls Cup",
    "type": "turnier",
    "venue": "Freiplätze im Friedrich-Ludwig-Jahn-Sportpark"
+  },
+  {
+   "id": "basketdragons-ostercamp-2027",
+   "audience": "Jahrgänge 2009 bis 2018",
+   "categories": [
+    "U14",
+    "U16",
+    "U18"
+   ],
+   "district": "Lichtenberg",
+   "end": "2027-04-02",
+   "foundAt": "2026-12-31",
+   "organizer": "Basket Dragons Marzahn e.V.",
+   "sourceName": "Basket Dragons Marzahn",
+   "sourceUrl": "https://www.basket-dragons.de/camps-2027/",
+   "start": "2027-03-31",
+   "summary": "Camp der Basket Dragons Marzahn in den Osterferien, mit getrennten Gruppen für Minis (U9 bis U12) und Baller (U14 bis U18). Uhrzeiten, Preis und Anmeldelink für 2027 stehen noch nicht auf der Campseite.",
+   "summaryEn": "Easter holiday camp by Basket Dragons Marzahn with separate groups for minis (U9 to U12) and ballers (U14 to U18). Times, price and the sign-up link for 2027 are not on the camp page yet.",
+   "title": "Basket Dragons Ostercamp 2027",
+   "type": "event",
+   "venue": "Barnim-Gymnasium"
+  },
+  {
+   "id": "basketdragons-wintercamp-2027",
+   "audience": "Jahrgänge 2009 bis 2018",
+   "categories": [
+    "U14",
+    "U16",
+    "U18"
+   ],
+   "district": "Lichtenberg",
+   "end": "2027-02-05",
+   "foundAt": "2026-12-31",
+   "organizer": "Basket Dragons Marzahn e.V.",
+   "sourceName": "Basket Dragons Marzahn",
+   "sourceUrl": "https://www.basket-dragons.de/camps-2027/",
+   "start": "2027-02-03",
+   "summary": "Camp der Basket Dragons Marzahn in den Winterferien, mit getrennten Gruppen für Minis (U9 bis U12) und Baller (U14 bis U18). Uhrzeiten, Preis und Anmeldelink für 2027 stehen noch nicht auf der Campseite.",
+   "summaryEn": "Winter holiday camp by Basket Dragons Marzahn with separate groups for minis (U9 to U12) and ballers (U14 to U18). Times, price and the sign-up link for 2027 are not on the camp page yet.",
+   "title": "Basket Dragons Wintercamp 2027",
+   "type": "event",
+   "venue": "Barnim-Gymnasium"
   },
   {
    "id": "baskidball-girls-gropiusstadt",
@@ -165,6 +207,10 @@
    "organizer": "Berliner Basketball Verband",
    "public": true,
    "recurring": {
+    "cancelled": [
+     "2026-12-25",
+     "2027-01-01"
+    ],
     "except": [
      "2026-12-25",
      "2027-01-01",
@@ -298,6 +344,27 @@
    "summary": "Basketballcamp in den Osterferien für Mädchen und Jungen von 9 bis 14 Jahren, täglich von 9:00 bis 15:30 Uhr. Der Anmeldelink ist noch nicht freigeschaltet und folgt auf der Campseite.",
    "summaryEn": "Easter holiday basketball camp for girls and boys aged 9 to 14, daily from 9 am to 3:30 pm. The registration link is not live yet and will follow on the camp page.",
    "title": "Berlin Baskets Ostercamp 2027",
+   "type": "event",
+   "venue": "Sporthalle Mittelstraße"
+  },
+  {
+   "id": "berlinbaskets-sommercamp-2027",
+   "audience": "Mädchen und Jungen von 9 bis 14 Jahren",
+   "categories": [
+    "U14",
+    "U16"
+   ],
+   "district": "Lichtenberg",
+   "end": "2027-08-13T15:30",
+   "foundAt": "2026-12-31",
+   "organizer": "Berlin Baskets e.V.",
+   "price": "54 € (3 Tage), 72 € (4 Tage), 90 € (5 Tage)",
+   "sourceName": "Berlin Baskets",
+   "sourceUrl": "https://www.berlin-baskets.de/events/event/sommercamp-2027/",
+   "start": "2027-08-09T09:00",
+   "summary": "Basketballcamp in den Sommerferien für Mädchen und Jungen von 9 bis 14 Jahren, täglich von 9:00 bis 15:30 Uhr. Auch Gäste können mitmachen, der Anmeldelink folgt auf der Campseite.",
+   "summaryEn": "Summer holiday basketball camp for girls and boys aged 9 to 14, daily from 9 am to 3:30 pm. Guests can join too; the registration link will follow on the camp page.",
+   "title": "Berlin Baskets Sommercamp 2027",
    "type": "event",
    "venue": "Sporthalle Mittelstraße"
   },
@@ -635,6 +702,69 @@
    "title": "Freibeuter Freizeit-Basketball Montag",
    "type": "gym",
    "venue": "Alt-Stralau 34, 10245 Berlin"
+  },
+  {
+   "id": "freibeuter-ostercamp-2027",
+   "audience": "Kinder des Jahrgangs 2015 und jünger",
+   "categories": [
+    "U14"
+   ],
+   "district": "Friedrichshain-Kreuzberg",
+   "end": "2027-04-02T16:00",
+   "foundAt": "2026-12-31",
+   "organizer": "Berliner Freibeuter",
+   "price": "149 € inklusive Mittagessen",
+   "regUrl": "https://freibeuter2010.org/ostercamp/",
+   "sourceName": "Berliner Freibeuter",
+   "sourceUrl": "https://freibeuter2010.org/camps/",
+   "start": "2027-03-30T09:00",
+   "summary": "Mini-Basketballcamp der Berliner Freibeuter in den Osterferien, täglich von 9 bis 16 Uhr mit Mittagessen. Die Anmeldung läuft über das Formular auf der Campseite, die genaue Halle wird voraussichtlich im März bekannt gegeben.",
+   "summaryEn": "Mini basketball camp by the Berliner Freibeuter in the Easter holidays, daily from 9 am to 4 pm with lunch. Sign up with the form on the camp page; the exact venue is expected to be announced in March.",
+   "title": "Freibeuter Ostercamp 2027",
+   "type": "event",
+   "venue": "Friedrichshain, nahe Strausberger Platz"
+  },
+  {
+   "id": "freibeuter-sommercamp-2027",
+   "audience": "Kinder des Jahrgangs 2014 und jünger",
+   "categories": [
+    "U14"
+   ],
+   "district": "Friedrichshain-Kreuzberg",
+   "end": "2027-08-13T16:00",
+   "foundAt": "2026-12-31",
+   "organizer": "Berliner Freibeuter",
+   "price": "149 € inklusive Mittagessen",
+   "regUrl": "https://freibeuter2010.org/sommercamp",
+   "sourceName": "Berliner Freibeuter",
+   "sourceUrl": "https://freibeuter2010.org/camps/",
+   "start": "2027-08-10T09:00",
+   "summary": "Basketballcamp der Berliner Freibeuter in der letzten Woche der Sommerferien, täglich von 9 bis 16 Uhr mit Mittagessen. Es gibt 40 Plätze, die genaue Adresse kommt vier Wochen vor Beginn.",
+   "summaryEn": "Basketball camp by the Berliner Freibeuter in the last week of the summer holidays, daily from 9 am to 4 pm with lunch. There are 40 places; the exact address follows four weeks before the start.",
+   "title": "Freibeuter Sommercamp 2027",
+   "type": "event",
+   "venue": "Friedrichshain, nahe Strausberger Platz"
+  },
+  {
+   "id": "freibeuter-wintercamp-2027",
+   "audience": "Kinder des Jahrgangs 2015 und jünger",
+   "categories": [
+    "U14"
+   ],
+   "district": "Friedrichshain-Kreuzberg",
+   "end": "2027-02-05T16:00",
+   "foundAt": "2026-12-31",
+   "organizer": "Berliner Freibeuter",
+   "price": "149 € inklusive Mittagessen",
+   "regUrl": "https://freibeuter2010.org/wintercamp",
+   "sourceName": "Berliner Freibeuter",
+   "sourceUrl": "https://freibeuter2010.org/camps/",
+   "start": "2027-02-02T09:00",
+   "summary": "Mini-Basketballcamp der Berliner Freibeuter in den Winterferien, täglich von 9 bis 16 Uhr mit Mittagessen. Die Plätze sind auf 40 Kinder begrenzt, bezahlt wird nach der Bestätigung bis zum 25.01.2027.",
+   "summaryEn": "Mini basketball camp by the Berliner Freibeuter in the winter holidays, daily from 9 am to 4 pm with lunch. Places are limited to 40 children; payment is due by 25 Jan 2027 after confirmation.",
+   "title": "Freibeuter Wintercamp 2027",
+   "type": "event",
+   "venue": "Friedrichshain, nahe Strausberger Platz"
   },
   {
    "id": "friedenau-herbstcamps-2026",
@@ -1008,6 +1138,12 @@
    "level": "",
    "organizer": "Streetball-Team Berlin mit Berliner TSC",
    "recurring": {
+    "cancelled": [
+     "2027-01-04"
+    ],
+    "except": [
+     "2027-01-04"
+    ],
     "freq": "weekly",
     "from": "19:00",
     "to": "20:30",

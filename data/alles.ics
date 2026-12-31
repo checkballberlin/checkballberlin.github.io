@@ -27,8 +27,38 @@ RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:basketdragons-ostercamp-2027@checkballberlin.github.io
+DTSTAMP:20261231T172617Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270403
+SUMMARY:📅 Basket Dragons Ostercamp 2027
+LOCATION:Barnim-Gymnasium
+DESCRIPTION:Camp der Basket Dragons Marzahn in den Osterferien\, mit getren
+ nten Gruppen für Minis (U9 bis U12) und Baller (U14 bis U18). Uhrzeiten\,
+  Preis und Anmeldelink für 2027 stehen noch nicht auf der Campseite.\nFü
+ r: Jahrgänge 2009 bis 2018\nVeranstalter: Basket Dragons Marzahn e.V.\nQu
+ elle: https://www.basket-dragons.de/camps-2027/\nAlle Termine: https://che
+ ckballberlin.github.io · Angaben ohne Gewähr
+URL:https://www.basket-dragons.de/camps-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:basketdragons-wintercamp-2027@checkballberlin.github.io
+DTSTAMP:20261231T172617Z
+DTSTART;VALUE=DATE:20270203
+DTEND;VALUE=DATE:20270206
+SUMMARY:📅 Basket Dragons Wintercamp 2027
+LOCATION:Barnim-Gymnasium
+DESCRIPTION:Camp der Basket Dragons Marzahn in den Winterferien\, mit getre
+ nnten Gruppen für Minis (U9 bis U12) und Baller (U14 bis U18). Uhrzeiten\
+ , Preis und Anmeldelink für 2027 stehen noch nicht auf der Campseite.\nF
+ ür: Jahrgänge 2009 bis 2018\nVeranstalter: Basket Dragons Marzahn e.V.\n
+ Quelle: https://www.basket-dragons.de/camps-2027/\nAlle Termine: https://c
+ heckballberlin.github.io · Angaben ohne Gewähr
+URL:https://www.basket-dragons.de/camps-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:baskidball-girls-gropiusstadt@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270101T173000
 DTEND;TZID=Europe/Berlin:20270101T190000
 RRULE:FREQ=WEEKLY;BYDAY=FR
@@ -44,7 +74,7 @@ URL:https://baskidball.de/standorte/berlin/
 END:VEVENT
 BEGIN:VEVENT
 UID:bass-bgirls-wintercamp-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270201T090000
 DTEND;TZID=Europe/Berlin:20270205T160000
 SUMMARY:📅 B-Girls Wintercamp 2027
@@ -62,7 +92,7 @@ URL:https://app.bass.berlin/camp-anmeldung/b-girls-wintercamp-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:bass-maedchencup-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270419
 SUMMARY:📅 BASS Mädchencup 2027
@@ -78,7 +108,7 @@ URL:https://app.bass.berlin/bmb-anmeldung/2027
 END:VEVENT
 BEGIN:VEVENT
 UID:bbv-flinta-night@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270205T191500
 DTEND;TZID=Europe/Berlin:20270205T213000
 RRULE:FREQ=MONTHLY;BYDAY=1FR
@@ -94,7 +124,7 @@ DESCRIPTION:Jeden ersten Freitag im Monat gehört die Halle bei Friday Nigh
 END:VEVENT
 BEGIN:VEVENT
 UID:bbv-flinta-night-20270108@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270108T191500
 DTEND;TZID=Europe/Berlin:20270108T213000
 SUMMARY:🏀 FLINTA* Night (Friday Night Hoops)
@@ -109,7 +139,7 @@ DESCRIPTION:Jeden ersten Freitag im Monat gehört die Halle bei Friday Nigh
 END:VEVENT
 BEGIN:VEVENT
 UID:bbv-friday-night-hoops@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270115T191500
 DTEND;TZID=Europe/Berlin:20270115T213000
 RRULE:FREQ=WEEKLY;BYDAY=FR
@@ -130,7 +160,7 @@ DESCRIPTION:Das 3x3 Open Gym des BBV\, jeden Freitag in der Typen Sporthall
 END:VEVENT
 BEGIN:VEVENT
 UID:bbv-gamepoint-wittstock-2026@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20261128T090000
 DTEND;TZID=Europe/Berlin:20261128T160000
 SUMMARY:📅 GamePoint in Wittstock
@@ -146,7 +176,7 @@ URL:https://bbv-inside.de/events/gamepoint-in-wittstock/
 END:VEVENT
 BEGIN:VEVENT
 UID:bclions-eastercup-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270330
 SUMMARY:📅 International Eastercup Berlin-Moabit 2027
@@ -164,7 +194,7 @@ URL:https://eastercup.cupmanager.net/de/reg/reg
 END:VEVENT
 BEGIN:VEVENT
 UID:berlin-dreams-heimspiele-2026-27@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20261121T180000
 DTEND;TZID=Europe/Berlin:20270403T200000
 SUMMARY:📅 Berlin Dreams: Heimspiele in der Sömmeringhalle
@@ -182,7 +212,7 @@ URL:https://www.visitberlin.de/de/event/berlin-dreams-basketball-der-soemme
 END:VEVENT
 BEGIN:VEVENT
 UID:berlinbaskets-ostercamp-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270330T090000
 DTEND;TZID=Europe/Berlin:20270402T153000
 SUMMARY:📅 Berlin Baskets Ostercamp 2027
@@ -197,8 +227,24 @@ DESCRIPTION:Basketballcamp in den Osterferien für Mädchen und Jungen von
 URL:https://www.berlin-baskets.de/events/event/ostercamp-2027/
 END:VEVENT
 BEGIN:VEVENT
+UID:berlinbaskets-sommercamp-2027@checkballberlin.github.io
+DTSTAMP:20261231T172617Z
+DTSTART;TZID=Europe/Berlin:20270809T090000
+DTEND;TZID=Europe/Berlin:20270813T153000
+SUMMARY:📅 Berlin Baskets Sommercamp 2027
+LOCATION:Sporthalle Mittelstraße
+DESCRIPTION:Basketballcamp in den Sommerferien für Mädchen und Jungen von
+  9 bis 14 Jahren\, täglich von 9:00 bis 15:30 Uhr. Auch Gäste können mi
+ tmachen\, der Anmeldelink folgt auf der Campseite.\nFür: Mädchen und Jun
+ gen von 9 bis 14 Jahren\nKosten: 54 € (3 Tage)\, 72 € (4 Tage)\, 90 
+ € (5 Tage)\nVeranstalter: Berlin Baskets e.V.\nQuelle: https://www.berli
+ n-baskets.de/events/event/sommercamp-2027/\nAlle Termine: https://checkbal
+ lberlin.github.io · Angaben ohne Gewähr
+URL:https://www.berlin-baskets.de/events/event/sommercamp-2027/
+END:VEVENT
+BEGIN:VEVENT
 UID:berlinbaskets-wintercamp-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270201T090000
 DTEND;TZID=Europe/Berlin:20270205T153000
 SUMMARY:📅 Berlin Baskets Wintercamp 2027
@@ -215,7 +261,7 @@ URL:https://form.campai.com/SlSrBDn1gXOY
 END:VEVENT
 BEGIN:VEVENT
 UID:dakar-yog-3x3@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;VALUE=DATE:20261031
 DTEND;VALUE=DATE:20261114
 SUMMARY:📅 Olympische Jugendspiele: 3x3 in Dakar
@@ -229,7 +275,7 @@ URL:https://www.basketball-bund.de/team-d-athletinnen-fuer-dakar-2026-nomin
 END:VEVENT
 BEGIN:VEVENT
 UID:fiba-138ffe87@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20261101T110000
 DTEND;TZID=Europe/Berlin:20261101T143000
 SUMMARY:🏆 The Battle for the Heimathafen
@@ -251,7 +297,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:fiba-a688308c@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:🏆 BBV Winterturnier
@@ -272,7 +318,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:freibeuter-freizeit-montag@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270104T190000
 DTEND;TZID=Europe/Berlin:20270104T210000
 RRULE:FREQ=WEEKLY;BYDAY=MO
@@ -286,8 +332,57 @@ DESCRIPTION:Die Berliner Freibeuter haben jeden Montag eine offene Freizeit
 URL:https://www.instagram.com/freibeuter2010/
 END:VEVENT
 BEGIN:VEVENT
+UID:freibeuter-ostercamp-2027@checkballberlin.github.io
+DTSTAMP:20261231T172617Z
+DTSTART;TZID=Europe/Berlin:20270330T090000
+DTEND;TZID=Europe/Berlin:20270402T160000
+SUMMARY:📅 Freibeuter Ostercamp 2027
+LOCATION:Friedrichshain\, nahe Strausberger Platz
+DESCRIPTION:Mini-Basketballcamp der Berliner Freibeuter in den Osterferien\
+ , täglich von 9 bis 16 Uhr mit Mittagessen. Die Anmeldung läuft über da
+ s Formular auf der Campseite\, die genaue Halle wird voraussichtlich im M
+ ärz bekannt gegeben.\nFür: Kinder des Jahrgangs 2015 und jünger\nKosten
+ : 149 € inklusive Mittagessen\nVeranstalter: Berliner Freibeuter\nAnmeld
+ ung: https://freibeuter2010.org/ostercamp/\nQuelle: https://freibeuter2010
+ .org/camps/\nAlle Termine: https://checkballberlin.github.io · Angaben oh
+ ne Gewähr
+URL:https://freibeuter2010.org/ostercamp/
+END:VEVENT
+BEGIN:VEVENT
+UID:freibeuter-sommercamp-2027@checkballberlin.github.io
+DTSTAMP:20261231T172617Z
+DTSTART;TZID=Europe/Berlin:20270810T090000
+DTEND;TZID=Europe/Berlin:20270813T160000
+SUMMARY:📅 Freibeuter Sommercamp 2027
+LOCATION:Friedrichshain\, nahe Strausberger Platz
+DESCRIPTION:Basketballcamp der Berliner Freibeuter in der letzten Woche der
+  Sommerferien\, täglich von 9 bis 16 Uhr mit Mittagessen. Es gibt 40 Plä
+ tze\, die genaue Adresse kommt vier Wochen vor Beginn.\nFür: Kinder des J
+ ahrgangs 2014 und jünger\nKosten: 149 € inklusive Mittagessen\nVeransta
+ lter: Berliner Freibeuter\nAnmeldung: https://freibeuter2010.org/sommercam
+ p\nQuelle: https://freibeuter2010.org/camps/\nAlle Termine: https://checkb
+ allberlin.github.io · Angaben ohne Gewähr
+URL:https://freibeuter2010.org/sommercamp
+END:VEVENT
+BEGIN:VEVENT
+UID:freibeuter-wintercamp-2027@checkballberlin.github.io
+DTSTAMP:20261231T172617Z
+DTSTART;TZID=Europe/Berlin:20270202T090000
+DTEND;TZID=Europe/Berlin:20270205T160000
+SUMMARY:📅 Freibeuter Wintercamp 2027
+LOCATION:Friedrichshain\, nahe Strausberger Platz
+DESCRIPTION:Mini-Basketballcamp der Berliner Freibeuter in den Winterferien
+ \, täglich von 9 bis 16 Uhr mit Mittagessen. Die Plätze sind auf 40 Kind
+ er begrenzt\, bezahlt wird nach der Bestätigung bis zum 25.01.2027.\nFür
+ : Kinder des Jahrgangs 2015 und jünger\nKosten: 149 € inklusive Mittage
+ ssen\nVeranstalter: Berliner Freibeuter\nAnmeldung: https://freibeuter2010
+ .org/wintercamp\nQuelle: https://freibeuter2010.org/camps/\nAlle Termine: 
+ https://checkballberlin.github.io · Angaben ohne Gewähr
+URL:https://freibeuter2010.org/wintercamp
+END:VEVENT
+BEGIN:VEVENT
 UID:heretohoop-maedchenwoche-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270518
 SUMMARY:📅 Here to Hoop: Mädchenwoche 2027
@@ -299,7 +394,7 @@ URL:https://www.lsb-berlin.de/aktuelles/sportkalender
 END:VEVENT
 BEGIN:VEVENT
 UID:hoopkultur-weihnachtscamp-2026-w1@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20261223T090000
 DTEND;TZID=Europe/Berlin:20261226T161500
 SUMMARY:📅 HOOPKULTUR Weihnachtscamp 2026 (Woche 1)
@@ -318,7 +413,7 @@ URL:https://www.hoopkultur.com/de/camps/weihnachtscamp-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hoopkultur-weihnachtscamp-2026-w2@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20261228T090000
 DTEND;TZID=Europe/Berlin:20261231T161500
 SUMMARY:📅 HOOPKULTUR Weihnachtscamp 2026 (Woche 2)
@@ -337,7 +432,7 @@ URL:https://www.hoopkultur.com/de/camps/weihnachtscamp-2026
 END:VEVENT
 BEGIN:VEVENT
 UID:hu-3x3-flinta-2027-02-07@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270207T150000
 DTEND;TZID=Europe/Berlin:20270207T180000
 SUMMARY:🏆 HU 3x3-Semesterabschlussturnier: FLINTA*
@@ -363,7 +458,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hu-3x3-mixed-2027-02-07@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270207T100000
 DTEND;TZID=Europe/Berlin:20270207T150000
 SUMMARY:🏆 HU 3x3-Semesterabschlussturnier: Mixed
@@ -389,7 +484,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mbf-ferienliga-abschluss-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270522T100000
 DTEND;TZID=Europe/Berlin:20270523T180000
 SUMMARY:📅 MBL Ferienliga: Abschlussevent
@@ -403,7 +498,7 @@ URL:https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627
 END:VEVENT
 BEGIN:VEVENT
 UID:mbf-ferienliga-runde2-2026@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20261031T100000
 DTEND;TZID=Europe/Berlin:20261101T180000
 SUMMARY:📅 MBL Ferienliga: Runde 2
@@ -418,7 +513,7 @@ URL:https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627
 END:VEVENT
 BEGIN:VEVENT
 UID:mbf-ferienliga-runde3-2026@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20261219T100000
 DTEND;TZID=Europe/Berlin:20261220T180000
 SUMMARY:📅 MBL Ferienliga: Runde 3 und Weihnachtsevent
@@ -432,7 +527,7 @@ URL:https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627
 END:VEVENT
 BEGIN:VEVENT
 UID:mbf-ferienliga-runde4-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270206T100000
 DTEND;TZID=Europe/Berlin:20270207T180000
 SUMMARY:📅 MBL Ferienliga: Runde 4
@@ -446,7 +541,7 @@ URL:https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627
 END:VEVENT
 BEGIN:VEVENT
 UID:mbf-ferienliga-runde5-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270320T100000
 DTEND;TZID=Europe/Berlin:20270321T180000
 SUMMARY:📅 MBL Ferienliga: Runde 5
@@ -460,7 +555,7 @@ URL:https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627
 END:VEVENT
 BEGIN:VEVENT
 UID:neuenhagen-maedchen-frauenturnier-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270522T090000
 DTEND;TZID=Europe/Berlin:20270522T160000
 SUMMARY:📅 Offenes Mädchen- und Frauenturnier in Neuenhagen
@@ -479,7 +574,7 @@ URL:https://bbv-inside.de/events/offenes-maedchen-und-frauenturnier-sg-rot-
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-indoor-grundschulturnier-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270210T093000
 DTEND;TZID=Europe/Berlin:20270210T153000
 SUMMARY:🏆 Indoor Streetball Challenge: Grundschulturnier
@@ -502,7 +597,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-opengym-mittwoch@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270106T170000
 DTEND;TZID=Europe/Berlin:20270106T180000
 RRULE:FREQ=WEEKLY;BYDAY=WE
@@ -518,9 +613,9 @@ URL:https://www.streetball-team.de/turniere-open-gym/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-opengym-montag@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
-DTSTART;TZID=Europe/Berlin:20270104T190000
-DTEND;TZID=Europe/Berlin:20270104T203000
+DTSTAMP:20261231T172617Z
+DTSTART;TZID=Europe/Berlin:20270111T190000
+DTEND;TZID=Europe/Berlin:20270111T203000
 RRULE:FREQ=WEEKLY;BYDAY=MO
 SUMMARY:🏀 Open Gym Montag in der Max-Schmeling-Halle
 LOCATION:Max-Schmeling-Halle\, Nebenhalle B\, Am Falkplatz 1
@@ -536,7 +631,7 @@ URL:https://www.streetball-team.de/turniere-open-gym/
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2026-11-13@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20261113T223000
 DTEND;TZID=Europe/Berlin:20261114T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -558,7 +653,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2026-11-27@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20261127T223000
 DTEND;TZID=Europe/Berlin:20261128T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -580,7 +675,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2026-12-11@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20261211T223000
 DTEND;TZID=Europe/Berlin:20261212T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -602,7 +697,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2027-01-15@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270115T223000
 DTEND;TZID=Europe/Berlin:20270116T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -624,7 +719,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2027-01-29@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270129T223000
 DTEND;TZID=Europe/Berlin:20270130T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -646,7 +741,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2027-02-19@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270219T223000
 DTEND;TZID=Europe/Berlin:20270220T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -668,7 +763,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2027-03-05@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270305T223000
 DTEND;TZID=Europe/Berlin:20270306T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -690,7 +785,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:streetballteam-streetball-night-2027-03-19@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;TZID=Europe/Berlin:20270319T223000
 DTEND;TZID=Europe/Berlin:20270320T013000
 SUMMARY:🏆 Streetball Night in der Max-Schmeling-Halle
@@ -712,7 +807,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zehlendorfer-pfingstturnier-2027@checkballberlin.github.io
-DTSTAMP:20261231T052551Z
+DTSTAMP:20261231T172617Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270518
 SUMMARY:📅 Internationales Zehlendorfer Pfingstturnier 2027
