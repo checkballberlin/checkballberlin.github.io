@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T17:25:41+00:00",
+ "generatedAt": "2026-12-31T05:25:51+00:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -22,6 +22,79 @@
    "title": "ALBA & Allianz 3x3 Girls Cup",
    "type": "turnier",
    "venue": "Freiplätze im Friedrich-Ludwig-Jahn-Sportpark"
+  },
+  {
+   "id": "baskidball-girls-gropiusstadt",
+   "audience": "Mädchen von 12 bis 18 Jahren",
+   "categories": [
+    "U14",
+    "U16",
+    "U18"
+   ],
+   "district": "Neukölln",
+   "foundAt": "2026-12-31",
+   "level": "",
+   "organizer": "BasKIDball mit ALBA BERLIN",
+   "price": "kostenlos",
+   "recurring": {
+    "freq": "weekly",
+    "from": "17:30",
+    "label": "jeden Freitag",
+    "to": "19:00",
+    "weekday": 5,
+    "weekdays": [
+     5
+    ]
+   },
+   "setting": "halle",
+   "sourceName": "BasKIDball",
+   "sourceUrl": "https://baskidball.de/standorte/berlin/",
+   "summary": "Kostenloses Basketballangebot für Mädchen von 12 bis 18 Jahren, freitags von 17:30 bis 19:00 Uhr am Campus Efeuweg. Ob es in den Schulferien stattfindet, steht nicht auf der Seite.",
+   "summaryEn": "Free basketball sessions for girls aged 12 to 18, Fridays from 5:30 to 7 pm at Campus Efeuweg. The page does not say whether they run during school holidays.",
+   "title": "Girls for BasKIDball in Gropiusstadt",
+   "type": "gym",
+   "venue": "Sporthalle Campus Efeuweg, Efeuweg 28, 12357 Berlin"
+  },
+  {
+   "id": "bass-bgirls-wintercamp-2027",
+   "audience": "Jahrgänge 2013 bis 2019",
+   "categories": [
+    "U14"
+   ],
+   "district": "Steglitz-Zehlendorf",
+   "end": "2027-02-05T16:00",
+   "foundAt": "2026-12-31",
+   "organizer": "BASS Berlin e.V.",
+   "price": "25 bis 45 € pro Tag, 125 bis 225 € für 5 Tage",
+   "regUrl": "https://app.bass.berlin/camp-anmeldung/b-girls-wintercamp-2027",
+   "sourceName": "BASS Berlin",
+   "sourceUrl": "https://bass.berlin/camps/b-girls-wintercamp-2027/",
+   "start": "2027-02-01T09:00",
+   "summary": "Basketballcamp von BASS Berlin in den Winterferien, Montag bis Freitag. Das Skills-Camp (Jahrgänge 2013 bis 2016) läuft von 9:00 bis 12:30 oder bis 16:00 Uhr, das Mädchencamp (Jahrgänge 2015 bis 2019) von 9:00 bis 16:00 Uhr. Einzelne Tage sind buchbar.",
+   "summaryEn": "Basketball camp by BASS Berlin in the winter holidays, Monday to Friday. The skills camp (born 2013 to 2016) runs from 9 am to 12:30 pm or 4 pm, the girls' camp (born 2015 to 2019) from 9 am to 4 pm. Single days can be booked.",
+   "title": "B-Girls Wintercamp 2027",
+   "type": "event",
+   "venue": "Dessauerstraße 63, 12249 Berlin"
+  },
+  {
+   "id": "bass-maedchencup-2027",
+   "audience": "Mädchenteams U9 bis U13 (Jahrgänge 2014 bis 2019)",
+   "categories": [
+    "U14"
+   ],
+   "end": "2027-04-18",
+   "foundAt": "2026-12-31",
+   "level": "Anfängerinnen und Fortgeschrittene",
+   "organizer": "BASS Berlin e.V.",
+   "price": "180 € pro Team",
+   "regUrl": "https://app.bass.berlin/bmb-anmeldung/2027",
+   "sourceName": "BASS Berlin",
+   "sourceUrl": "https://bass.berlin/maedchencup",
+   "start": "2027-04-17",
+   "summary": "Zweitägiges Mädchenturnier von BASS Berlin für U9 bis U13, ab U10 jeweils mit einer Klasse für Anfängerinnen und einer für Fortgeschrittene. Meldeschluss für Teams ist der 15.01.2027. Eine Halle nennt die Turnierseite noch nicht.",
+   "summaryEn": "Two-day girls' tournament by BASS Berlin for U9 to U13, with separate beginner and advanced divisions from U10 up. Team registration closes on 15 Jan 2027. The tournament page does not name a venue yet.",
+   "title": "BASS Mädchencup 2027",
+   "type": "event"
   },
   {
    "id": "bbv-dm-quali-2026",
@@ -162,6 +235,31 @@
    "venue": "Grabow-Halle, Berliner Straße 29, 17291 Prenzlau"
   },
   {
+   "id": "bclions-eastercup-2027",
+   "audience": "Teams von U10 bis Masters 45+, dazu Rollstuhlbasketball und Unified",
+   "categories": [
+    "U14",
+    "U16",
+    "U18",
+    "Damen",
+    "Herren"
+   ],
+   "district": "Mitte",
+   "end": "2027-03-29",
+   "foundAt": "2026-12-30",
+   "organizer": "BC Lions Moabit 21",
+   "price": "150 € pro Team aus Berlin/Brandenburg plus 15 € Cupcard pro Person; zusätzlich 250 € Kaution pro Team",
+   "regUrl": "https://eastercup.cupmanager.net/de/reg/reg",
+   "sourceName": "International Eastercup",
+   "sourceUrl": "https://eastercup.cupmanager.net/de/start",
+   "start": "2027-03-25",
+   "summary": "Internationales Basketballturnier über Ostern in Moabit, von U10 bis Masters 45+. Die Teamanmeldung ist offen. FIBA 3x3 ist als Kategorie mit eigener Anmeldung aufgeführt, Termin und Details dazu stehen noch nicht fest.",
+   "summaryEn": "International basketball tournament over Easter in Moabit, from U10 to Masters 45+. Team registration is open. FIBA 3x3 is listed as a category with separate registration, but its date and details are not out yet.",
+   "title": "International Eastercup Berlin-Moabit 2027",
+   "type": "event",
+   "venue": "Mehrere Hallen in Berlin-Moabit"
+  },
+  {
    "id": "berlin-dreams-heimspiele-2026-27",
    "audience": "Zuschauerinnen und Zuschauer",
    "categories": [
@@ -181,6 +279,109 @@
    "title": "Berlin Dreams: Heimspiele in der Sömmeringhalle",
    "type": "event",
    "venue": "Sömmeringhalle, Sömmeringstraße 29, 10589 Berlin"
+  },
+  {
+   "id": "berlinbaskets-ostercamp-2027",
+   "audience": "Mädchen und Jungen von 9 bis 14 Jahren",
+   "categories": [
+    "U14",
+    "U16"
+   ],
+   "district": "Lichtenberg",
+   "end": "2027-04-02T15:30",
+   "foundAt": "2026-12-31",
+   "organizer": "Berlin Baskets e.V.",
+   "price": "54 € (3 Tage), 72 € (4 Tage)",
+   "sourceName": "Berlin Baskets",
+   "sourceUrl": "https://www.berlin-baskets.de/events/event/ostercamp-2027/",
+   "start": "2027-03-30T09:00",
+   "summary": "Basketballcamp in den Osterferien für Mädchen und Jungen von 9 bis 14 Jahren, täglich von 9:00 bis 15:30 Uhr. Der Anmeldelink ist noch nicht freigeschaltet und folgt auf der Campseite.",
+   "summaryEn": "Easter holiday basketball camp for girls and boys aged 9 to 14, daily from 9 am to 3:30 pm. The registration link is not live yet and will follow on the camp page.",
+   "title": "Berlin Baskets Ostercamp 2027",
+   "type": "event",
+   "venue": "Sporthalle Mittelstraße"
+  },
+  {
+   "id": "berlinbaskets-wintercamp-2027",
+   "audience": "Mädchen und Jungen von 9 bis 14 Jahren",
+   "categories": [
+    "U14",
+    "U16"
+   ],
+   "district": "Lichtenberg",
+   "end": "2027-02-05T15:30",
+   "foundAt": "2026-12-31",
+   "organizer": "Berlin Baskets e.V.",
+   "price": "54 € (3 Tage), 72 € (4 Tage), 90 € (5 Tage)",
+   "regUrl": "https://form.campai.com/SlSrBDn1gXOY",
+   "sourceName": "Berlin Baskets",
+   "sourceUrl": "https://www.berlin-baskets.de/events/event/wintercamp-2027/",
+   "start": "2027-02-01T09:00",
+   "summary": "Basketballcamp in den Winterferien für Mädchen und Jungen von 9 bis 14 Jahren, täglich von 9:00 bis 15:30 Uhr. Auch Gäste ohne Vereinsmitgliedschaft können mitmachen, buchbar sind 3, 4 oder 5 Tage.",
+   "summaryEn": "Winter holiday basketball camp for girls and boys aged 9 to 14, daily from 9 am to 3:30 pm. Guests who are not club members can join too, for 3, 4 or 5 days.",
+   "title": "Berlin Baskets Wintercamp 2027",
+   "type": "event",
+   "venue": "Sporthalle Mittelstraße"
+  },
+  {
+   "id": "bewegungsnetzwerk-opengym-jean-piaget",
+   "audience": "Familien, Kinder und Jugendliche",
+   "categories": [
+    "Offen"
+   ],
+   "district": "Marzahn-Hellersdorf",
+   "foundAt": "2026-12-31",
+   "level": "",
+   "organizer": "Bewegungsnetzwerk Marzahn-Hellersdorf",
+   "price": "kostenlos",
+   "recurring": {
+    "freq": "irregular",
+    "from": "13:30",
+    "label": "sonntags in den Wintermonaten",
+    "to": "16:30",
+    "weekday": 0,
+    "weekdays": [
+     0
+    ]
+   },
+   "setting": "halle",
+   "sourceName": "Bewegungsatlas Marzahn-Hellersdorf",
+   "sourceUrl": "https://bewegungsatlas-marzahn-hellersdorf.de/orte/germany/marzahn-hellersdorf/berlin/freies-basketballtraining-open-gym-an-der-jean-piaget-schule/",
+   "summary": "Freies Basketballtraining in den Wintermonaten, sonntags von 13:30 bis 16:30 Uhr. Die Seite nennt keine genauen Saisondaten, also vor dem ersten Besuch kurz nachfragen, besonders in den Ferien.",
+   "summaryEn": "Free basketball sessions in the winter months, Sundays from 1:30 to 4:30 pm. The page gives no exact season dates, so check before your first visit, especially during school holidays.",
+   "title": "Open Gym Basketball an der Jean-Piaget-Schule",
+   "type": "gym",
+   "venue": "Jean-Piaget-Schule, Klausdorfer Straße 6, 12629 Berlin"
+  },
+  {
+   "id": "bewegungsnetzwerk-opengym-mozartschule",
+   "audience": "Familien, Kinder und Jugendliche",
+   "categories": [
+    "Offen"
+   ],
+   "district": "Marzahn-Hellersdorf",
+   "foundAt": "2026-12-31",
+   "level": "",
+   "organizer": "Bewegungsnetzwerk Marzahn-Hellersdorf",
+   "price": "kostenlos",
+   "recurring": {
+    "freq": "irregular",
+    "from": "13:30",
+    "label": "samstags in den Wintermonaten",
+    "to": "16:30",
+    "weekday": 6,
+    "weekdays": [
+     6
+    ]
+   },
+   "setting": "halle",
+   "sourceName": "Bewegungsatlas Marzahn-Hellersdorf",
+   "sourceUrl": "https://bewegungsatlas-marzahn-hellersdorf.de/en/orte/germany/marzahn-hellersdorf/berlin/free-basketball-training-open-gym-at-the-wolfgang-amadeus-mozart-school/",
+   "summary": "Freies Basketballtraining in den Wintermonaten, samstags von 13:30 bis 16:30 Uhr. Bälle und Trainer sind vor Ort. Die Seite nennt keine genauen Saisondaten, also vor dem ersten Besuch kurz nachfragen, besonders in den Ferien.",
+   "summaryEn": "Free basketball sessions in the winter months, Saturdays from 1:30 to 4:30 pm. Balls and coaches are on site. The page gives no exact season dates, so check before your first visit, especially during school holidays.",
+   "title": "Open Gym Basketball an der Mozart-Schule",
+   "type": "gym",
+   "venue": "Wolfgang-Amadeus-Mozart-Schule, Kastanienallee 57, 12627 Berlin"
   },
   {
    "id": "dakar-yog-3x3",
@@ -470,6 +671,19 @@
    "type": "news"
   },
   {
+   "id": "heretohoop-maedchenwoche-2027",
+   "audience": "Mädchen",
+   "end": "2027-05-17",
+   "foundAt": "2026-12-30",
+   "sourceName": "Landessportbund Berlin: Sportkalender",
+   "sourceUrl": "https://www.lsb-berlin.de/aktuelles/sportkalender",
+   "start": "2027-05-08",
+   "summary": "Basketball-Mädchenwoche von Here to Hoop vom 8. bis 17. Mai 2027 in Berlin. Orte und Programm sind noch nicht veröffentlicht.",
+   "summaryEn": "Here to Hoop girls' basketball week in Berlin from 8 to 17 May 2027. Locations and programme have not been published yet.",
+   "title": "Here to Hoop: Mädchenwoche 2027",
+   "type": "event"
+  },
+  {
    "id": "hoopkultur-weihnachtscamp-2026-w1",
    "audience": "9–14 Jahre (9:00–12:00 Uhr) oder 15–20 Jahre (13:15–16:15 Uhr)",
    "categories": [
@@ -514,6 +728,50 @@
    "title": "HOOPKULTUR Weihnachtscamp 2026 (Woche 2)",
    "type": "event",
    "venue": "Robert-W.-Kempner-Straße 6, Berlin-Zehlendorf"
+  },
+  {
+   "id": "hu-3x3-flinta-2027-02-07",
+   "audience": "FLINTA*, auch ohne Hochschulbezug",
+   "categories": [
+    "FLINTA*"
+   ],
+   "district": "Mitte",
+   "end": "2027-02-07",
+   "foundAt": "2026-12-30",
+   "level": "mindestens Level 2 (A2)",
+   "organizer": "Hochschulsport der Humboldt-Universität zu Berlin",
+   "price": "8 € Studierende · 10 € Beschäftigte HU & Kooperation · 12 € sonstige Beschäftigte & Alumni · 16 € Externe",
+   "regUrl": "https://zeh2.zeh.hu-berlin.de/angebote/aktueller_zeitraum/_3x3_Basketball_Semesterabschlussturnier.html",
+   "sourceName": "Hochschulsport HU Berlin",
+   "sourceUrl": "https://zeh2.zeh.hu-berlin.de/angebote/aktueller_zeitraum/_3x3_Basketball_Semesterabschlussturnier.html",
+   "start": "2027-02-07T15:00",
+   "summary": "Hallenturnier nach FIBA-3x3-Regeln am Sonntag, 07.02.2027, ab 15 Uhr. Du meldest dich einzeln an, die Teams werden vor Ort nach Spielstärke gebildet. Meldeschluss ist der 31.01.2027; das Ende ist auf der Seite unterschiedlich angegeben (20 oder 22 Uhr).",
+   "summaryEn": "Indoor tournament under FIBA 3x3 rules on Sunday, 7 Feb 2027, from 3 pm. You sign up individually and teams are formed on site by skill level. Registration closes on 31 Jan 2027; the page gives two different end times (8 pm or 10 pm).",
+   "title": "HU 3x3-Semesterabschlussturnier: FLINTA*",
+   "type": "turnier",
+   "venue": "Sporthalle Am Weidendamm 3 (neue Halle), 10117 Berlin"
+  },
+  {
+   "id": "hu-3x3-mixed-2027-02-07",
+   "audience": "Teams mit 3 bis 5 Personen, mindestens die Hälfte von der HU oder kooperierenden Berliner Hochschulen",
+   "categories": [
+    "Mixed"
+   ],
+   "district": "Mitte",
+   "end": "2027-02-07T15:00",
+   "foundAt": "2026-12-30",
+   "level": "mindestens Level 2",
+   "organizer": "Hochschulsport der Humboldt-Universität zu Berlin",
+   "price": "30 € pro Team",
+   "regUrl": "https://zeh2.zeh.hu-berlin.de/angebote/aktueller_zeitraum/_3x3_Basketball_Semesterabschlussturnier.html",
+   "sourceName": "Hochschulsport HU Berlin",
+   "sourceUrl": "https://zeh2.zeh.hu-berlin.de/angebote/aktueller_zeitraum/_3x3_Basketball_Semesterabschlussturnier.html",
+   "start": "2027-02-07T10:00",
+   "summary": "Mixed-Hallenturnier nach FIBA-3x3-Regeln am Sonntag, 07.02.2027, von 10 bis 15 Uhr. Mindestens die Hälfte des Teams muss an der HU oder einer kooperierenden Berliner Hochschule studieren oder arbeiten. Meldeschluss ist Samstag, 30.01.2027, um 12 Uhr.",
+   "summaryEn": "Mixed indoor tournament under FIBA 3x3 rules on Sunday, 7 Feb 2027, 10 am to 3 pm. At least half of each team must study or work at HU or a partner university in Berlin. Registration closes on Saturday, 30 Jan 2027, at noon.",
+   "title": "HU 3x3-Semesterabschlussturnier: Mixed",
+   "type": "turnier",
+   "venue": "Sporthalle Am Weidendamm 3 (neue Halle), 10117 Berlin"
   },
   {
    "id": "kiezcamp-maedchen-reinickendorf-herbst-2026",
@@ -731,8 +989,8 @@
    "setting": "halle",
    "sourceName": "Streetball-Team Berlin",
    "sourceUrl": "https://www.streetball-team.de/turniere-open-gym/",
-   "summary": "Wöchentliches Open Gym in der Sporthalle des Herder-Gymnasiums. Eine Anmeldung ist nicht nötig.",
-   "summaryEn": "Weekly open gym in the sports hall of the Herder-Gymnasium. No registration needed.",
+   "summary": "Wöchentliches Open Gym in der Sporthalle des Herder-Gymnasiums. Eine Anmeldung ist nicht nötig. Nach der Weihnachtspause geht es am Mittwoch, 06.01.2027, weiter.",
+   "summaryEn": "Weekly open gym in the sports hall of the Herder-Gymnasium. No registration needed. After the Christmas break it resumes on Wednesday, 6 Jan 2027.",
    "title": "Open Gym Mittwoch in Lichtenberg",
    "type": "gym",
    "venue": "Sporthalle Johann-Gottfried-Herder-Gymnasium, Franz-Jacob-Str. 8"
@@ -761,8 +1019,8 @@
    "setting": "halle",
    "sourceName": "Streetball-Team Berlin",
    "sourceUrl": "https://www.streetball-team.de/turniere-open-gym/",
-   "summary": "Wöchentliches Open Gym auf einem Querfeld für Jugendliche ab 16 Jahren. Wegen begrenzter Plätze ist eine Anmeldung nötig, sie öffnet jeweils dienstags um 15 Uhr für den folgenden Montag.",
-   "summaryEn": "Weekly open gym on a cross court for players aged 16 and up. Places are limited, so registration is required; it opens every Tuesday at 3pm for the following Monday.",
+   "summary": "Wöchentliches Open Gym auf einem Querfeld für Jugendliche ab 16 Jahren. Wegen begrenzter Plätze ist eine Anmeldung nötig, sie öffnet jeweils dienstags um 15 Uhr für den folgenden Montag. Weihnachtspause: Die Open Gyms des Teams laufen erst ab Mittwoch, 06.01.2027, wieder, der erste Montag ist also der 11.01.",
+   "summaryEn": "Weekly open gym on a cross court for players aged 16 and up. Places are limited, so registration is required; it opens every Tuesday at 3pm for the following Monday. Christmas break: the team's open gyms resume on Wednesday, 6 Jan 2027, so the first Monday is 11 Jan.",
    "title": "Open Gym Montag in der Max-Schmeling-Halle",
    "type": "gym",
    "venue": "Max-Schmeling-Halle, Nebenhalle B, Am Falkplatz 1"
@@ -1037,6 +1295,31 @@
    "title": "Jugendspiele Dakar: Bronze für die deutschen 3x3-Jungs",
    "type": "news",
    "venue": "Dakar, Senegal"
+  },
+  {
+   "id": "zehlendorfer-pfingstturnier-2027",
+   "audience": "Teams von U8 bis Ü35",
+   "categories": [
+    "U14",
+    "U16",
+    "U18",
+    "Damen",
+    "Herren",
+    "Mixed"
+   ],
+   "district": "Steglitz-Zehlendorf",
+   "end": "2027-05-17",
+   "foundAt": "2026-12-30",
+   "organizer": "Basketball-Gemeinschaft Zehlendorf e.V.",
+   "price": "Teams U12 bis Ü35: 190 € mit oder 350 € ohne Unterkunft · Minis U8 bis U11: 120 € oder 220 € · plus Kaution und Gästekarten",
+   "regUrl": "https://berlinerpfingstturnier.cupmanager.net/de/reg/reg",
+   "sourceName": "Berliner Pfingstturnier",
+   "sourceUrl": "https://berlinerpfingstturnier.cupmanager.net/de/start",
+   "start": "2027-05-15",
+   "summary": "Das 41. Berliner Pfingstturnier der BG Zehlendorf, mit Klassen von U8 bis Ü35. Die Anmeldung ist offen. Als Termin nennt die Turnierseite den 15. bis 17. Mai 2027, eine Meldung dort spricht vom 14. bis 17. Mai.",
+   "summaryEn": "The 41st Berliner Pfingstturnier hosted by BG Zehlendorf, with divisions from U8 to over-35. Registration is open. The tournament page gives 15 to 17 May 2027, while a news post there says 14 to 17 May.",
+   "title": "Internationales Zehlendorfer Pfingstturnier 2027",
+   "type": "event"
   }
  ]
 }
