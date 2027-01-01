@@ -1,12 +1,11 @@
 {
  "by": "Claude",
- "lastRun": "2026-12-31T17:56:52+01:00",
+ "lastRun": "2027-01-01T05:57:15+01:00",
  "log": [
-  "17:56  Abendlauf (31.12.) · Stadt: Berlin",
-  "Neu: Freibeuter Wintercamp (02.–05.02.), Ostercamp (30.03.–02.04.) und Sommercamp (10.–13.08.).",
-  "Neu: Basket Dragons Wintercamp (03.–05.02.) und Ostercamp (31.03.–02.04.), Berlin Baskets Sommercamp (09.–13.08.).",
-  "Ausfälle: Friday Night Hoops am 01.01. und Open Gym Montag am 04.01. sind rot markiert; keine neuen Absagen gefunden.",
-  "Nicht übernommen: Berlin Tiger Camps (nur Mitglieder), Open Gym girls only in Gropiusstadt (keine Zeiten).",
+  "05:57  Morgenlauf (01.01.) · Stadt: Berlin",
+  "Neu: ALBA BERLIN Winterturnier (02.–04.01.) und DBTV Jugendbasketball Clinic (02.–03.01.).",
+  "Neu: BC ASKA Basketballcamp in den Winterferien (01.–04.02.).",
+  "Ausfälle: keine neuen Absagen gefunden; Friday Night Hoops am 01.01. und Open Gym Montag am 04.01. sind rot markiert.",
   "Kein neues 3x3-Turnier; 6 Berliner Turniere in den nächsten 60 Tagen.",
   "Keine Community-Meldungen."
  ],
@@ -14,13 +13,13 @@
  "sources": [
   {
    "name": "Hochschulsport HU Berlin: 3x3-Turnier",
-   "note": "31.12. abends: beide Turniere am 07.02.2027 unverändert, keine Absage. Meldeschluss 30.01. (Mixed) und 31.01. (FLINTA*).",
+   "note": "01.01.: beide Turniere am 07.02.2027 unverändert, keine Absage. Meldeschluss 30.01. (Mixed) und 31.01. (FLINTA*).",
    "status": "ok",
    "url": "https://zeh2.zeh.hu-berlin.de/angebote/aktueller_zeitraum/_3x3_Basketball_Semesterabschlussturnier.html"
   },
   {
    "name": "Landessportbund Berlin: Sportkalender",
-   "note": "31.12.: Stand 30.12. gelesen, keine neuen Termine. Helmut-Weber-Cup 06.–09.05. weiter ohne Details – beobachten.",
+   "note": "01.01.: keine neuen Basketball-Termine. Helmut-Weber-Cup 06.–09.05. weiter ohne Details – beobachten.",
    "status": "ok",
    "url": "https://www.lsb-berlin.de/aktuelles/sportkalender"
   },
@@ -32,7 +31,7 @@
   },
   {
    "name": "FIBA 3x3 (play.fiba3x3.com)",
-   "note": "31.12. abends: Direktabruf blockiert; Websuche ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City) weiter ohne bestätigtes Datum – beobachten.",
+   "note": "01.01.: Websuche ohne neue Berliner oder Brandenburger Events. Event df43cac9 (MBF/Hoop City) weiter ohne bestätigtes Datum – beobachten.",
    "status": "blockiert",
    "url": "https://play.fiba3x3.com/events/df43cac9-12ae-449e-b24c-af2a09b25fae"
   },
@@ -44,7 +43,7 @@
   },
   {
    "name": "DBB 3x3: News",
-   "note": "31.12. abends: Newsübersicht leer.",
+   "note": "01.01.: Newsübersicht leer.",
    "status": "ok",
    "url": "https://3x3.basketball-bund.de/news/"
   },
@@ -56,13 +55,13 @@
   },
   {
    "name": "Berliner Basketball Verband (binb.info)",
-   "note": "31.12. abends: 3x3-Seite ohne Termine für 2027, Jugend-News nicht abrufbar.",
+   "note": "01.01.: keine 3x3-Termine für 2027 in den News.",
    "status": "ok",
    "url": "https://www.binb.info/puls/news"
   },
   {
    "name": "Streetball-Team Berlin",
-   "note": "31.12. abends: Weihnachtspause bis Mi 06.01.2027, Montag 04.01. als ausgefallen markiert. Streetball Nights 15.01.–19.03. ohne Absage.",
+   "note": "01.01.: Pause bis Mi 06.01.2027, keine weiteren Ausfälle. Streetball Nights 15.01.–19.03. ohne Absage.",
    "status": "ok",
    "url": "https://www.streetball-team.de/turniere-open-gym/"
   },
@@ -74,7 +73,7 @@
   },
   {
    "name": "MBF Berlin (MBL Ferienliga)",
-   "note": "31.12.: Runden 4 und 5 sowie Abschlussevent unverändert.",
+   "note": "01.01.: Runden 4 und 5 sowie Abschlussevent unverändert.",
    "status": "ok",
    "url": "https://www.mbf-berlin.com/mbl-berlin/ferienliga/season-202627"
   },
@@ -86,7 +85,7 @@
   },
   {
    "name": "ALBA BERLIN Jugend / Camps",
-   "note": "31.12.: OpenGym-Seite nennt Bezirke, aber keine Zeiten. Camps zuletzt am 28.12. geprüft, ohne lesbare Termine.",
+   "note": "01.01.: Winterturnier 02.–04.01. übernommen. Camps 2027 laut BBV buchbar, Termine aber nicht gefunden – beobachten.",
    "status": "blockiert",
    "url": "https://www.albaberlin.de/camps"
   },
@@ -152,12 +151,12 @@
   },
   {
    "name": "3x3-Partnervereine",
-   "note": "31.12.: TuS Lichterfelde ohne eigenen neuen 3x3-Termin; Websuche zu den Partnervereinen ohne neue Termine.",
+   "note": "01.01.: TuS Lichterfelde nennt ein BBV-Camp im Juli 2027; kommt erst nach Ankündigung durch den BBV selbst in die App.",
    "status": "ok"
   },
   {
    "name": "FLINTA*-Angebote (Websuche)",
-   "note": "31.12. abends: Open Gym girls only (ALBA Gropiusstadt) und Seitenwechsel ohne öffentliche Zeiten – nicht übernommen.",
+   "note": "01.01.: Websuche ohne neue Termine.",
    "status": "ok"
   },
   {
@@ -173,7 +172,7 @@
   },
   {
    "name": "Community-Meldungen",
-   "note": "31.12. abends: keine offenen Meldungen.",
+   "note": "01.01.: keine offenen Meldungen.",
    "status": "ok"
   },
   {
@@ -229,12 +228,24 @@
    "note": "31.12. abends: Camps 2027 nur für Vereinsmitglieder – nicht übernommen.",
    "status": "ok",
    "url": "https://www.berlintiger.de/angebote"
+  },
+  {
+   "name": "DBTV (Trainerverband)",
+   "note": "01.01.: Jugendbasketball Clinic 02.–03.01. übernommen.",
+   "status": "ok",
+   "url": "https://dbtv.de/hub/news/26-anmeldung-offen-jugendbasketball-clinic-winterturnier-2027-in-berlin"
+  },
+  {
+   "name": "Kindaling (Basketballcamps)",
+   "note": "01.01.: BC ASKA Wintercamp 01.–04.02. übernommen.",
+   "status": "ok",
+   "url": "https://www.kindaling.de/sportferien/basketballwinterferiencamp-vom-bc-aska/berlin-tempelhof"
   }
  ],
  "stats": {
-  "items": 67,
+  "items": 70,
   "soon": 6,
-  "sources": 37
+  "sources": 39
  },
- "exportedAt": "2026-12-31T17:26:17+00:00"
+ "exportedAt": "2027-01-01T05:25:56+00:00"
 }

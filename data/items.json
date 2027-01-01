@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T17:26:17+00:00",
+ "generatedAt": "2027-01-01T05:25:56+00:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -22,6 +22,26 @@
    "title": "ALBA & Allianz 3x3 Girls Cup",
    "type": "turnier",
    "venue": "Freiplätze im Friedrich-Ludwig-Jahn-Sportpark"
+  },
+  {
+   "id": "alba-winterturnier-2027",
+   "audience": "zum Zuschauen, Teams sind gesetzt",
+   "categories": [
+    "U14",
+    "U16"
+   ],
+   "district": "Pankow",
+   "end": "2027-01-04",
+   "foundAt": "2027-01-01",
+   "organizer": "ALBA BERLIN",
+   "sourceName": "ALBA BERLIN",
+   "sourceUrl": "https://www.albaberlin.de/jugend/aktionen-projekte/alba-berlin-winterturnier",
+   "start": "2027-01-02",
+   "summary": "Internationales Jugendturnier zum Jahresstart mit 32 Nachwuchsteams der Altersklassen U13 bis U16. Gespielt wird in den Nebenhallen der Max-Schmeling-Halle und in der ALBA Jugendhalle. Spielplan und Livestreams stehen auf der Turnierseite, zum Eintritt gibt es dort keine Angabe.",
+   "summaryEn": "International youth tournament to start the year, with 32 teams from U13 to U16. Games are played in the side halls of Max-Schmeling-Halle and in the ALBA youth hall. The schedule and live streams are on the tournament page, which does not mention admission.",
+   "title": "ALBA BERLIN Winterturnier 2027",
+   "type": "event",
+   "venue": "Max-Schmeling-Halle (Nebenhallen) und ALBA Jugendhalle"
   },
   {
    "id": "basketdragons-ostercamp-2027",
@@ -281,6 +301,27 @@
    "venue": "Grabow-Halle, Berliner Straße 29, 17291 Prenzlau"
   },
   {
+   "id": "bcaska-wintercamp-2027",
+   "audience": "Kinder von 8 bis 12 Jahren",
+   "categories": [
+    "U14"
+   ],
+   "district": "Tempelhof-Schöneberg",
+   "end": "2027-02-04T16:00",
+   "foundAt": "2027-01-01",
+   "organizer": "BC ASKA",
+   "price": "180 €, bei Buchung bis 03.01.2027 150 €",
+   "regUrl": "https://www.kindaling.de/sportferien/basketballwinterferiencamp-vom-bc-aska/berlin-tempelhof",
+   "sourceName": "Kindaling",
+   "sourceUrl": "https://www.kindaling.de/sportferien/basketballwinterferiencamp-vom-bc-aska/berlin-tempelhof",
+   "start": "2027-02-01T10:00",
+   "summary": "Viertägiges Basketballcamp in den Winterferien, täglich von 10 bis 16 Uhr, Betreuung ab 9 Uhr. Mittagessen, Snacks und Wasser sind im Preis enthalten.",
+   "summaryEn": "Four-day basketball camp in the winter holidays, daily from 10 am to 4 pm, with supervision from 9 am. Lunch, snacks and water are included.",
+   "title": "BC ASKA Basketballcamp Winterferien 2027",
+   "type": "event",
+   "venue": "Sporthalle der Maria-Montessori-Grundschule, Burgemeisterstraße 70"
+  },
+  {
    "id": "bclions-eastercup-2027",
    "audience": "Teams von U10 bis Masters 45+, dazu Rollstuhlbasketball und Unified",
    "categories": [
@@ -518,6 +559,24 @@
    "summaryEn": "Germany lost the final to Latvia 15–20 and took silver.",
    "title": "3x3 World Cup: Silber für die DBB-Herren",
    "type": "news"
+  },
+  {
+   "id": "dbtv-jugendbasketball-clinic-2027",
+   "audience": "Trainerinnen und Trainer im Jugendbasketball",
+   "district": "Mitte",
+   "end": "2027-01-03T13:30",
+   "foundAt": "2027-01-01",
+   "organizer": "Deutscher Basketballtrainer Verband (DBTV)",
+   "price": "59 € für DBTV-Mitglieder, 89 € für alle anderen",
+   "regUrl": "https://dbtv.de/hub/news/26-anmeldung-offen-jugendbasketball-clinic-winterturnier-2027-in-berlin",
+   "sourceName": "DBTV",
+   "sourceUrl": "https://dbtv.de/hub/news/26-anmeldung-offen-jugendbasketball-clinic-winterturnier-2027-in-berlin",
+   "start": "2027-01-02T10:00",
+   "summary": "Fortbildung für Trainerinnen und Trainer im Jugendbasketball, parallel zum ALBA Winterturnier. Sie bringt 16 Lerneinheiten für die Verlängerung der C- und D-Lizenz, die Plätze sind auf 80 begrenzt.",
+   "summaryEn": "Coaching clinic for youth basketball coaches, held alongside the ALBA winter tournament. It counts 16 units towards renewing the German C and D coaching licences; places are limited to 80.",
+   "title": "DBTV Jugendbasketball Clinic 2027",
+   "type": "event",
+   "venue": "Grundschule am Arkonaplatz, Ruppiner Str. 48"
   },
   {
    "id": "fiba-138ffe87",
