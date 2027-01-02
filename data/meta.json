@@ -1,12 +1,11 @@
 {
  "by": "Claude",
- "lastRun": "2027-01-01T17:56:39+01:00",
+ "lastRun": "2027-01-02T05:56:59+01:00",
  "log": [
-  "17:56  Abendlauf (01.01.) · Stadt: Berlin",
-  "Keine neuen Einträge; kommende Termine geprüft und unverändert.",
+  "05:56  Morgenlauf (02.01.) · Stadt: Berlin",
+  "Neu: Freies Spiel am Sonntag beim FZC Marzahn (10:30 Uhr, ab 16 Jahren).",
+  "Neue Quelle: HereToHoop-Kalender von Türkiyemspor, derzeit ohne Termine für 2027.",
   "Ausfälle: keine neuen Absagen gefunden.",
-  "Beobachten: 3x3-Turnier beim Eastercup, FIBA-Seite gefunden, Datum nicht lesbar.",
-  "Nicht übernommen: Basketballgruppe der BBG (Anmeldung mit Mitgliedsnummer).",
   "Kein neues 3x3-Turnier; 6 Berliner Turniere in den nächsten 60 Tagen.",
   "Keine Community-Meldungen."
  ],
@@ -14,7 +13,7 @@
  "sources": [
   {
    "name": "Hochschulsport HU Berlin: 3x3-Turnier",
-   "note": "01.01. abends: beide Turniere am 07.02.2027 unverändert, keine Absage. Meldeschluss 30.01. (Mixed) und 31.01. (FLINTA*).",
+   "note": "02.01.: beide Turniere am 07.02.2027 unverändert, Anmeldung offen, keine Absage.",
    "status": "ok",
    "url": "https://zeh2.zeh.hu-berlin.de/angebote/aktueller_zeitraum/_3x3_Basketball_Semesterabschlussturnier.html"
   },
@@ -32,7 +31,7 @@
   },
   {
    "name": "FIBA 3x3 (play.fiba3x3.com)",
-   "note": "01.01. abends: Direktabruf blockiert. Events df43cac9 (MBF/Hoop City), 40b37ea1 (Eastercup) und 6b829a62 (3X3TIB) ohne bestätigtes Datum – nicht übernommen, beobachten.",
+   "note": "02.01.: Direktabruf blockiert, Websuche ohne neue Events. df43cac9 (MBF/Hoop City), 40b37ea1 (Eastercup) und 6b829a62 (3X3TIB) weiter ohne bestätigtes Datum – beobachten.",
    "status": "blockiert",
    "url": "https://play.fiba3x3.com/events/df43cac9-12ae-449e-b24c-af2a09b25fae"
   },
@@ -44,7 +43,7 @@
   },
   {
    "name": "DBB 3x3: News",
-   "note": "01.01. abends: Newsübersicht leer.",
+   "note": "02.01.: Newsübersicht leer.",
    "status": "ok",
    "url": "https://3x3.basketball-bund.de/news/"
   },
@@ -56,13 +55,13 @@
   },
   {
    "name": "Berliner Basketball Verband (binb.info)",
-   "note": "01.01.: keine 3x3-Termine für 2027 in den News.",
+   "note": "02.01.: keine 3x3-Termine für 2027; Talentiade Lichtenberg 13.03. ist eine Sichtung, nicht übernommen.",
    "status": "ok",
    "url": "https://www.binb.info/puls/news"
   },
   {
    "name": "Streetball-Team Berlin",
-   "note": "01.01. abends: Pause bis Mi 06.01.2027, keine weiteren Ausfälle. Streetball Nights 15.01.–19.03. ohne Absage.",
+   "note": "02.01.: Pause bis Mi 06.01.2027, keine weiteren Ausfälle. Streetball Nights 15.01.–19.03. ohne Absage.",
    "status": "ok",
    "url": "https://www.streetball-team.de/turniere-open-gym/"
   },
@@ -86,7 +85,7 @@
   },
   {
    "name": "ALBA BERLIN Jugend / Camps",
-   "note": "01.01. abends: Campseite lädt nur im Browser, Camptermine 2027 nicht lesbar – beobachten.",
+   "note": "02.01.: OpenGym nennt vier Standorte ohne Zeiten; Camptermine 2027 nicht lesbar – beobachten.",
    "status": "blockiert",
    "url": "https://www.albaberlin.de/camps"
   },
@@ -157,7 +156,7 @@
   },
   {
    "name": "FLINTA*-Angebote (Websuche)",
-   "note": "01.01. abends: keine neuen Termine (Stand Morgenlauf).",
+   "note": "02.01.: keine neuen Termine für 2027.",
    "status": "ok"
   },
   {
@@ -168,12 +167,12 @@
   },
   {
    "name": "Internationale Pickup-Runs (Websuche)",
-   "note": "31.12. abends: Websuche ohne öffentlich ausgeschriebene Runs.",
+   "note": "02.01.: Websuche ohne öffentlich ausgeschriebene Runs.",
    "status": "ok"
   },
   {
    "name": "Community-Meldungen",
-   "note": "01.01. abends: keine offenen Meldungen.",
+   "note": "02.01.: keine offenen Meldungen.",
    "status": "ok"
   },
   {
@@ -241,12 +240,24 @@
    "note": "01.01.: BC ASKA Wintercamp 01.–04.02. übernommen.",
    "status": "ok",
    "url": "https://www.kindaling.de/sportferien/basketballwinterferiencamp-vom-bc-aska/berlin-tempelhof"
+  },
+  {
+   "name": "Türkiyemspor Basketball (HereToHoop-Kalender)",
+   "note": "02.01.: keine Termine ab Januar 2027. FLINTA* Open Sessions dienstags im Görlitzer Park zuletzt im September gelistet – beobachten.",
+   "status": "ok",
+   "url": "https://www.tuerkiyemspor-basketball.berlin/heretohoopevents/"
+  },
+  {
+   "name": "FZC Marzahn Basketball",
+   "note": "02.01.: freies Spiel sonntags 10:30 Uhr übernommen, Endzeit nicht angegeben.",
+   "status": "ok",
+   "url": "https://fzc-marzahn-basketball.de/"
   }
  ],
  "stats": {
-  "items": 70,
+  "items": 71,
   "soon": 6,
-  "sources": 39
+  "sources": 41
  },
- "exportedAt": "2027-01-01T17:25:40+00:00"
+ "exportedAt": "2027-01-02T05:25:49+00:00"
 }
