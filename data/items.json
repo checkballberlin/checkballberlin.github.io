@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T05:25:49+00:00",
+ "generatedAt": "2027-01-02T17:25:53+00:00",
  "items": [
   {
    "id": "alba-3x3-girls-cup-2026",
@@ -22,6 +22,70 @@
    "title": "ALBA & Allianz 3x3 Girls Cup",
    "type": "turnier",
    "venue": "Freiplätze im Friedrich-Ludwig-Jahn-Sportpark"
+  },
+  {
+   "id": "alba-wedding-maedchen-donnerstag",
+   "audience": "Mädchen ab 12 Jahren",
+   "categories": [
+    "U14",
+    "U16",
+    "U18"
+   ],
+   "district": "Mitte",
+   "foundAt": "2027-01-02",
+   "level": "",
+   "organizer": "ALBA Jugendclub Wedding",
+   "price": "kostenlos",
+   "recurring": {
+    "freq": "weekly",
+    "from": "17:00",
+    "label": "jeden Donnerstag",
+    "to": "18:00",
+    "weekday": 4,
+    "weekdays": [
+     4
+    ]
+   },
+   "setting": "halle",
+   "sourceName": "ALBA Wedding",
+   "sourceUrl": "https://alba-wedding.de/",
+   "summary": "Kostenloses Basketballangebot nur für Mädchen ab 12 Jahren, donnerstags von 17 bis 18 Uhr und ohne Anmeldung. Ob es in den Schulferien stattfindet, steht nicht auf der Seite.",
+   "summaryEn": "Free basketball session for girls aged 12 and up, Thursdays from 5 to 6 pm, no registration needed. The page does not say whether it runs during school holidays.",
+   "title": "Basketball für Mädchen im ALBA Jugendclub Wedding",
+   "type": "gym",
+   "venue": "Sporthalle der Albert-Gutzmann-Schule, Wedding"
+  },
+  {
+   "id": "alba-wedding-opengym-donnerstag",
+   "audience": "Kinder und Jugendliche von 10 bis 20 Jahren",
+   "categories": [
+    "U14",
+    "U16",
+    "U18"
+   ],
+   "district": "Mitte",
+   "foundAt": "2027-01-02",
+   "level": "",
+   "organizer": "ALBA Jugendclub Wedding",
+   "price": "kostenlos",
+   "recurring": {
+    "freq": "weekly",
+    "from": "18:00",
+    "label": "jeden Donnerstag",
+    "to": "20:00",
+    "weekday": 4,
+    "weekdays": [
+     4
+    ]
+   },
+   "setting": "halle",
+   "sourceName": "ALBA Wedding",
+   "sourceUrl": "https://alba-wedding.de/aktuelles/aktueller-wochenplan",
+   "summary": "Wöchentliches Open Gym in der Sporthalle der Albert-Gutzmann-Schule, donnerstags von 18 bis 20 Uhr. Einstieg ist jederzeit während der Hallenzeit möglich. Ob es in den Schulferien stattfindet, steht nicht auf der Seite.",
+   "summaryEn": "Weekly open gym in the sports hall of the Albert-Gutzmann-Schule, Thursdays from 6 to 8 pm. You can join at any time during the session. The page does not say whether it runs during school holidays.",
+   "title": "Open Gym im ALBA Jugendclub Wedding",
+   "type": "gym",
+   "venue": "Sporthalle der Albert-Gutzmann-Schule, Wedding"
   },
   {
    "id": "alba-winterturnier-2027",

@@ -1,10 +1,11 @@
 {
  "by": "Claude",
- "lastRun": "2027-01-02T05:56:59+01:00",
+ "lastRun": "2027-01-02T17:56:37+01:00",
  "log": [
-  "05:56  Morgenlauf (02.01.) · Stadt: Berlin",
-  "Neu: Freies Spiel am Sonntag beim FZC Marzahn (10:30 Uhr, ab 16 Jahren).",
-  "Neue Quelle: HereToHoop-Kalender von Türkiyemspor, derzeit ohne Termine für 2027.",
+  "17:56  Abendlauf (02.01.) · Stadt: Berlin",
+  "Neu: Open Gym im ALBA Jugendclub Wedding (donnerstags 18–20 Uhr).",
+  "Neu: Basketball für Mädchen im ALBA Jugendclub Wedding (donnerstags 17–18 Uhr).",
+  "Nicht übernommen: Basketball im Fuchsbau Reinickendorf, Aktualität der Zeiten unklar.",
   "Ausfälle: keine neuen Absagen gefunden.",
   "Kein neues 3x3-Turnier; 6 Berliner Turniere in den nächsten 60 Tagen.",
   "Keine Community-Meldungen."
@@ -13,13 +14,13 @@
  "sources": [
   {
    "name": "Hochschulsport HU Berlin: 3x3-Turnier",
-   "note": "02.01.: beide Turniere am 07.02.2027 unverändert, Anmeldung offen, keine Absage.",
+   "note": "02.01. abends: beide Turniere am 07.02.2027 unverändert, keine Absage. Meldeschluss 30.01. (Mixed) und 31.01. (FLINTA*).",
    "status": "ok",
    "url": "https://zeh2.zeh.hu-berlin.de/angebote/aktueller_zeitraum/_3x3_Basketball_Semesterabschlussturnier.html"
   },
   {
    "name": "Landessportbund Berlin: Sportkalender",
-   "note": "01.01. abends: keine neuen Basketball-Termine, keine Absagen. Helmut-Weber-Cup 06.–09.05. weiter ohne Details – beobachten.",
+   "note": "02.01. abends: keine neuen Basketball-Termine, keine Absagen.",
    "status": "ok",
    "url": "https://www.lsb-berlin.de/aktuelles/sportkalender"
   },
@@ -31,7 +32,7 @@
   },
   {
    "name": "FIBA 3x3 (play.fiba3x3.com)",
-   "note": "02.01.: Direktabruf blockiert, Websuche ohne neue Events. df43cac9 (MBF/Hoop City), 40b37ea1 (Eastercup) und 6b829a62 (3X3TIB) weiter ohne bestätigtes Datum – beobachten.",
+   "note": "02.01. abends: Websuche ohne neue Events. df43cac9 (MBF/Hoop City) weiter ohne bestätigtes Datum – beobachten.",
    "status": "blockiert",
    "url": "https://play.fiba3x3.com/events/df43cac9-12ae-449e-b24c-af2a09b25fae"
   },
@@ -43,7 +44,7 @@
   },
   {
    "name": "DBB 3x3: News",
-   "note": "02.01.: Newsübersicht leer.",
+   "note": "02.01. abends: Newsübersicht und Tourseite ohne Termine für 2027.",
    "status": "ok",
    "url": "https://3x3.basketball-bund.de/news/"
   },
@@ -55,13 +56,13 @@
   },
   {
    "name": "Berliner Basketball Verband (binb.info)",
-   "note": "02.01.: keine 3x3-Termine für 2027; Talentiade Lichtenberg 13.03. ist eine Sichtung, nicht übernommen.",
+   "note": "02.01. abends: 3x3-Sommerliga 2027 noch ohne Termine.",
    "status": "ok",
    "url": "https://www.binb.info/puls/news"
   },
   {
    "name": "Streetball-Team Berlin",
-   "note": "02.01.: Pause bis Mi 06.01.2027, keine weiteren Ausfälle. Streetball Nights 15.01.–19.03. ohne Absage.",
+   "note": "02.01. abends: Pause bis Mi 06.01.2027, keine weiteren Ausfälle. Streetball Nights 15.01.–19.03. ohne Absage.",
    "status": "ok",
    "url": "https://www.streetball-team.de/turniere-open-gym/"
   },
@@ -172,7 +173,7 @@
   },
   {
    "name": "Community-Meldungen",
-   "note": "02.01.: keine offenen Meldungen.",
+   "note": "02.01. abends: keine offenen Meldungen.",
    "status": "ok"
   },
   {
@@ -207,7 +208,7 @@
   },
   {
    "name": "ALBA Wedding: Open Gym",
-   "note": "31.12.: donnerstags ab 18 Uhr, Hallenschluss fehlt und Adresse uneinheitlich – nicht übernommen, beobachten.",
+   "note": "02.01. abends: Open Gym donnerstags 18–20 Uhr (Endzeit jetzt im Wochenplan) und Mädchen-Basketball 17–18 Uhr übernommen.",
    "status": "ok",
    "url": "https://alba-wedding.de/offene-angebote/open-gym"
   },
@@ -252,12 +253,18 @@
    "note": "02.01.: freies Spiel sonntags 10:30 Uhr übernommen, Endzeit nicht angegeben.",
    "status": "ok",
    "url": "https://fzc-marzahn-basketball.de/"
+  },
+  {
+   "name": "Haus der Jugend Fuchsbau (Reinickendorf)",
+   "note": "02.01. abends: Basketballzeiten Mo, Mi und Fr gelistet, Aktualität unklar – nicht übernommen, beobachten.",
+   "status": "ok",
+   "url": "https://www.berlin.de/ba-reinickendorf/politik-und-verwaltung/aemter/jugendamt/regionen/ost/artikel.118827.php"
   }
  ],
  "stats": {
-  "items": 71,
+  "items": 73,
   "soon": 6,
-  "sources": 41
+  "sources": 42
  },
- "exportedAt": "2027-01-02T05:25:49+00:00"
+ "exportedAt": "2027-01-02T17:25:53+00:00"
 }
